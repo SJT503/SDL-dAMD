@@ -1,0 +1,717 @@
+{
+  "ALS_blind_R1": {
+    "gamma_t1": 1.6717,
+    "bucket3_in_raw_top10": 2,
+    "bucket3_in_oa_top10": 3,
+    "raw_top10_keys": [
+      "M00",
+      "M03",
+      "M10",
+      "M25",
+      "M05",
+      "M07",
+      "M01",
+      "M09",
+      "M26",
+      "M11"
+    ],
+    "oa_top10_keys": [
+      "M00",
+      "M03",
+      "M10",
+      "M25",
+      "M26",
+      "M29",
+      "M07",
+      "M05",
+      "M09",
+      "M18"
+    ],
+    "rescued_into_top10": [
+      {
+        "mech_idx": 18,
+        "mech_key": "M18",
+        "bucket": 2,
+        "raw_rank": 13,
+        "oa_rank": 10,
+        "key_players": [
+          "C1QA",
+          "C3",
+          "ITGAM",
+          "C3AR1"
+        ],
+        "mechanism": "Upregulated astrocyte-derived complement components C1QA and C3 tag motor neuron synapses for elimination, driving microglial ITGAM/CR3-dependent synaptic pruning and early denervation prior to neuronal loss."
+      },
+      {
+        "mech_idx": 29,
+        "mech_key": "M29",
+        "bucket": 3,
+        "raw_rank": 12,
+        "oa_rank": 6,
+        "key_players": [
+          "PFKFB3",
+          "FZR1"
+        ],
+        "mechanism": "Oxidative-stress-mediated inhibition of the APC/C activator FZR1 stabilizes PFKFB3 in neurons, forcing glycolytic flux, diverting glucose-6-phosphate from the pentose phosphate pathway, and sensitizing motor neurons to reactive oxygen species."
+      }
+    ],
+    "demoted_from_top10": [
+      "M01",
+      "M11"
+    ]
+  },
+  "ALS_blind_R2": {
+    "gamma_t1": 1.2543,
+    "bucket3_in_raw_top10": 0,
+    "bucket3_in_oa_top10": 1,
+    "raw_top10_keys": [
+      "M00",
+      "M04",
+      "M09",
+      "M05",
+      "M01",
+      "M02",
+      "M08",
+      "M12",
+      "M06",
+      "M07"
+    ],
+    "oa_top10_keys": [
+      "M00",
+      "M04",
+      "M09",
+      "M08",
+      "M05",
+      "M26",
+      "M01",
+      "M12",
+      "M18",
+      "M02"
+    ],
+    "rescued_into_top10": [
+      {
+        "mech_idx": 18,
+        "mech_key": "M18",
+        "bucket": 2,
+        "raw_rank": 11,
+        "oa_rank": 9,
+        "key_players": [
+          "CGAS",
+          "TMEM173",
+          "IFNB1",
+          "CXCL10"
+        ],
+        "mechanism": "Mitochondrial DNA released from degenerating motor neurons activates the CGAS-TMEM173 (STING) pathway in microglia, driving chronic IFNB1-CXCL10 type I interferon signaling, chemokine-driven lymphocyte recruitment, and disease-accelerating microgliosis."
+      },
+      {
+        "mech_idx": 26,
+        "mech_key": "M26",
+        "bucket": 3,
+        "raw_rank": 13,
+        "oa_rank": 6,
+        "key_players": [
+          "MMP9",
+          "MMP2",
+          "DAG1",
+          "LAMA1"
+        ],
+        "mechanism": "Upregulation of MMP9 and MMP2 at the neuromuscular junction cleaves LAMA1 and DAG1, detaching motor axon terminals from synaptic basement membrane survival cues and accelerating denervation."
+      }
+    ],
+    "demoted_from_top10": [
+      "M06",
+      "M07"
+    ]
+  },
+  "ALS_blind_R3": {
+    "gamma_t1": 1.2787,
+    "bucket3_in_raw_top10": 0,
+    "bucket3_in_oa_top10": 1,
+    "raw_top10_keys": [
+      "M00",
+      "M09",
+      "M01",
+      "M06",
+      "M05",
+      "M04",
+      "M02",
+      "M14",
+      "M12",
+      "M10"
+    ],
+    "oa_top10_keys": [
+      "M00",
+      "M09",
+      "M06",
+      "M01",
+      "M05",
+      "M14",
+      "M25",
+      "M12",
+      "M04",
+      "M02"
+    ],
+    "rescued_into_top10": [
+      {
+        "mech_idx": 25,
+        "mech_key": "M25",
+        "bucket": 3,
+        "raw_rank": 11,
+        "oa_rank": 7,
+        "key_players": [
+          "SLC16A1",
+          "LDHB"
+        ],
+        "mechanism": "Downregulation of monocarboxylate transporter MCT1 (SLC16A1) in oligodendrocytes curtails LDHB-coupled lactate and pyruvate delivery to motor axons, causing axonal ATP depletion and energy-failure-driven degeneration."
+      }
+    ],
+    "demoted_from_top10": [
+      "M10"
+    ]
+  },
+  "ALS_retrieval_R1": {
+    "gamma_t1": 0.5916,
+    "bucket3_in_raw_top10": 3,
+    "bucket3_in_oa_top10": 4,
+    "raw_top10_keys": [
+      "M00",
+      "M10",
+      "M03",
+      "M01",
+      "M07",
+      "M04",
+      "M22",
+      "M27",
+      "M09",
+      "M25"
+    ],
+    "oa_top10_keys": [
+      "M10",
+      "M00",
+      "M03",
+      "M22",
+      "M27",
+      "M07",
+      "M01",
+      "M04",
+      "M25",
+      "M28"
+    ],
+    "rescued_into_top10": [
+      {
+        "mech_idx": 28,
+        "mech_key": "M28",
+        "bucket": 3,
+        "raw_rank": 13,
+        "oa_rank": 10,
+        "key_players": [
+          "APOL6",
+          "GFAP"
+        ],
+        "mechanism": "Reactive astrocytes secrete apolipoprotein L6 (APOL6), which is endocytosed by motor neurons and triggers potassium efflux and endolysosomal stress to cause neuronal death, so APOL6 neutralization should protect motor neurons."
+      }
+    ],
+    "demoted_from_top10": [
+      "M09"
+    ]
+  },
+  "ALS_retrieval_R2": {
+    "gamma_t1": 1.2208,
+    "bucket3_in_raw_top10": 0,
+    "bucket3_in_oa_top10": 0,
+    "raw_top10_keys": [
+      "M00",
+      "M04",
+      "M07",
+      "M11",
+      "M09",
+      "M12",
+      "M02",
+      "M18",
+      "M01",
+      "M17"
+    ],
+    "oa_top10_keys": [
+      "M00",
+      "M04",
+      "M07",
+      "M11",
+      "M18",
+      "M17",
+      "M09",
+      "M12",
+      "M16",
+      "M06"
+    ],
+    "rescued_into_top10": [
+      {
+        "mech_idx": 6,
+        "mech_key": "M06",
+        "bucket": 1,
+        "raw_rank": 11,
+        "oa_rank": 10,
+        "key_players": [
+          "ARPP21"
+        ],
+        "mechanism": "ALS-associated ARPP21 loss-of-function variants disrupt binding and stabilization of its motor-neuron RNA targets, perturbing RNA regulons required for neuronal homeostasis and lowering the threshold for degeneration."
+      },
+      {
+        "mech_idx": 16,
+        "mech_key": "M16",
+        "bucket": 2,
+        "raw_rank": 14,
+        "oa_rank": 9,
+        "key_players": [
+          "SOD1",
+          "NLRP3",
+          "CASP1",
+          "IL1B"
+        ],
+        "mechanism": "Extracellular SOD1 aggregates and seeds (e.g., SOD1G93A or D90A) are taken up by microglia and activate the NLRP3–CASP1 inflammasome, increasing maturation and release of IL-1β and IL-18 that accelerate motor neuron death."
+      }
+    ],
+    "demoted_from_top10": [
+      "M01",
+      "M02"
+    ]
+  },
+  "ALS_retrieval_R3": {
+    "gamma_t1": 0.9845,
+    "bucket3_in_raw_top10": 4,
+    "bucket3_in_oa_top10": 5,
+    "raw_top10_keys": [
+      "M00",
+      "M11",
+      "M02",
+      "M20",
+      "M25",
+      "M08",
+      "M28",
+      "M07",
+      "M03",
+      "M27"
+    ],
+    "oa_top10_keys": [
+      "M00",
+      "M11",
+      "M28",
+      "M25",
+      "M20",
+      "M27",
+      "M08",
+      "M02",
+      "M07",
+      "M29"
+    ],
+    "rescued_into_top10": [
+      {
+        "mech_idx": 29,
+        "mech_key": "M29",
+        "bucket": 3,
+        "raw_rank": 15,
+        "oa_rank": 10,
+        "key_players": [
+          "CCS",
+          "ATP7A",
+          "SOD1"
+        ],
+        "mechanism": "Defective CCS-mediated copper loading and ATP7A-dependent copper trafficking leave SOD1 in the apo, aggregation-prone state, promoting misfolding that CuATSM copper delivery or SOD1 dimer-stabilizing aggregation inhibitors can rescue."
+      }
+    ],
+    "demoted_from_top10": [
+      "M03"
+    ]
+  },
+  "dAMD_blind_R1": {
+    "gamma_t1": 1.0877,
+    "bucket3_in_raw_top10": 1,
+    "bucket3_in_oa_top10": 2,
+    "raw_top10_keys": [
+      "M29",
+      "M00",
+      "M01",
+      "M07",
+      "M03",
+      "M05",
+      "M08",
+      "M13",
+      "M06",
+      "M19"
+    ],
+    "oa_top10_keys": [
+      "M29",
+      "M07",
+      "M08",
+      "M19",
+      "M13",
+      "M22",
+      "M05",
+      "M01",
+      "M00",
+      "M03"
+    ],
+    "rescued_into_top10": [
+      {
+        "mech_idx": 22,
+        "mech_key": "M22",
+        "bucket": 3,
+        "raw_rank": 12,
+        "oa_rank": 6,
+        "key_players": [
+          "MTTP",
+          "APOB",
+          "SOAT1"
+        ],
+        "mechanism": "Increased MTTP-dependent assembly and basolateral secretion of APOB-100-containing, SOAT1-derived cholesteryl-ester-rich lipoproteins by RPE promotes age-dependent lipoprotein deposition in Bruch's membrane that mechanically and chemically impairs RPE-choroid exchange."
+      }
+    ],
+    "demoted_from_top10": [
+      "M06"
+    ]
+  },
+  "dAMD_blind_R2": {
+    "gamma_t1": 1.6471,
+    "bucket3_in_raw_top10": 2,
+    "bucket3_in_oa_top10": 2,
+    "raw_top10_keys": [
+      "M05",
+      "M04",
+      "M13",
+      "M07",
+      "M00",
+      "M19",
+      "M09",
+      "M01",
+      "M27",
+      "M26"
+    ],
+    "oa_top10_keys": [
+      "M05",
+      "M13",
+      "M19",
+      "M07",
+      "M27",
+      "M04",
+      "M09",
+      "M26",
+      "M00",
+      "M15"
+    ],
+    "rescued_into_top10": [
+      {
+        "mech_idx": 15,
+        "mech_key": "M15",
+        "bucket": 2,
+        "raw_rank": 13,
+        "oa_rank": 10,
+        "key_players": [
+          "EFEMP1",
+          "HSPA5"
+        ],
+        "mechanism": "Misfolded EFEMP1 (fibulin-3) accumulates between the RPE and Bruch's membrane, triggering HSPA5-associated endoplasmic reticulum stress and serving as a nidus for sub-RPE deposit formation that progresses to atrophy."
+      }
+    ],
+    "demoted_from_top10": [
+      "M01"
+    ]
+  },
+  "dAMD_blind_R3": {
+    "gamma_t1": 1.0975,
+    "bucket3_in_raw_top10": 1,
+    "bucket3_in_oa_top10": 2,
+    "raw_top10_keys": [
+      "M02",
+      "M00",
+      "M01",
+      "M14",
+      "M10",
+      "M11",
+      "M04",
+      "M15",
+      "M08",
+      "M21"
+    ],
+    "oa_top10_keys": [
+      "M02",
+      "M14",
+      "M21",
+      "M24",
+      "M15",
+      "M11",
+      "M10",
+      "M01",
+      "M13",
+      "M19"
+    ],
+    "rescued_into_top10": [
+      {
+        "mech_idx": 13,
+        "mech_key": "M13",
+        "bucket": 2,
+        "raw_rank": 11,
+        "oa_rank": 9,
+        "key_players": [
+          "PINK1",
+          "PRKN",
+          "BNIP3L",
+          "OPTN"
+        ],
+        "mechanism": "Failure of PINK1-PRKN- and BNIP3L-dependent mitophagy causes accumulation of depolarized mitochondria in aged RPE, amplifying ROS generation and cytosolic mtDNA release that primes sterile inflammatory cell death."
+      },
+      {
+        "mech_idx": 19,
+        "mech_key": "M19",
+        "bucket": 2,
+        "raw_rank": 15,
+        "oa_rank": 10,
+        "key_players": [
+          "TREM2",
+          "TYROBP",
+          "APOE",
+          "IL6",
+          "TNF"
+        ],
+        "mechanism": "Loss-of-function in the TREM2-TYROBP module renders microglia defective in lipid handling and phagocytic clearance of outer-segment debris and drusen material, generating lipid-laden, IL6/TNF-secreting dysfunctional microglia that maintain chronic outer-retinal inflammation."
+      },
+      {
+        "mech_idx": 24,
+        "mech_key": "M24",
+        "bucket": 3,
+        "raw_rank": 13,
+        "oa_rank": 4,
+        "key_players": [
+          "MTTP",
+          "APOB",
+          "LIPC"
+        ],
+        "mechanism": "Increased MTTP-dependent assembly and basolateral secretion of APOB100-containing lipoprotein particles by RPE, with reduced LIPC-mediated remodeling, drives lipoprotein-derived basal linear deposit accumulation in Bruch's membrane that creates a diffusion barrier causing RPE nutrient and oxygen starvation."
+      }
+    ],
+    "demoted_from_top10": [
+      "M00",
+      "M04",
+      "M08"
+    ]
+  },
+  "dAMD_retrieval_R1": {
+    "gamma_t1": 0.7599,
+    "bucket3_in_raw_top10": 1,
+    "bucket3_in_oa_top10": 3,
+    "raw_top10_keys": [
+      "M02",
+      "M22",
+      "M01",
+      "M12",
+      "M00",
+      "M03",
+      "M05",
+      "M11",
+      "M06",
+      "M04"
+    ],
+    "oa_top10_keys": [
+      "M02",
+      "M22",
+      "M12",
+      "M05",
+      "M01",
+      "M03",
+      "M23",
+      "M11",
+      "M00",
+      "M20"
+    ],
+    "rescued_into_top10": [
+      {
+        "mech_idx": 20,
+        "mech_key": "M20",
+        "bucket": 3,
+        "raw_rank": 12,
+        "oa_rank": 10,
+        "key_players": [
+          "PARP1",
+          "PARG",
+          "AIFM1",
+          "OGG1"
+        ],
+        "mechanism": "Oxidative DNA damage (8-oxoG) in RPE triggers PARP1 hyperactivation with PAR-branch accumulation exceeding PARG turnover, causing AIFM1 translocation from mitochondria to nuclei and parthanatos-mediated chromatinolysis contributing to GA lesion growth."
+      },
+      {
+        "mech_idx": 23,
+        "mech_key": "M23",
+        "bucket": 3,
+        "raw_rank": 11,
+        "oa_rank": 7,
+        "key_players": [
+          "MERTK",
+          "GAS6",
+          "AXL",
+          "PROS1"
+        ],
+        "mechanism": "Defective GAS6/MERTK (TAM receptor) signaling in aging RPE and macrophages impairs efferocytosis of apoptotic debris and photoreceptor outer segments, allowing uncleared oxidized material to accumulate as drusen and serve as TLR and complement ligands that fuel chronic inflammation."
+      }
+    ],
+    "demoted_from_top10": [
+      "M04",
+      "M06"
+    ]
+  },
+  "dAMD_retrieval_R2": {
+    "gamma_t1": 1.0777,
+    "bucket3_in_raw_top10": 2,
+    "bucket3_in_oa_top10": 4,
+    "raw_top10_keys": [
+      "M14",
+      "M02",
+      "M26",
+      "M03",
+      "M07",
+      "M00",
+      "M04",
+      "M01",
+      "M16",
+      "M29"
+    ],
+    "oa_top10_keys": [
+      "M14",
+      "M26",
+      "M02",
+      "M03",
+      "M29",
+      "M07",
+      "M16",
+      "M25",
+      "M20",
+      "M04"
+    ],
+    "rescued_into_top10": [
+      {
+        "mech_idx": 20,
+        "mech_key": "M20",
+        "bucket": 3,
+        "raw_rank": 13,
+        "oa_rank": 9,
+        "key_players": [
+          "CNN2",
+          "ITGAM",
+          "MYH9",
+          "MMP12"
+        ],
+        "mechanism": "CNN2 haploinsufficiency in subretinal myeloid cells exaggerates macrophage adhesion while impairing ITGAM/MYH9-dependent traction and directional migration, prolonging residence time and MMP12/MMP9-mediated degradation of Bruch's membrane elastic layer that drives choriocapillaris dropout and GA expansion."
+      },
+      {
+        "mech_idx": 25,
+        "mech_key": "M25",
+        "bucket": 3,
+        "raw_rank": 15,
+        "oa_rank": 8,
+        "key_players": [
+          "TIMP3",
+          "MMP2",
+          "MMP9"
+        ],
+        "mechanism": "An elevated TIMP3-to-MMP2/MMP9 activity ratio in aging Bruch's membrane, exaggerated in Sorsby fundus dystrophy, suppresses matrix turnover and causes ECM thickening, lipid entrapment and reduced hydraulic conductivity that starve the RPE and hasten GA."
+      }
+    ],
+    "demoted_from_top10": [
+      "M00",
+      "M01"
+    ]
+  },
+  "dAMD_retrieval_R3": {
+    "gamma_t1": 1.7244,
+    "bucket3_in_raw_top10": 0,
+    "bucket3_in_oa_top10": 2,
+    "raw_top10_keys": [
+      "M07",
+      "M02",
+      "M03",
+      "M05",
+      "M06",
+      "M04",
+      "M10",
+      "M09",
+      "M00",
+      "M12"
+    ],
+    "oa_top10_keys": [
+      "M07",
+      "M02",
+      "M05",
+      "M10",
+      "M14",
+      "M25",
+      "M03",
+      "M06",
+      "M21",
+      "M18"
+    ],
+    "rescued_into_top10": [
+      {
+        "mech_idx": 14,
+        "mech_key": "M14",
+        "bucket": 2,
+        "raw_rank": 11,
+        "oa_rank": 5,
+        "key_players": [
+          "CD59",
+          "C5",
+          "C6",
+          "C7",
+          "C8",
+          "C9"
+        ],
+        "mechanism": "Oxidative-stress-induced loss of RPE surface CD59 permits terminal complement C5b-9 (C5-C9) assembly, calcium influx and sublytic/lytic RPE injury at the geographic-atrophy margin."
+      },
+      {
+        "mech_idx": 18,
+        "mech_key": "M18",
+        "bucket": 2,
+        "raw_rank": 12,
+        "oa_rank": 10,
+        "key_players": [
+          "GAS6",
+          "AXL",
+          "MERTK",
+          "TLR4",
+          "NFKB1"
+        ],
+        "mechanism": "Defective GAS6-AXL/MERTK signaling in RPE and mononuclear phagocytes reduces efferocytosis of apoptotic debris, increasing TLR4-NFKB1 activation and drusen-like inflammatory debris accumulation that accelerates GA."
+      },
+      {
+        "mech_idx": 21,
+        "mech_key": "M21",
+        "bucket": 3,
+        "raw_rank": 13,
+        "oa_rank": 9,
+        "key_players": [
+          "CNN2",
+          "RHOA",
+          "ROCK1",
+          "MMP9"
+        ],
+        "mechanism": "AMD-risk CNN2 loss-of-function in mononuclear phagocytes increases RHOA/ROCK1-dependent podosome formation, macrophage migration and MMP9-mediated inflammatory remodeling at the RPE-Bruch membrane interface."
+      },
+      {
+        "mech_idx": 25,
+        "mech_key": "M25",
+        "bucket": 3,
+        "raw_rank": 15,
+        "oa_rank": 6,
+        "key_players": [
+          "ABCA1",
+          "LIPC",
+          "CETP",
+          "APOE"
+        ],
+        "mechanism": "Reduced ABCA1-mediated cholesterol efflux combined with LIPC and CETP risk-allele-driven HDL remodeling and APOE-containing lipoprotein retention increases esterified cholesterol deposition in Bruch's membrane, physically blocking diffusional transport and nucleating drusen that precede GA."
+      }
+    ],
+    "demoted_from_top10": [
+      "M00",
+      "M04",
+      "M09",
+      "M12"
+    ]
+  }
+}

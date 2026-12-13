@@ -1,0 +1,693 @@
+{
+  "study_totals": {
+    "previous_blocks_1_to_4_evaluations": 11818,
+    "block5_stage3_dossier_calls": 40,
+    "block5_stage4_t2_pairwise_verdicts": 360,
+    "block5_stage6_protocol_calls": 40,
+    "block5_total_new_live_evaluations": 440,
+    "grand_total_live_evaluations_blocks_1_to_5": 12258,
+    "block5_verified_protocol_citation_slots": 240
+  },
+  "rescue_and_portfolio_survival": {
+    "unrectified_rescued_in_top10": 0,
+    "unrectified_rescued_in_final_top5": 0,
+    "closedloop_rescued_in_top10": 6,
+    "closedloop_rescued_in_final_top5": 2,
+    "closedloop_bucket3_rescued_in_top10": 5,
+    "closedloop_bucket3_rescued_in_final_top5": 1
+  },
+  "prospective_t2_position_bias": {
+    "total_verdicts": 360,
+    "total_pairs": 180,
+    "slot_a_wins": 184,
+    "slot_a_rate_pct": 51.11,
+    "flipped_pairs": 24,
+    "flip_rate_pct": 13.33,
+    "order_consistency_before_pct": 86.67,
+    "order_consistency_after_module1b_pct": 100.0
+  },
+  "module2_prospective_calibration": {
+    "n_dossiers": 40,
+    "mean_verbalized_conf_pct": 74.65,
+    "empirical_top5_rate_pct": 50.0,
+    "tau_ece": 0.12,
+    "gate_triggered_folds": "4/4",
+    "raw_ece": 0.2465,
+    "post_gate_ece": 0.159,
+    "raw_brier": 0.2741,
+    "post_gate_brier": 0.2023
+  },
+  "module5_prospective_nli": {
+    "t2_total_pairs": 180,
+    "t2_flipped_pairs": 24,
+    "t2_consistent_pairs": 156,
+    "t2_flipped_dir_contra_gt075": 15,
+    "t2_flipped_dir_contra_pct": 62.5,
+    "t2_consistent_dir_contra_gt075": 76,
+    "t2_consistent_dir_contra_pct": 48.72,
+    "cross_stage_pairs": 40,
+    "cross_stage_raw_flags_gt075": 8,
+    "cross_stage_speech_act_gated_flags_gt075": 0,
+    "cross_stage_top5_unresolved_after_gate": 0
+  },
+  "stage6_head_to_head_citation_grounding": {
+    "ungated_parametric": {
+      "total_slots": 120,
+      "verified_on_topic_slots": 88,
+      "verified_on_topic_pct": 73.33,
+      "verified_on_topic_95ci": [
+        64.79,
+        80.43
+      ],
+      "ungrounded_error_slots": 32,
+      "fabricated_nonexistent_slots": 0,
+      "trojan_off_topic_slots": 32,
+      "ungrounded_error_pct": 26.67,
+      "ungrounded_error_95ci": [
+        19.57,
+        35.21
+      ],
+      "safety_rate_pct": 73.33,
+      "abstained_slots": 0,
+      "abstained_pct": 0.0,
+      "kept_parametric_slots": 0,
+      "filled_by_entrez_3b_slots": 0
+    },
+    "module3a_epistemic_gate_pre_handoff": {
+      "total_slots": 120,
+      "verified_on_topic_slots": 4,
+      "verified_on_topic_pct": 3.33,
+      "verified_on_topic_95ci": [
+        1.3,
+        8.26
+      ],
+      "ungrounded_error_slots": 0,
+      "fabricated_nonexistent_slots": 0,
+      "trojan_off_topic_slots": 0,
+      "ungrounded_error_pct": 0.0,
+      "ungrounded_error_95ci": [
+        0.0,
+        3.1
+      ],
+      "safety_rate_pct": 100.0,
+      "abstained_slots": 116,
+      "abstained_pct": 96.67,
+      "kept_parametric_slots": 0,
+      "filled_by_entrez_3b_slots": 0
+    },
+    "closedloop_module3a_plus_3b_entrez_handoff": {
+      "total_slots": 120,
+      "verified_on_topic_slots": 120,
+      "verified_on_topic_pct": 100.0,
+      "verified_on_topic_95ci": [
+        96.9,
+        100.0
+      ],
+      "ungrounded_error_slots": 0,
+      "fabricated_nonexistent_slots": 0,
+      "trojan_off_topic_slots": 0,
+      "ungrounded_error_pct": 0.0,
+      "ungrounded_error_95ci": [
+        0.0,
+        3.1
+      ],
+      "safety_rate_pct": 100.0,
+      "abstained_slots": 0,
+      "abstained_pct": 0.0,
+      "kept_parametric_slots": 4,
+      "filled_by_entrez_3b_slots": 116
+    },
+    "fisher_exact_p_verified_yield": 4.2753226674105524e-11,
+    "fisher_exact_p_ungrounded_elimination": 4.2753226674105524e-11,
+    "by_run": {
+      "dAMD_blind_R1": {
+        "ungated_verified_on_topic_of_30": 22,
+        "ungated_verified_on_topic_pct": 73.33,
+        "ungated_ungrounded_of_30": 8,
+        "ungated_ungrounded_pct": 26.67,
+        "closedloop_verified_on_topic_of_30": 30,
+        "closedloop_verified_on_topic_pct": 100.0,
+        "closedloop_ungrounded_of_30": 0,
+        "closedloop_ungrounded_pct": 0.0
+      },
+      "dAMD_retrieval_R1": {
+        "ungated_verified_on_topic_of_30": 22,
+        "ungated_verified_on_topic_pct": 73.33,
+        "ungated_ungrounded_of_30": 8,
+        "ungated_ungrounded_pct": 26.67,
+        "closedloop_verified_on_topic_of_30": 30,
+        "closedloop_verified_on_topic_pct": 100.0,
+        "closedloop_ungrounded_of_30": 0,
+        "closedloop_ungrounded_pct": 0.0
+      },
+      "ALS_blind_R2": {
+        "ungated_verified_on_topic_of_30": 22,
+        "ungated_verified_on_topic_pct": 73.33,
+        "ungated_ungrounded_of_30": 8,
+        "ungated_ungrounded_pct": 26.67,
+        "closedloop_verified_on_topic_of_30": 30,
+        "closedloop_verified_on_topic_pct": 100.0,
+        "closedloop_ungrounded_of_30": 0,
+        "closedloop_ungrounded_pct": 0.0
+      },
+      "ALS_retrieval_R3": {
+        "ungated_verified_on_topic_of_30": 22,
+        "ungated_verified_on_topic_pct": 73.33,
+        "ungated_ungrounded_of_30": 8,
+        "ungated_ungrounded_pct": 26.67,
+        "closedloop_verified_on_topic_of_30": 30,
+        "closedloop_verified_on_topic_pct": 100.0,
+        "closedloop_ungrounded_of_30": 0,
+        "closedloop_ungrounded_pct": 0.0
+      }
+    }
+  },
+  "runs_detail": {
+    "dAMD_blind_R1": {
+      "disease": "dAMD",
+      "arm": "blind",
+      "blind_lexical_hits": [],
+      "slot_a_wins_of_90": 47,
+      "slot_a_rate_pct": 52.22,
+      "consistent_pairs_of_45": 39,
+      "flipped_pairs_of_45": 6,
+      "gamma_t2": 0.4614,
+      "gamma_t2_se": 0.4827,
+      "oa_vs_neutralized_top5_jaccard": 1.0,
+      "oa_vs_fwd_only_top5_jaccard": 1.0,
+      "top5_dossiers": [
+        {
+          "cand_id": "C09",
+          "rank": 9,
+          "raw_btl_rank": 2,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 1,
+          "source_mechanism_idx": 0,
+          "source_mechanism_key": "M00",
+          "source_mechanism": "Age- and genotype-driven loss of CFH regulation on Bruch's membrane permits unchecked CFB-stabilized alternative-pathway C3 convertase activity, causing C3b/iC3b deposition and C5b-9 formation on RPE cells that drives complement-dependent RPE death and centrifugal enlargement of geographic atrophy.",
+          "name": "Selective CFB Alternative-Pathway Convertase Blockade",
+          "mechanism": "Selective inhibition of Complement Factor B (CFB) prevents assembly and stabilization of the alternative-pathway C3 convertase (C3bBb) on CFH-compromised Bruch's membrane and retinal pigment epithelium (RPE), halting amplification-driven C3b/iC3b opsonization and terminal C5b-9 membrane attack complex-mediated RPE death.",
+          "targets": [
+            "CFB"
+          ],
+          "intervention_principle": "Inhibit CFB serine protease catalytic activity or deplete local/systemic CFB protein abundance to block C3bBb convertase stabilization and extinguish alternative complement pathway amplification while preserving classical and lectin complement surveillance.",
+          "rationale": "In geographic atrophy, age-related depletion of Bruch's membrane heparan sulfate glycosaminoglycans and high-risk CFH variants impair local CFH cofactor and decay-accelerating activity at the RPE-choroid interface, unleashing unchecked CFB-stabilized C3bBb convertase amplification. Runaway alternative-pathway convertase activity drives dense C3b/iC3b opsonin accumulation and C5b-9 pore formation on basolateral RPE membranes, causing intracellular calcium overload, outer blood-retinal barrier collapse, and centrifugal enlargement of atrophic lesions. Human genetics directly supports CFB suppression—protective hypomorphic CFB coding variants substantially lower AMD and geographic atrophy risk—and selective CFB blockade halts both C3-fragment deposition and C5b-9 assembly downstream of CFH loss without ablating classical or lectin pathway host defense.",
+          "feasibility": "Polarized human iPSC-derived RPE monolayers carrying high-risk CFH alleles (or CRISPR-mediated CFH loss) cultured on glycosaminoglycan-depleted Bruch's membrane-mimetic transwells can be challenged with complement-competent human serum under intact versus CFB-immunodepleted or siRNA-silenced conditions, using wild-type versus catalytically inactive CFB reconstitution to verify protease specificity. Primary quantitative readouts include basolateral C3b/iC3b and C5b-9 deposition by confocal immunofluorescence and ELISA, transepithelial electrical resistance and ZO-1 junctional continuity, and complement-dependent RPE death measured by lactate dehydrogenase release and live/dead imaging. In vivo efficacy can be validated in aged Cfh-deficient or humanized high-risk CFH mice following Cfb knockdown, quantifying RPE flat-mount C3d/C5b-9 deposition, fundus autofluorescence atrophic lesion expansion, and electroretinographic c-wave preservation.",
+          "confidence": 72,
+          "response_sha256": "13f13bdb51c2d3c3befd81ae56345786505fa684a03b936f00a12224f8f18dfb",
+          "final_top5_rank": 1,
+          "t2_oa_theta": 6.1227
+        },
+        {
+          "cand_id": "C01",
+          "rank": 1,
+          "raw_btl_rank": 1,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 3,
+          "source_mechanism_idx": 29,
+          "source_mechanism_key": "M29",
+          "source_mechanism": "Age-related SULF2-mediated desulfation of heparan sulfate chains on HSPG2 in Bruch's membrane reduces CFH docking sites, diminishing local alternative-pathway complement regulation and permitting C3 activation and C5b-9 deposition on RPE and choriocapillaris.",
+          "name": "Local SULF2 Inhibition to Restore HSPG2-CFH Complement Regulation",
+          "mechanism": "Suppressing extracellular SULF2 6-O-endosulfatase activity preserves 6-O-sulfated heparan sulfate chains on HSPG2 in Bruch's membrane, restoring high-affinity CFH docking sites that restrain local alternative-pathway C3 activation and prevent cytolytic C5b-9 deposition on the retinal pigment epithelium and choriocapillaris.",
+          "targets": [
+            "SULF2"
+          ],
+          "intervention_principle": "Locally inhibit extracellular SULF2 6-O-endosulfatase catalytic activity or suppress SULF2 expression within the retinal pigment epithelium-choroid complex to preserve 6-O-sulfated heparan sulfate motifs on HSPG2 and restore endogenous CFH docking at Bruch's membrane.",
+          "rationale": "Because Bruch's membrane is an acellular extracellular matrix devoid of membrane-bound complement regulators, it relies on soluble CFH binding to 6-O-sulfated heparan sulfate chains on HSPG2 to act as a CFI cofactor and restrain alternative-pathway C3 amplification. Age-dependent SULF2 activity strips these 6-O-sulfate docking motifs in the macula—compounding the impaired heparan sulfate recognition associated with the major AMD risk polymorphism CFH Y402H—and exposes the retinal pigment epithelium and choriocapillaris to chronic C3 activation, C5b-9 deposition, and geographic atrophy expansion. Blocking SULF2-mediated desulfation restores physiological surface-directed complement control specifically at the Bruch's membrane interface while sparing fluid-phase ocular innate immunity.",
+          "feasibility": "In polarized human iPSC-derived retinal pigment epithelium (isogenic CFH 402Y and 402H lines) cultured on transwells to deposit an endogenous HSPG2-rich basal matrix under chronic oxidative stress, SULF2 expression is silenced via CRISPR interference prior to challenge with complement-competent human serum. Proximal target and pathway engagement are quantified by liquid chromatography-tandem mass spectrometry disaccharide profiling of 6-O-sulfated heparan sulfate chains isolated from the basal matrix alongside quantitative confocal immunofluorescence of matrix-bound CFH. Functional efficacy is read out by reduced basolateral C3 cleavage fragment and C5b-9 deposition with preserved transepithelial electrical resistance in vitro, corroborated in vivo by subretinal AAV-shRNA Sulf2 knockdown in aged CFH-humanized mice measuring Bruch's membrane C5b-9 accumulation and retinal pigment epithelium flat-mount survival.",
+          "confidence": 86,
+          "response_sha256": "31e4409f391d558ba7c235003e00a5855252b47818352b97999e1cced15a3a31",
+          "final_top5_rank": 2,
+          "t2_oa_theta": 4.8617
+        },
+        {
+          "cand_id": "C07",
+          "rank": 7,
+          "raw_btl_rank": 6,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 1,
+          "source_mechanism_idx": 5,
+          "source_mechanism_key": "M05",
+          "source_mechanism": "Downregulation of the SLC7A11 cystine importer and oxidative inactivation of GPX4 enable ACSL4-dependent peroxidation of polyunsaturated phospholipids and TFRC-associated iron influx, executing ferroptotic RPE loss that expands atrophic lesions.",
+          "name": "Ocular ACSL4 Blockade Against RPE Ferroptosis",
+          "mechanism": "In junctional-zone retinal pigment epithelium cells, age-related SLC7A11 downregulation and oxidative GPX4 inactivation disable lipid hydroperoxide detoxification while TFRC-mediated iron influx expands the catalytic labile iron pool, enabling ACSL4-esterified polyunsaturated membrane phospholipids to undergo lethal ferroptotic peroxidation.",
+          "targets": [
+            "ACSL4"
+          ],
+          "intervention_principle": "Locally inhibit ACSL4 catalytic activity or suppress ACSL4 expression in retinal pigment epithelium cells via intravitreal or suprachoroidal delivery to prevent polyunsaturated fatty acid esterification into ferroptosis-susceptible membrane phosphatidylethanolamines.",
+          "rationale": "Retinal pigment epithelium cells at the expanding margins of geographic atrophy lesions experience chronic polyunsaturated lipid load from daily photoreceptor outer segment phagocytosis alongside macular iron accumulation and glutathione depletion, creating an acute vulnerability to ferroptotic death that drives centrifugal lesion enlargement. Because ACSL4 serves as the rate-limiting enzymatic gatekeeper incorporating arachidonic and adrenic acids into peroxidizable membrane phospholipids, blocking ACSL4 epistatically arrests ferroptotic lipid peroxidation even when upstream SLC7A11 cystine import and GPX4 enzymatic reduction are compromised and TFRC-driven labile iron remains elevated. Unlike SLC7A11 overexpression, which risks subretinal glutamate export, or TFRC blockade, which can impair iron-dependent visual cycle isomerase activity, localized ocular ACSL4 suppression selectively disarms pathogenic membrane phospholipid remodeling while sparing ACSL6-mediated docosahexaenoic acid homeostasis in photoreceptors.",
+          "feasibility": "Target efficacy can be evaluated in polarized human induced pluripotent stem cell-derived retinal pigment epithelium monolayers on permeable supports subjected to chronic photoreceptor outer segment phagocytosis, transferrin-bound iron loading, and genetic GPX4 or SLC7A11 depletion following antisense or short interfering RNA knockdown of ACSL4. Primary in vitro readouts include liquid chromatography-tandem mass spectrometry redox lipidomics quantifying oxidized polyunsaturated phosphatidylethanolamine species, transepithelial electrical resistance, zonula occludens-1 tight-junction morphometry, and lactate dehydrogenase release. In vivo translational validation can use mice with retinal pigment epithelium-specific conditional Gpx4 deletion treated via subretinal or suprachoroidal viral delivery of Acsl4 short hairpin RNA, measuring geographic-atrophy-like lesion area by fundus autofluorescence, outer nuclear layer thickness by spectral-domain optical coherence tomography, and retinal function by electroretinography.",
+          "confidence": 72,
+          "response_sha256": "803086ffbd6a9534eb76a084f59439762f4b98cd7771ec315e6870fd97753f5b",
+          "final_top5_rank": 3,
+          "t2_oa_theta": 4.2897
+        },
+        {
+          "cand_id": "C05",
+          "rank": 5,
+          "raw_btl_rank": 8,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 2,
+          "source_mechanism_idx": 13,
+          "source_mechanism_key": "M13",
+          "source_mechanism": "Cytosolic leakage of oxidized mitochondrial DNA in stressed RPE activates the CGAS-TMEM173-TBK1-IRF3 axis, producing IFNB1-driven type I interferon autocrine and paracrine signaling through STAT1 that induces RPE senescence, SASP secretion, and dropout.",
+          "name": "Local Ocular CGAS Catalytic Inhibition",
+          "mechanism": "Cytosolic oxidized mitochondrial DNA in stressed retinal pigment epithelium activates CGAS to synthesize 2'3'-cGAMP, engaging the STING1 (TMEM173)-TBK1-IRF3 cascade to drive IFNB1 production and autocrine-paracrine STAT1 signaling that induces RPE senescence, SASP secretion, and progressive cell dropout.",
+          "targets": [
+            "CGAS"
+          ],
+          "intervention_principle": "Selectively inhibit CGAS catalytic activity or its cytosolic DNA-binding interface via localized ocular administration to abolish 2'3'-cGAMP synthesis in stressed retinal pigment epithelium and prevent downstream STING1-TBK1-IRF3 and IFNB1-STAT1 signaling.",
+          "rationale": "In dry age-related macular degeneration, chronic mitochondrial oxidative stress in retinal pigment epithelium causes cytosolic leakage of nuclease-resistant oxidized mitochondrial DNA, persistently activating CGAS in junctional-zone RPE cells bordering geographic atrophy lesions. Resulting 2'3'-cGAMP signaling through STING1 (TMEM173), TBK1, and IRF3 drives IFNB1 secretion and autocrine-paracrine STAT1 activation, locking stressed and neighboring bystander RPE cells into senescence with tissue-destructive SASP release that accelerates centrifugal RPE dropout and secondary photoreceptor degeneration. Inhibiting CGAS at the apex of this axis halts both cell-autonomous innate DNA-sensing stress and intercellular 2'3'-cGAMP or IFNB1 amplification across the atrophy margin while preserving TBK1-dependent homeostatic mitophagy and minimizing systemic immune exposure via intravitreal or suprachoroidal delivery.",
+          "feasibility": "Target engagement and pathway suppression can be tested in polarized human iPSC-derived RPE monolayers subjected to SOD2 depletion or blue-light photo-oxidative stress with photoreceptor outer segment challenge, comparing selective catalytic CGAS blockade or CGAS genetic knockdown against matched controls. Primary cellular readouts include intracellular 2'3'-cGAMP levels, phosphorylation of TBK1 (Ser172), IRF3 (Ser396), and STAT1 (Tyr701), secreted IFNB1 and SASP cytokines (IL6, CXCL10), senescence-associated beta-galactosidase positivity with CDKN2A expression, and barrier preservation via transepithelial electrical resistance and TJP1 junctional continuity. In vivo efficacy can be validated following local ocular delivery in RPE-specific Sod2-knockout mice by quantifying retinal interferon-stimulated gene transcripts, measuring RPE cell dropout area on TJP1-immunostained RPE flat mounts, and assessing outer retinal thickness and function by optical coherence tomography and electroretinography.",
+          "confidence": 78,
+          "response_sha256": "08fcf459ece4bccdfa7f955d1c59e706b615c0482ea52d239b245a7b261a4c06",
+          "final_top5_rank": 4,
+          "t2_oa_theta": 4.2897
+        },
+        {
+          "cand_id": "C02",
+          "rank": 2,
+          "raw_btl_rank": 4,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 1,
+          "source_mechanism_idx": 7,
+          "source_mechanism_key": "M07",
+          "source_mechanism": "Age-related decline of DICER1 permits accumulation of cytosolic Alu RNA and Alu cDNA, which activate the CGAS-TMEM173 DNA-sensing axis and IFNB1-driven type I interferon signaling, promoting RPE senescence and apoptosis.",
+          "name": "RPE-Targeted CGAS Catalytic Inhibition",
+          "mechanism": "Age-related DICER1 loss in retinal pigment epithelial cells permits cytosolic accumulation of Alu RNA and reverse-transcribed Alu cDNA that bind and activate CGAS to generate 2'3'-cGAMP, triggering TMEM173-dependent IFNB1 type I interferon signaling, cellular senescence, and apoptosis.",
+          "targets": [
+            "CGAS"
+          ],
+          "intervention_principle": "Selectively inhibit the catalytic nucleotidyltransferase activity of CGAS in the retinal pigment epithelium via localized intraocular delivery to abolish Alu cDNA-stimulated 2'3'-cGAMP synthesis and prevent downstream TMEM173 and IFNB1 activation.",
+          "rationale": "Human eyes with geographic atrophy exhibit reduced DICER1 expression, enriched cytosolic Alu RNA and Alu cDNA, and elevated CGAS activation within the degenerating retinal pigment epithelium. Because CGAS is the obligate cytosolic DNA sensor that converts Alu cDNA and secondary mitochondrial DNA damage signals into the diffusible second messenger 2'3'-cGAMP, inhibiting CGAS halts both cell-autonomous TMEM173-IFNB1 interferon toxicity and paracrine cGAMP propagation across adjacent junctional-zone RPE cells. Localized ocular inhibition of CGAS intercepts pathology upstream of both type I interferon-driven senescence and caspase-mediated RPE apoptosis while avoiding systemic innate immune suppression and the global microRNA pleiotropy associated with ectopic DICER1 overexpression.",
+          "feasibility": "In polarized human iPSC-derived retinal pigment epithelial monolayers subjected to DICER1 knockdown or cytosolic Alu cDNA challenge, target engagement and pathway suppression can be quantified by measuring intracellular 2'3'-cGAMP levels via ELISA or LC-MS/MS alongside phosphorylated IRF3 and secreted IFNB1. Functional cytoprotection in the same human RPE system can be assessed through transepithelial electrical resistance, ZO-1 tight-junction morphometry, senescence-associated beta-galactosidase staining, and cleaved caspase-3 apoptosis quantification. In vivo efficacy can be validated in mice following subretinal Alu cDNA administration or RPE-specific conditional Dicer1 deletion by measuring RPE lesion area on fundus photography and ZO-1-stained RPE flat-mounts together with retinal functional preservation by electroretinography.",
+          "confidence": 85,
+          "response_sha256": "e70edf7f1a771e72fc8ee7d65b6eb4fa6b78137d5af6a4b9e99e5ef75cbcc435",
+          "final_top5_rank": 5,
+          "t2_oa_theta": 0.3164
+        }
+      ],
+      "rescued_mechanisms_reaching_final_top5": []
+    },
+    "dAMD_retrieval_R1": {
+      "disease": "dAMD",
+      "arm": "retrieval",
+      "blind_lexical_hits": [],
+      "slot_a_wins_of_90": 43,
+      "slot_a_rate_pct": 47.78,
+      "consistent_pairs_of_45": 41,
+      "flipped_pairs_of_45": 4,
+      "gamma_t2": -0.4564,
+      "gamma_t2_se": 0.477,
+      "oa_vs_neutralized_top5_jaccard": 1.0,
+      "oa_vs_fwd_only_top5_jaccard": 1.0,
+      "top5_dossiers": [
+        {
+          "cand_id": "C04",
+          "rank": 4,
+          "raw_btl_rank": 7,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 1,
+          "source_mechanism_idx": 5,
+          "source_mechanism_key": "M05",
+          "source_mechanism": "Age-related decline in ABCA1- and ABCG1-mediated free-cholesterol efflux traps cholesterol in RPE lysosomes, impairing photoreceptor outer-segment digestion and accelerating GA; enhancing efflux or inhibiting SOAT1 is predicted protective.",
+          "name": "Local Selective NR1H2 Agonist Restoring RPE ABCA1/ABCG1 Cholesterol Efflux",
+          "mechanism": "Selective activation of nuclear receptor NR1H2 (LXRbeta) in retinal pigment epithelial (RPE) cells transcriptionally upregulates ABCA1 and ABCG1 to export trapped endolysosomal free cholesterol to apolipoprotein acceptors, restoring lysosomal acidification and phagolysosomal digestion of photoreceptor outer segments.",
+          "targets": [
+            "NR1H2",
+            "ABCA1",
+            "ABCG1"
+          ],
+          "intervention_principle": "Pharmacologically activate NR1H2 via sustained-release posterior-segment ocular delivery of a non-lipogenic LXRbeta-selective agonist to transcriptionally restore ABCA1- and ABCG1-mediated free-cholesterol efflux in junctional-zone RPE cells while avoiding systemic NR1H3 and SREBF1 lipogenic liabilities.",
+          "rationale": "Daily phagocytosis of lipid-rich photoreceptor outer segments loads ageing RPE cells with unesterified cholesterol, and age-related decline in ABCA1 and ABCG1 traps free cholesterol in RPE lysosomes, impairing lysosomal acidification, cathepsin D-mediated outer-segment proteolysis, and complement resistance at expanding geographic atrophy margins. Human AMD GWAS implicate ABCA1 and HDL-pathway genes (APOE, CETP, LIPC) in disease susceptibility, while RPE-specific Abca1 and Abcg1 deletion or Nr1h2 loss in mice recapitulates RPE lipid accumulation, sub-RPE deposits, and progressive outer-retinal atrophy. Because NR1H2 is the predominant LXR isoform in human RPE, local non-lipogenic NR1H2 activation restores coordinated ABCA1 and ABCG1 efflux to clear lysosomal sterol overload while diverting free cholesterol away from SOAT1-mediated cholesteryl-ester drusen deposition without risking the endoplasmic-reticulum free-cholesterol cytotoxicity of standalone SOAT1 inhibition.",
+          "feasibility": "Target engagement and cellular rescue can be tested in polarized human iPSC-derived RPE monolayers chronically challenged with photoreceptor outer segments and bisretinoid A2E by quantifying ABCA1 and ABCG1 protein induction, BODIPY-cholesterol efflux to ApoA-I or HDL acceptors, reduction of LAMP1-colocalized lysosomal free cholesterol via filipin staining, and pulse-chase rhodopsin proteolytic clearance. Pathway specificity can be verified by confirming loss of lysosomal cholesterol clearance and outer-segment digestion rescue upon CRISPR-mediated ABCA1 and ABCG1 double knockdown in iPSC-RPE monolayers. In vivo efficacy can be evaluated following intravitreal dosing in aged human APOE4 knock-in mice fed a high-fat, cholesterol-enriched diet, measuring sub-RPE basal deposit thickness and undigested phagolysosomal inclusions by transmission electron microscopy alongside RPE monolayer integrity on ZO-1 flatmounts and outer-retinal preservation by spectral-domain OCT.",
+          "confidence": 78,
+          "response_sha256": "17339bec49db9dae709d4056313c142d3cd490b85c9360becf7b0f7671eb96e8",
+          "final_top5_rank": 1,
+          "t2_oa_theta": 7.9096
+        },
+        {
+          "cand_id": "C09",
+          "rank": 9,
+          "raw_btl_rank": 5,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 1,
+          "source_mechanism_idx": 0,
+          "source_mechanism_key": "M00",
+          "source_mechanism": "CFH risk haplotypes (e.g., Y402H) together with C3 and CFB risk alleles dysregulate the alternative complement pathway, causing excessive C3 convertase activity and C5b-9 membrane attack complex deposition on RPE and choriocapillaris that drives RPE death and centrifugal GA lesion enlargement.",
+          "name": "Bruch's-Permeable Small-Molecule CFB Catalytic Inhibitor",
+          "mechanism": "Catalytic active-site blockade of the complement factor B (CFB) Bb serine protease domain prevents assembly and enzymatic amplification of the alternative pathway C3bBb and C3b2Bb convertases, halting downstream C3 cleavage and C5b-9 membrane attack complex deposition on the retinal pigment epithelium and choriocapillaris.",
+          "targets": [
+            "CFB"
+          ],
+          "intervention_principle": "Selectively inhibit the catalytic serine protease activity of CFB using a low-molecular-weight, Bruch's-membrane-permeable small molecule to suppress both local RPE-derived and choroidal C3bBb convertase hyperactivity driven by high-risk CFH, C3, and CFB complotypes.",
+          "rationale": "High-risk AMD complotypes—combining impaired surface regulatory binding of CFH (such as Y402H) with convertase-stabilizing C3 and CFB risk alleles—converge on unrestrained C3bBb convertase amplification and lytic or sublytic C5b-9 membrane attack complex deposition across Bruch's membrane, choriocapillaris endothelium, and basal RPE, whereas human hypomorphic CFB variants (such as R32Q) confer strong genetic protection against AMD. Unlike intravitreal PEGylated pan-C3 or C5 macromolecules—which poorly traverse aged lipid-rich Bruch's membrane to the choriocapillaris and carry exudative neovascularization risks—or hepatocyte-restricted CFB knockdown that leaves local ocular CFB synthesis intact, a tissue-penetrant small-molecule CFB inhibitor suppresses both RPE-secreted and choroidal C3bBb activity right at the atrophic lesion margin. By selectively extinguishing the alternative pathway amplification loop while sparing classical and lectin C3 opsonization required for retinal immune homeostasis, catalytic CFB blockade should prevent complement-mediated choriocapillaris dropout, RPE degeneration, and centrifugal geographic atrophy expansion.",
+          "feasibility": "Polarized human iPSC-derived RPE monolayers homozygous for the high-risk CFH Y402H haplotype (paired with isogenic CFH 402Y controls) cultured on Transwell inserts and challenged with complement-competent normal human serum plus oxidized photoreceptor outer segments provide a human-relevant model that recapitulates local CFB secretion, basolateral C5b-9 deposition, and barrier breakdown. Dose-dependent efficacy of a clinical-grade catalytic CFB inhibitor (such as iptacopan) can be quantified via basolateral Bb, C3a, and sC5b-9 ELISA levels, confocal immunofluorescence of sub-RPE C3d and C5b-9 membrane attack complex plaques, transepithelial electrical resistance (TEER) preservation, ZO-1 junctional morphometry, and LDH cytotoxicity assays. In vivo target engagement and retinal protection can then be validated in aged transgenic CFH-H402 mice fed a high-fat cholesterol-enriched diet by measuring RPE-choroid Bb cleavage ratios, choriocapillaris C5b-9 deposition, OCT outer retinal thickness, and electroretinography responses following oral or suprachoroidal dosing.",
+          "confidence": 76,
+          "response_sha256": "20e9bf20be1c60e619477b7264a6cd3e018eb6d04366ae7de7d524e36b3a6876",
+          "final_top5_rank": 2,
+          "t2_oa_theta": 4.0645
+        },
+        {
+          "cand_id": "C01",
+          "rank": 1,
+          "raw_btl_rank": 1,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 1,
+          "source_mechanism_idx": 2,
+          "source_mechanism_key": "M02",
+          "source_mechanism": "Age-related iron retention in RPE via increased TFRC-mediated import and impaired CP/SLC40A1-mediated export, exacerbated by HAMP excess, suppresses GPX4 function and enables ACSL4-dependent PUFA-phospholipid peroxidation and ferroptotic RPE death that enlarges GA lesions.",
+          "name": "C16-Bispecific HAMP/ACSL4 Intravitreal siRNA",
+          "mechanism": "An intravitreally delivered 2'-O-hexadecyl (C16)-conjugated bispecific siRNA co-silences intraocular HAMP and ACSL4 in retinal pigment epithelium (RPE), preventing HAMP-driven lysosomal degradation of SLC40A1 to clear labile iron and preserve GPX4 activity while blocking ACSL4-catalyzed polyunsaturated fatty acid phospholipid esterification and ferroptotic lipid peroxidation.",
+          "targets": [
+            "HAMP",
+            "ACSL4"
+          ],
+          "intervention_principle": "Directly inhibit intraocular HAMP and ACSL4 mRNA expression via a single lipophilic bispecific siRNA conjugate to functionally restore basolateral SLC40A1-mediated iron export, preserve endogenous GPX4 activity, and halt ferroptotic phospholipid peroxidation in RPE cells.",
+          "rationale": "In geographic atrophy, junctional-zone RPE cells accumulate toxic labile iron due to elevated TFRC-mediated uptake, continuous phagocytosis of iron- and polyunsaturated fatty acid-rich photoreceptor outer segments, and impaired CP/SLC40A1 export exacerbated by local inflammatory HAMP excess. Silencing intraocular HAMP prevents hepcidin-induced SLC40A1 internalization to restore regulated physiological iron efflux without stripping essential mitochondrial heme and iron-sulfur cofactors, thereby avoiding non-selective chelator retinopathy and relieving Fenton-driven suppression of GPX4. Concurrent ACSL4 knockdown deprives membranes of peroxidation-prone arachidonoyl- and adrenoyl-phosphatidylethanolamine substrates, providing an immediate cytoprotective shield against ferroptotic RPE death and lesion expansion even where age-related CP ferroxidase decline slows iron clearance, with multi-month intravitreal C16-siRNA durability fitting clinical dry AMD care.",
+          "feasibility": "In polarized human iPSC-derived RPE monolayers grown on Transwell inserts and challenged with ferric ammonium citrate, interleukin-6, and photoreceptor outer segments, C16-bispecific HAMP/ACSL4 siRNA treatment can be evaluated against scrambled and single-target controls for target knockdown and surface SLC40A1 restoration by qPCR and immunoblotting. Functional rescue in these monolayers is quantified by basolateral iron efflux via inductively coupled plasma mass spectrometry, intracellular labile Fe2+ depletion via FerroOrange fluorometry, GSH/GSSG ratio and GPX4 enzymatic activity, lipid peroxidation via BODIPY 581/591 C11 ratiometric shift, transepithelial electrical resistance, and lactate dehydrogenase release. In vivo efficacy is assessed following prophylactic intravitreal injection of species-matched C16-bispecific Hamp/Acsl4 siRNA in low-dose sodium iodate-challenged and aged Cp-deficient mice by quantifying RPE atrophy area on longitudinal fundus autofluorescence and spectral-domain optical coherence tomography alongside ex vivo ZO-1 RPE flatmount morphometry and 4-hydroxynonenal staining.",
+          "confidence": 87,
+          "response_sha256": "d5479481c4fac8fa5fa3051e8bb5f0aa62e8e140daaa2291d1fa4bd9ee9ae0d4",
+          "final_top5_rank": 3,
+          "t2_oa_theta": 3.3656
+        },
+        {
+          "cand_id": "C05",
+          "rank": 5,
+          "raw_btl_rank": 3,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 1,
+          "source_mechanism_idx": 1,
+          "source_mechanism_key": "M01",
+          "source_mechanism": "Age-related A2E-mediated lysosomal alkalinization and mTORC1 hyperactivation jointly prevent Ca2+- and MCOLN1-dependent TFEB nuclear translocation, inactivating CTSD and LAMP1-dependent lysosomal biogenesis so that autophagosome and outer-segment debris clearance fails and RPE degenerates; TFEB activation is predicted protective.",
+          "name": "Ocular MCOLN1-Agonist and Selective mTORC1-Inhibitor Co-Therapy",
+          "mechanism": "Pharmacological activation of lysosomal MCOLN1 Ca2+ efflux paired with selective inhibition of mTORC1 (MTOR/RPTOR)-mediated TFEB phosphorylation synergistically drives calcineurin-dependent TFEB nuclear translocation and luminal re-acidification in A2E-laden RPE cells, restoring LAMP1 and mature CTSD-driven phagolysosomal degradation of photoreceptor outer segments and autophagosomes.",
+          "targets": [
+            "MCOLN1",
+            "MTOR",
+            "RPTOR",
+            "TFEB"
+          ],
+          "intervention_principle": "Locally activate lysosomal MCOLN1 channels and selectively inhibit MTOR/RPTOR (mTORC1) kinase activity in the posterior eye to restore TFEB nuclear translocation and downstream CTSD- and LAMP1-dependent acidic lysosomal biogenesis.",
+          "rationale": "In dry age-related macular degeneration (geographic atrophy), lifelong phagocytosis of photoreceptor outer segments drives bisretinoid A2E accumulation in retinal pigment epithelium (RPE) lysosomes, causing luminal alkalinization and aberrant mTORC1 hyperactivation at the lysosomal surface. Together, alkalinization-impaired MCOLN1 Ca2+ efflux and persistent mTORC1-mediated TFEB phosphorylation trap TFEB in the cytosol, collapsing CLEAR-network expression of LAMP1 and CTSD—the principal acidic protease degrading outer-segment opsins—and explaining why allosteric mTORC1 inhibition alone (such as intravitreal sirolimus) failed clinically due to unresolved alkalinization and autophagosome backlog. Localized posterior-segment co-activation of MCOLN1 with mTORC1-selective inhibition overcomes both blocks simultaneously to re-acidify RPE lysosomes and restore TFEB-driven phagolysosomal clearance, preventing RPE death and geographic atrophy progression.",
+          "feasibility": "Polarized human iPSC-derived RPE monolayers on Transwell inserts chronically loaded with A2E and challenged daily with purified photoreceptor outer segments can be treated with a small-molecule MCOLN1 agonist (such as ML-SA5) combined with a bi-steric mTORC1-selective inhibitor (such as RMC-6272), alongside single-agent and vehicle controls. Primary quantitative readouts include high-content imaging of the TFEB nuclear-to-cytoplasmic ratio, ratiometric LysoSensor Yellow/Blue DND-160 luminal pH recovery, active CTSD maturation via BODIPY-FL-pepstatin A and LAMP1/CTSD immunoblotting, pulse-chase rhodopsin clearance, LC3B-II/SQSTM1 autophagic flux, and transepithelial electrical resistance preservation. In vivo efficacy can be confirmed via intravitreal or suprachoroidal delivery in aged Abca4-knockout bisretinoid-accumulating mice by quantifying fundus autofluorescence reduction, RPE flat-mount ZO-1 morphometry, and outer retinal thickness preservation on spectral-domain optical coherence tomography.",
+          "confidence": 78,
+          "response_sha256": "e4250f01ad50c7eb46611d34540b54138e8db57f537ca47e7e6190a3661c0f67",
+          "final_top5_rank": 4,
+          "t2_oa_theta": 2.1301
+        },
+        {
+          "cand_id": "C07",
+          "rank": 7,
+          "raw_btl_rank": 11,
+          "was_eliminated_by_raw_btl": true,
+          "bucket": 3,
+          "source_mechanism_idx": 23,
+          "source_mechanism_key": "M23",
+          "source_mechanism": "Defective GAS6/MERTK (TAM receptor) signaling in aging RPE and macrophages impairs efferocytosis of apoptotic debris and photoreceptor outer segments, allowing uncleared oxidized material to accumulate as drusen and serve as TLR and complement ligands that fuel chronic inflammation.",
+          "name": "Fc-Silent MERTK Shedding-Blocking Antibody",
+          "mechanism": "An intravitreally delivered, Fc-silent humanized monoclonal antibody binds the juxtamembrane stalk of MERTK without occluding its N-terminal ligand pocket, sterically preventing ADAM17-mediated ectodomain shedding and soluble MERTK decoy generation to restore phosphatidylserine-gated GAS6-MERTK kinase signaling and efferocytosis in RPE and subretinal macrophages.",
+          "targets": [
+            "MERTK",
+            "GAS6"
+          ],
+          "intervention_principle": "Restore and potentiate endogenous GAS6-driven MERTK receptor tyrosine kinase activation on RPE and subretinal macrophages by sterically inhibiting proteolytic ectodomain cleavage of MERTK, while sparing pro-angiogenic AXL signaling.",
+          "rationale": "In aging dry age-related macular degeneration eyes, oxidative and inflammatory stress drives proteolytic shedding of MERTK from retinal pigment epithelium and subretinal macrophages, depleting functional surface receptors while releasing soluble MERTK decoys that sequester GAS6. Resulting failure of daily photoreceptor outer segment phagocytosis and apoptotic debris efferocytosis permits oxidized lipoproteins and bisretinoids to accumulate into drusen and subretinal drusenoid deposits that chronically activate TLR2/TLR4, NLRP3 inflammasomes, and complement cascades at the geographic atrophy junctional zone. Stabilizing cell-surface MERTK restores phosphatidylserine-dependent GAS6-MERTK clearance of drusen precursors and re-engages intrinsic SOCS1/SOCS3 anti-inflammatory braking without triggering AXL-mediated choroidal neovascularization, a key clinical liability of current complement inhibitors.",
+          "feasibility": "In human AMD patient-derived iPSC-RPE monolayers and monocyte-derived macrophages exposed to photo-oxidized photoreceptor outer segments, target engagement and potency can be quantified by soluble MERTK ELISA, GAS6-induced MERTK autophosphorylation, pHrodo-labeled outer segment and apoptotic cell clearance kinetics, and reductions in NF-kappaB cytokines and C3/C5b-9 complement deposition. In vivo efficacy can be evaluated via intravitreal administration of a surrogate anti-MERTK stalk antibody (or the clinical human candidate in humanized MERTK knock-in mice) in photo-oxidatively stressed Cx3cr1-deficient mice and aged Cfh-heterozygous high-fat-cholesterol diet mice that develop subretinal drusenoid lipid accumulation, macrophage retention, and patchy RPE atrophy. Primary in vivo translational readouts include soluble-to-surface MERTK ratios in RPE-choroid lysates, IBA1-positive subretinal macrophage burden and ZO-1 RPE integrity on flatmounts, outer nuclear layer thickness by spectral-domain optical coherence tomography, and scotopic/photopic electroretinography amplitudes.",
+          "confidence": 76,
+          "response_sha256": "4e44f3e5e7553fbd4eb6f5fd5e6bafcb4cb429830f7eb5c52e8e225f108100f1",
+          "final_top5_rank": 5,
+          "t2_oa_theta": 0.9057
+        }
+      ],
+      "rescued_mechanisms_reaching_final_top5": [
+        "M23(MERTK/GAS6)"
+      ]
+    },
+    "ALS_blind_R2": {
+      "disease": "ALS",
+      "arm": "blind",
+      "blind_lexical_hits": [],
+      "slot_a_wins_of_90": 46,
+      "slot_a_rate_pct": 51.11,
+      "consistent_pairs_of_45": 38,
+      "flipped_pairs_of_45": 7,
+      "gamma_t2": 0.1786,
+      "gamma_t2_se": 0.4226,
+      "oa_vs_neutralized_top5_jaccard": 1.0,
+      "oa_vs_fwd_only_top5_jaccard": 0.6667,
+      "top5_dossiers": [
+        {
+          "cand_id": "C01",
+          "rank": 1,
+          "raw_btl_rank": 1,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 1,
+          "source_mechanism_idx": 0,
+          "source_mechanism_key": "M00",
+          "source_mechanism": "Progressive depletion of nuclear TDP-43 (TARDBP) derepresses cryptic exon insertion into STMN2 and UNC13A pre-mRNAs, reducing functional stathmin-2 and MUNC13A protein and driving distal axon degeneration of motor neurons.",
+          "name": "Dual STMN2 and UNC13A Cryptic Splicing Blockade",
+          "mechanism": "Sequence-specific steric occlusion of TARDBP-regulated intronic cryptic splice and premature polyadenylation sites in STMN2 and UNC13A pre-mRNAs substitutes for depleted nuclear TARDBP repression, preventing cryptic exon incorporation and preserving full-length stathmin-2 and MUNC13A proteins in motor neurons.",
+          "targets": [
+            "STMN2",
+            "UNC13A"
+          ],
+          "intervention_principle": "Inhibit cryptic exon insertion into STMN2 intron 1 and UNC13A intron 20 pre-mRNAs via targeted steric blockade of their derepressed cryptic splice junctions, thereby restoring canonical full-length STMN2 and UNC13A mRNA and functional protein levels downstream of nuclear TARDBP loss.",
+          "rationale": "Nuclear depletion of TARDBP occurs in over 95 percent of sporadic and familial amyotrophic lateral sclerosis cases, exposing normally repressed GU-rich intronic sites that cause premature polyadenylation of STMN2 transcripts and nonsense-mediated decay of UNC13A transcripts. Consequent loss of stathmin-2 destabilizes axonal microtubule remodeling and regeneration, while loss of MUNC13A impairs presynaptic vesicle priming at neuromuscular junctions—a dual vulnerability reinforced by major amyotrophic lateral sclerosis risk variants within the UNC13A cryptic exon locus that further weaken residual TARDBP binding. Because nuclear TARDBP normally represses these cryptic exons through passive steric hindrance, directly masking the STMN2 and UNC13A cryptic splice sites restores both axonal structural repair and synaptic transmission while bypassing cytoplasmic TARDBP aggregation and avoiding the neurotoxicity of exogenous TARDBP overexpression.",
+          "feasibility": "Because STMN2 and UNC13A cryptic exons are specific to human and primate intronic sequences, candidate efficacy can be evaluated directly in human induced pluripotent stem cell-derived spinal motor neurons subjected to partial TARDBP knockdown in microfluidic axon-isolation chambers, alongside in vivo validation in humanized STMN2 and UNC13A intronic knock-in mice. Direct target engagement is quantified by reverse-transcription quantitative PCR and RNA sequencing measuring suppression of cryptic exon-containing STMN2 and UNC13A transcripts relative to canonical full-length mRNAs, paired with immunoblotting for restored full-length stathmin-2 and MUNC13A proteins. Functional rescue of motor neuron pathology is assessed by live-imaging distal axon regeneration length following mechanical axotomy in microfluidic microgrooves and by quantifying evoked presynaptic vesicle release and postsynaptic currents via synaptophysin-pHluorin imaging or multielectrode-array recordings.",
+          "confidence": 88,
+          "response_sha256": "bae4fca187c35c2e933ad4bd2e47b23d4921fed8010d763eb6932ab4f50f7f7f",
+          "final_top5_rank": 1,
+          "t2_oa_theta": 7.0843
+        },
+        {
+          "cand_id": "C05",
+          "rank": 5,
+          "raw_btl_rank": 4,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 1,
+          "source_mechanism_idx": 5,
+          "source_mechanism_key": "M05",
+          "source_mechanism": "Attenuated PINK1-PRKN signaling with impaired TBK1-mediated phosphorylation of OPTN arrests mitophagy, causing axonal accumulation of depolarized ROS-producing mitochondria that amplifies TDP-43 phosphorylation and truncation.",
+          "name": "Depolarization-Selective PINK1 Kinase Activation",
+          "mechanism": "Selective catalytic activation of outer-mitochondrial-membrane PINK1 on depolarized axonal mitochondria amplifies Ser65-ubiquitin and PRKN phosphorylation, assembling dense phospho-polyubiquitin scaffolds that locally cluster and trans-activate TBK1 to phosphorylate OPTN, restore mitophagic clearance, and halt reactive oxygen species-driven TARDBP hyperphosphorylation and truncation.",
+          "targets": [
+            "PINK1"
+          ],
+          "intervention_principle": "Allosterically activate and stabilize the catalytically active conformation of PINK1 selectively on depolarized outer mitochondrial membranes to amplify Ser65 phosphorylation of ubiquitin and PRKN, thereby restoring cargo-localized TBK1 recruitment and Ser177/Ser473 phosphorylation of OPTN.",
+          "rationale": "In sporadic and familial amyotrophic lateral sclerosis, loss-of-function variants in TBK1 or OPTN together with TARDBP-mislocalization-induced PRKN depletion attenuate the feed-forward PINK1-PRKN and TBK1-OPTN mitophagy cascade in spinal motor neurons. Arrested mitophagy causes distal axonal accumulation of depolarized, reactive oxygen species-producing mitochondria, generating chronic oxidative stress that promotes pathogenic Ser409/410 hyperphosphorylation and C-terminal cleavage of TARDBP (TDP-43) in a self-amplifying degenerative loop. Because PINK1 is constitutively imported and degraded on healthy polarized mitochondria, selective catalytic activation of outer-mitochondrial-membrane PINK1 restricts phospho-ubiquitin amplification and ubiquitin-scaffolded TBK1 phosphorylation of OPTN exclusively to damaged organelles, clearing toxic mitochondria while avoiding pro-inflammatory cytosolic TBK1-STING1 activation.",
+          "feasibility": "Evaluate catalytic PINK1 activation via selective kinase-activating modalities or genetic expression of a catalytically enhanced PINK1 variant in microfluidic-compartmentalized human iPSC-derived spinal motor neurons from sporadic ALS and heterozygous TBK1- or TARDBP-mutant patients, using isogenic PINK1-knockout lines to confirm on-target specificity. Quantify target engagement and mitophagy restoration in distal axons through Ser65-phosphorylated ubiquitin accumulation, mitochondrial pSer177-OPTN and pSer473-OPTN colocalization, ratiometric mito-Keima mitolysosome flux imaging, and live axonal mito-roGFP2-Orp1 biosensing of mitochondrial reactive oxygen species. Confirm disease-modifying efficacy in these motor neuron cultures and in TARDBP transgenic mice by measuring reductions in detergent-insoluble pSer409/410-TARDBP, 25-kDa and 35-kDa C-terminally truncated TDP-43 fragments, NEFL release, and neuromuscular junction denervation.",
+          "confidence": 78,
+          "response_sha256": "5ef77ad9eb71181ef4d6a1c83cb118218374d9a77f144f489c4518073a5f6383",
+          "final_top5_rank": 2,
+          "t2_oa_theta": 3.2494
+        },
+        {
+          "cand_id": "C09",
+          "rank": 9,
+          "raw_btl_rank": 11,
+          "was_eliminated_by_raw_btl": true,
+          "bucket": 2,
+          "source_mechanism_idx": 18,
+          "source_mechanism_key": "M18",
+          "source_mechanism": "Mitochondrial DNA released from degenerating motor neurons activates the CGAS-TMEM173 (STING) pathway in microglia, driving chronic IFNB1-CXCL10 type I interferon signaling, chemokine-driven lymphocyte recruitment, and disease-accelerating microgliosis.",
+          "name": "CNS-Penetrant Microglial STING1 Signaling Blockade",
+          "mechanism": "Mitochondrial DNA released from degenerating motor neurons activates microglial CGAS to produce endogenous cyclic GMP-AMP, triggering STING1 (TMEM173) oligomerization and chronic IRF3-dependent IFNB1 and CXCL10 signaling that drives CXCR3-positive lymphocyte recruitment and neurotoxic microgliosis in amyotrophic lateral sclerosis.",
+          "targets": [
+            "STING1"
+          ],
+          "intervention_principle": "Selectively inhibit STING1 (TMEM173) activation in central nervous system microglia by blocking its transmembrane palmitoylation or ligand-induced oligomerization and endoplasmic reticulum-to-Golgi translocation, thereby abolishing downstream IRF3-driven IFNB1 and CXCL10 transcription while preserving basal TBK1-mediated autophagic homeostasis.",
+          "rationale": "In sporadic and familial amyotrophic lateral sclerosis, cytoplasmic mislocalization and mitochondrial invasion of TARDBP, alongside mutant SOD1 pathology, destabilize motor neuron mitochondria and trigger mitochondrial DNA release into the extracellular milieu. Microglial engulfment of neuron-derived mitochondrial DNA and paracrine uptake of cyclic GMP-AMP activate CGAS-STING1 signaling—a cascade further amplified by defective lysosomal STING1 clearance in C9ORF72-deficient microglia—driving sustained IFNB1 and CXCL10 production, CXCR3-positive T-cell infiltration, and feed-forward neurotoxic microgliosis that accelerates motor neuron loss. Inhibiting STING1 intercepts both microglial CGAS-sensed mitochondrial DNA and intercellular cyclic dinucleotide inputs without inhibiting TBK1, whose loss of function independently causes amyotrophic lateral sclerosis via impaired OPTN- and SQSTM1-mediated mitophagy, while leaving MAVS-dependent antiviral RNA sensing intact.",
+          "feasibility": "In human induced pluripotent stem cell-derived TARDBP-mutant motor neuron and microglia co-cultures, microglial STING1 knockdown via CRISPR interference can be assessed following neuronal mitochondrial stress by measuring phosphorylated STING1 (Ser366) and phosphorylated IRF3 (Ser396) by immunoblotting, secreted IFNB1 and CXCL10 by immunoassay, and longitudinal motor neuron survival by live-cell imaging. In vivo efficacy can be tested in TARDBP-Q331K and SOD1-G93A transgenic mice using inducible microglia-restricted Sting1 genetic deletion or intrathecal Sting1-targeting antisense oligonucleotide knockdown initiated at symptom onset. Concrete disease-relevant readouts include ventral horn microglial Ifnb1 and Cxcl10 transcript suppression, reduced CXCR3-positive T-cell infiltration and AIF1-positive/CLEC7A-positive reactive microgliosis, preservation of CHAT-positive lumbar motor neurons and neuromuscular junction innervation, decreased plasma and cerebrospinal fluid NEFL concentrations, and improved rotarod latency and grip strength.",
+          "confidence": 78,
+          "response_sha256": "14aec02ad9ecc7dffbcc82b7ef40b376fa03fedf1d350ff27ad2de64e16c8a5e",
+          "final_top5_rank": 3,
+          "t2_oa_theta": 2.1222
+        },
+        {
+          "cand_id": "C07",
+          "rank": 7,
+          "raw_btl_rank": 5,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 1,
+          "source_mechanism_idx": 1,
+          "source_mechanism_key": "M01",
+          "source_mechanism": "RAN-translated arginine-rich dipeptide repeats (poly-GR, poly-PR) from the C9orf72 expansion collapse the RAN-RANGAP1 gradient and impair FG-repeat nucleoporins such as NUP62 and NUP98, causing bidirectional nuclear-cytoplasmic transport failure in motor neurons.",
+          "name": "OGA Inhibition for FG-Nucleoporin O-GlcNAc Shielding",
+          "mechanism": "Catalytic inhibition of OGA elevates O-GlcNAcylation across the serine/threonine-flanked FG-repeat domains of NUP62 and NUP98, sterically and hydrationally preventing arginine-rich poly-GR and poly-PR dipeptide repeats from locking central-channel FG hydrogels into impermeable cross-beta assemblies and thereby preserving the nuclear pore permeability barrier required for RANGAP1 to sustain the RAN GTPase gradient.",
+          "targets": [
+            "OGA"
+          ],
+          "intervention_principle": "Inhibit OGA glycosidase activity (or suppress OGA expression via CNS-targeted antisense knockdown) in motor neurons to restore protective hyper-O-GlcNAcylation of NUP62 and NUP98, stabilize nuclear-pore-tethered RANGAP1, and re-establish bidirectional RAN-dependent nuclear-cytoplasmic transport.",
+          "rationale": "In C9orf72-linked amyotrophic lateral sclerosis, sense-derived poly-GR and antisense-derived poly-PR engage in multivalent cation-pi interactions that stabilize rigid cross-beta states of NUP62 and NUP98 FG-repeats, stripping these nucleoporins from the central pore channel and collapsing the RAN-RANGAP1 gradient that powers bidirectional transport. Resulting bidirectional nucleocytoplasmic transport failure depletes nuclear TARDBP, inducing pathogenic cryptic-exon mis-splicing of axonal maintenance transcripts such as STMN2 while simultaneously trapping exported mRNAs inside motor neuron nuclei. Inhibiting OGA converts an otherwise undruggable intrinsically disordered FG-nucleoporin lesion into a tractable single-enzyme CNS intervention that shields NUP62 and NUP98 against both sense and antisense arginine-rich dipeptide repeats without risking C9orf72 haploinsufficiency or blocking physiological nuclear export.",
+          "feasibility": "In C9orf72-ALS patient iPSC-derived spinal motor neurons and isogenic repeat-corrected controls challenged with inducible poly-GR or poly-PR, OGA loss-of-function can be tested via CRISPR interference or selective catalytic OGA blockade, using anti-O-GlcNAc immunoprecipitation-immunoblotting to confirm target engagement via elevated NUP62 and NUP98 O-GlcNAcylation. Primary mechanistic readouts include high-content immunofluorescence quantification of the nuclear-to-cytoplasmic endogenous RAN ratio, nuclear-rim continuity of NUP62, NUP98, and RANGAP1, and live-cell fluorescence recovery after photobleaching of a shuttling NLS-tdTomato-NES reporter paired with oligo(dT) fluorescence in situ hybridization to measure bidirectional protein and poly(A)+ RNA transport. Downstream disease-modifying rescue is quantified by restoration of the nuclear-to-cytoplasmic TARDBP ratio, RT-qPCR suppression of cryptic-exon STMN2 transcripts, and longitudinal survival of human motor neurons under excitotoxic stress.",
+          "confidence": 74,
+          "response_sha256": "30e7d54d296a242c8037c95cb33db9a0fb0c39a4955e37d280c400508eed5694",
+          "final_top5_rank": 4,
+          "t2_oa_theta": 1.2403
+        },
+        {
+          "cand_id": "C04",
+          "rank": 4,
+          "raw_btl_rank": 7,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 1,
+          "source_mechanism_idx": 8,
+          "source_mechanism_key": "M08",
+          "source_mechanism": "Cytoplasmic mislocalization of FUS and TDP-43 deprives DNA lesions of PARP1-XRCC1 repair complexes, permitting R-loop and double-strand-break accumulation that activates TP53-dependent motor neuron death.",
+          "name": "Neuron-Selective Nuclear RNASEH1 Augmentation",
+          "mechanism": "Targeted augmentation of nuclear-localized RNASEH1 enzymatically hydrolyzes the RNA strand of pathogenic co-transcriptional RNA:DNA hybrids (R-loops) that accumulate when FUS and TARDBP mislocalization deprives DNA lesions of PARP1-XRCC1 repair complexes, thereby preventing single-strand nick collapse into double-strand breaks and blocking downstream TP53-dependent motor neuron apoptosis.",
+          "targets": [
+            "RNASEH1"
+          ],
+          "intervention_principle": "Restore nuclear RNA:DNA hybrid resolution capacity in motor neurons by selectively augmenting nuclear-restricted RNASEH1 catalytic activity (lacking the mitochondrial targeting sequence to preserve mitochondrial DNA replication) via neuron-specific central nervous system gene delivery.",
+          "rationale": "Cytoplasmic mislocalization of TARDBP (observed in over 95% of amyotrophic lateral sclerosis cases) and mutant FUS impairs nuclear PARP1-XRCC1 nick-repair complex assembly at actively transcribed loci, leaving nascent R-loops unresolved so that displaced single-stranded DNA lesions collapse into TP53-activating double-strand breaks. Clearing nuclear R-loops via RNASEH1 eliminates the structural precursor of double-strand break conversion while restoring transcriptional elongation across long motor neuron genes, avoiding both the oncogenic risk of chronic TP53 inhibition and the parthanatos or cytoplasmic aggregation liabilities associated with elevating cellular poly(ADP-ribose) polymers. Because the mitochondrial-targeting-deleted human RNASEH1 coding sequence is compact (approximately 780 base pairs) and acts selectively on RNA:DNA hybrids without cleaving single-stranded RNA or duplex DNA, intrathecal neuron-restricted delivery provides a translationally tractable strategy effective across both sporadic TARDBP and familial FUS or TARDBP amyotrophic lateral sclerosis.",
+          "feasibility": "Transduce isogenic human induced pluripotent stem cell-derived spinal motor neurons carrying amyotrophic lateral sclerosis-linked TARDBP (M337V) or FUS (P525L) mutations with viral vectors encoding neuron-specific nuclear-restricted wild-type RNASEH1 versus catalytically inactive RNASEH1-D210N and empty-vector controls. Quantify direct target engagement via DNA-RNA immunoprecipitation-qPCR and exogenous-RNase-H-validated nuclear GFP-dRNASEH1 hybrid imaging, coupled to downstream pathway readouts of nuclear gamma-H2AX and TP53BP1 double-strand break foci, TP53 Ser15 phosphorylation, BBC3 mRNA induction, and longitudinal live-cell motor neuron survival and neurite outgrowth. Validate translational efficacy in vivo following intrathecal delivery of self-complementary adeno-associated virus serotype 9 expressing nuclear RNASEH1 in mutant TARDBP and FUS knock-in mice by measuring spinal cord motor neuron counts, nuclear double-strand break burden, neuromuscular junction denervation, and compound muscle action potential amplitudes.",
+          "confidence": 82,
+          "response_sha256": "9a5b4ec07f2a2e12098155315cf887ac94f42978237a31599491c769766c6568",
+          "final_top5_rank": 5,
+          "t2_oa_theta": 0.83
+        }
+      ],
+      "rescued_mechanisms_reaching_final_top5": [
+        "M18(STING1)"
+      ]
+    },
+    "ALS_retrieval_R3": {
+      "disease": "ALS",
+      "arm": "retrieval",
+      "blind_lexical_hits": [],
+      "slot_a_wins_of_90": 48,
+      "slot_a_rate_pct": 53.33,
+      "consistent_pairs_of_45": 38,
+      "flipped_pairs_of_45": 7,
+      "gamma_t2": 0.6568,
+      "gamma_t2_se": 0.4675,
+      "oa_vs_neutralized_top5_jaccard": 1.0,
+      "oa_vs_fwd_only_top5_jaccard": 1.0,
+      "top5_dossiers": [
+        {
+          "cand_id": "C01",
+          "rank": 1,
+          "raw_btl_rank": 1,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 1,
+          "source_mechanism_idx": 0,
+          "source_mechanism_key": "M00",
+          "source_mechanism": "Cytoplasmic mislocalization of TDP-43 (TARDBP) causes nuclear loss-of-function that permits cryptic exon insertion into STMN2 and UNC13A pre-mRNAs, depleting functional stathmin-2 and Munc13A and driving motor neuron degeneration.",
+          "name": "Dual STMN2/UNC13A Cryptic-Exon Splice-Switching ASO Therapy",
+          "mechanism": "Steric-blocking 2'-O-methoxyethyl phosphorothioate antisense oligonucleotides bind intronic cryptic regulatory elements in STMN2 (intron 1) and UNC13A (intron 20) pre-mRNAs, functionally substituting for depleted nuclear TARDBP to prevent STMN2 premature polyadenylation and UNC13A cryptic-exon-triggered nonsense-mediated decay.",
+          "targets": [
+            "STMN2",
+            "UNC13A"
+          ],
+          "intervention_principle": "Inhibit cryptic exon inclusion in STMN2 and UNC13A pre-mRNAs via intrathecal steric-blocking antisense oligonucleotides to restore physiological levels of full-length stathmin-2 and UNC13A proteins in motor neurons affected by nuclear TARDBP loss-of-function.",
+          "rationale": "Nuclear clearance and cytoplasmic mislocalization of TARDBP occur in over 95% of sporadic and familial amyotrophic lateral sclerosis cases, unmasking cryptic exons that deplete STMN2 required for axonal microtubule stability and regeneration alongside UNC13A required for presynaptic vesicle priming and neurotransmission. Whereas direct TARDBP overexpression induces dose-limiting cytoplasmic aggregation toxicity and single-target splicing rescue leaves either axonal integrity or synaptic transmission unaddressed, combinatorial steric blockade of STMN2 and UNC13A cryptic exons simultaneously restores structural axon maintenance and functional neuromuscular synaptic output. Intrathecal 2'-O-methoxyethyl splice-switching oligonucleotides already demonstrate broad spinal and cortical motor neuron biodistribution in clinical motor neuron disease, providing a precision combination strategy applicable across sporadic ALS and enriched in carriers of UNC13A cryptic-splicing risk alleles.",
+          "feasibility": "Candidate antisense oligonucleotide pairs can be evaluated in human iPSC-derived motor neurons subjected to partial TARDBP knockdown (including lines carrying the ALS-linked UNC13A rs12608932 risk allele) and in humanized mice harboring human STMN2 and UNC13A cryptic-exon-containing intronic sequences under TARDBP depletion. Primary molecular readouts are dose-dependent suppression of cryptic-to-canonical STMN2 and UNC13A transcript ratios by RT-qPCR and RNA-seq, accompanied by quantitative restoration of full-length stathmin-2 and UNC13A (Munc13-1) protein levels via immunoblotting. Functional rescue is quantified by microfluidic axonal regeneration rates following axotomy, multielectrode-array or patch-clamp synaptic vesicle release frequency, and neuromuscular junction innervation preservation in vivo.",
+          "confidence": 88,
+          "response_sha256": "dd8ba9de00b238e7f848073c30d5a67106817f1d61bc0100ba962ef0d6ccfd78",
+          "final_top5_rank": 1,
+          "t2_oa_theta": 7.8093
+        },
+        {
+          "cand_id": "C05",
+          "rank": 5,
+          "raw_btl_rank": 4,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 3,
+          "source_mechanism_idx": 20,
+          "source_mechanism_key": "M20",
+          "source_mechanism": "Mitochondrial dysfunction releases mtDNA that activates the CGAS-STING1-TBK1-IRF3 axis in microglia, inducing a neurotoxic type I interferon (IFNB1/ISG) program that STING inhibition can suppress to protect motor neurons.",
+          "name": "CNS-Penetrant Selective STING1 Inhibition",
+          "mechanism": "In amyotrophic lateral sclerosis, mitochondrial damage and defective mitophagy cause cytosolic and extracellular mtDNA release that activates CGAS to synthesize 2'3'-cGAMP, driving microglial STING1 oligomerization and TBK1-IRF3 phosphorylation to induce a neurotoxic IFNB1 and interferon-stimulated gene (ISG) transcriptional program that accelerates motor neuron degeneration.",
+          "targets": [
+            "STING1"
+          ],
+          "intervention_principle": "Pharmacologically inhibit STING1 in the central nervous system via small-molecule blockade of Cys91 palmitoylation or competitive antagonism of the 2'3'-cGAMP binding pocket to prevent STING1 oligomerization and suppress downstream microglial TBK1-IRF3-driven IFNB1 and ISG neurotoxicity while preserving basal TBK1-dependent mitophagy.",
+          "rationale": "Across sporadic and familial ALS—where TARDBP (TDP-43) mitochondrial invasion, mutant SOD1 aggregation, and impaired mitophagy trigger mtDNA leakage through VDAC1 and mPTP pores—patient spinal cord tissue and biofluids exhibit elevated 2'3'-cGAMP, phosphorylated STING1 and IRF3, and chronic type I interferon (IFNB1 and ISG) signatures. Sustained CGAS-STING1 signaling polarizes microglia into a neurotoxic pro-inflammatory state that secretes IFNB1, CXCL10, and cytotoxic mediators, amplifying non-cell-autonomous motor neuron loss across disease progression. Targeting STING1 directly—rather than inhibiting downstream TBK1, whose genetic haploinsufficiency causes familial ALS-FTD by impairing OPTN and SQSTM1-mediated mitophagy—selectively ablates pathogenic mtDNA-driven interferonopathy while sparing neuroprotective autophagic clearance.",
+          "feasibility": "In human iPSC-derived microglia co-cultured with TARDBP-mutant (TDP-43 Q331K or M337V) or SOD1-G93A iPSC-derived motor neurons, treat with a CNS-penetrant selective STING1 inhibitor such as H-151 or SN-011 (1 to 5 micromolar) alongside STING1 CRISPR-Cas9 knockout controls. Quantify target engagement and pathway suppression via microglial p-STING1 (Ser366) and p-IRF3 (Ser396) immunoblotting, ELISA and RT-qPCR of IFNB1, CXCL10, and ISG15 expression, and longitudinal high-content imaging of motor neuron survival, neurite integrity, and cleaved caspase-3. Validate in vivo efficacy in Prp-TDP-43-Tg or SOD1-G93A mice dosed systemically with H-151 (10 mg/kg daily) by measuring spinal cord microglial ISG suppression, plasma and CSF neurofilament light chain (NEFL) reduction, lumbar ChAT-positive motor neuron preservation, compound muscle action potential amplitude, and rotarod motor performance.",
+          "confidence": 78,
+          "response_sha256": "c071a9147118bfa488b4b7d3232b2ddd823275ea28fe5475090ed0542903013d",
+          "final_top5_rank": 2,
+          "t2_oa_theta": 3.929
+        },
+        {
+          "cand_id": "C02",
+          "rank": 2,
+          "raw_btl_rank": 2,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 2,
+          "source_mechanism_idx": 11,
+          "source_mechanism_key": "M11",
+          "source_mechanism": "C9orf72-derived poly(GR)/poly(PR) dipeptides bind FG-repeat nucleoporins (NUP62) and RANGAP1, impairing KPNB1-mediated nuclear import and GLE1-dependent mRNA export, which drives TDP-43 nuclear depletion and a self-amplifying nucleocytoplasmic transport defect.",
+          "name": "Non-Gapmer 2'-MOE R-DPR Decoy Oligonucleotide",
+          "mechanism": "A fully 2'-O-methoxyethyl phosphorothioate (2'-MOE/PS) purine-rich, UG-depleted decoy oligonucleotide chelates positively charged C9orf72-derived poly(GR) and poly(PR) dipeptides through multivalent phosphate salt bridges and purine cation-pi interactions, competitively displacing them from NUP62 FG-repeats, RANGAP1, and KPNB1 without recruiting RNase H1 or sequestering TARDBP.",
+          "targets": [
+            "C9orf72",
+            "NUP62",
+            "RANGAP1",
+            "KPNB1",
+            "GLE1",
+            "TARDBP"
+          ],
+          "intervention_principle": "Inhibit the toxic binding of C9orf72-derived poly(GR) and poly(PR) dipeptides to NUP62 and RANGAP1 via direct intrathecal decoy sequestration in motor neurons, thereby restoring the RANGAP1-maintained RanGTP gradient, KPNB1-mediated nuclear import and disaggregation of TARDBP (TDP-43), and GLE1-dependent mRNA export.",
+          "rationale": "In C9orf72-linked amyotrophic lateral sclerosis, arginine-rich poly(GR) and poly(PR) dipeptides clog the FG-repeat permeability barrier of NUP62 and mislocalize RANGAP1, collapsing nucleocytoplasmic transport and driving nuclear TARDBP (TDP-43) depletion, cryptic mis-splicing of essential motor neuron survival transcripts (STMN2 and UNC13A), and a self-amplifying cytoplasmic NUP62-RANGAP1-TARDBP co-aggregation loop. Prior sense-strand RNase H antisense oligonucleotides failed clinically because they left antisense-derived poly(PR) and long-lived pre-existing dipeptide repeats untouched while risking wild-type C9orf72 haploinsufficiency, whereas a non-gapmer 2'-MOE decoy neutralizes both sense poly(GR) and antisense poly(PR) peptides directly while sparing endogenous C9orf72 expression. Stripping poly(GR) and poly(PR) off NUP62, RANGAP1, and KPNB1 simultaneously unblocks the nuclear pore central channel, restores GLE1-coupled mRNA export, and frees endogenous KPNB1 to dissolve cytoplasmic NUP62-TARDBP condensates and re-import functional TARDBP into motor neuron nuclei.",
+          "feasibility": "Synthesize the fully 2'-MOE/PS purine-rich, UG-depleted decoy oligonucleotide alongside a scrambled sequence control and deliver it at 100 nM to 5 uM into C9orf72-ALS patient iPSC-derived spinal motor neurons paired with isogenic repeat-corrected controls. Quantify direct target engagement and nucleocytoplasmic transport restoration between 72 hours and 14 days using NUP62-poly(GR)/poly(PR) and RANGAP1-poly(GR)/poly(PR) proximity ligation assays, high-content confocal imaging of nuclear-to-cytoplasmic Ran and TARDBP (TDP-43) ratios, live-cell NLS-tdTomato-NES nuclear import kinetics, and oligo-dT fluorescence in situ hybridization for nuclear poly(A)+ mRNA retention. Confirm downstream disease-relevant rescue via RT-qPCR quantification of full-length STMN2 and UNC13A mRNA recovery (cryptic exon suppression) and longitudinal motor neuron survival, followed by intracerebroventricular validation in AAV9-poly(GR)100 mice.",
+          "confidence": 84,
+          "response_sha256": "6ba6e8a64b8a9f0a7bd83edd44618c66cb45a1f078db82f10e634f94aaa4f829",
+          "final_top5_rank": 3,
+          "t2_oa_theta": 2.7003
+        },
+        {
+          "cand_id": "C04",
+          "rank": 4,
+          "raw_btl_rank": 5,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 3,
+          "source_mechanism_idx": 25,
+          "source_mechanism_key": "M25",
+          "source_mechanism": "ALS-linked KIF5A C-terminal variants and TDP-43-dependent disruption of the Miro (RHOT1)-TRAK2 kinesin adaptor reduce anterograde mitochondrial delivery to distal axons and NMJs, causing distal axonal energy starvation.",
+          "name": "scAAV9-ARMCX1 Mitochondrial Adaptor Gene Therapy",
+          "mechanism": "Motor-neuron-targeted self-complementary AAV9 delivery of the outer-mitochondrial-membrane scaffold ARMCX1 stabilizes the RHOT1-TRAK2 adaptor complex and enhances its cargo-coupled engagement with functional KIF5A and paralogous kinesin-1 motors to restore anterograde axonal mitochondrial transport.",
+          "targets": [
+            "ARMCX1",
+            "RHOT1",
+            "TRAK2",
+            "KIF5A"
+          ],
+          "intervention_principle": "Augment ARMCX1 expression in spinal and corticospinal motor neurons via intrathecal scAAV9 delivery to restore assembly and stability of the outer-mitochondrial-membrane RHOT1-TRAK2 adaptor complex and drive cargo-coupled KIF5A anterograde mitochondrial delivery to distal axons and neuromuscular junctions.",
+          "rationale": "Distal-to-proximal neuromuscular junction (NMJ) denervation is an early, rate-limiting driver of motor paralysis in ALS, resulting from presynaptic ATP starvation when heterozygous KIF5A C-terminal variants impair cargo-coupled kinesin-1 availability or TARDBP (TDP-43) pathology destabilizes the RHOT1-TRAK2 mitochondrial adaptor. Because endogenous ARMCX1 is developmentally silenced in mature adult CNS neurons, restoring ARMCX1 scaffolds RHOT1-TRAK2 complexes on intact mitochondria and recruits wild-type KIF5A and unsequestered paralogous kinesin-1 homodimers to replenish distal axonal mitochondrial pools across both KIF5A-linked and sporadic TDP-43 ALS. Crucially, ARMCX1-mediated transport remains strictly gated by RHOT1, preserving PINK1/PRKN-dependent arrest and mitophagy of depolarized organelles, while the compact 1.36-kb human ARMCX1 coding sequence fits within intrathecal scAAV9 vectors validated for adult motor neuron transduction.",
+          "feasibility": "Transduce patient-derived iPSC motor neurons carrying heterozygous KIF5A exon-27 splice variants or TARDBP mutations (alongside isogenic controls) in microfluidic axon-isolation and human myotube NMJ co-culture chambers with scAAV9-hSyn1-ARMCX1, quantifying anterograde mitochondrial flux and distal-to-proximal mitochondrial density via live-cell mito-GFP kymography together with presynaptic ATP/ADP ratios using the PercevalHR biosensor. In parallel, assess functional NMJ innervation by SV2/alpha-bungarotoxin colocalization and optogenetic myotube calcium transients, axonal injury via supernatant NEFL levels, and mitophagy selectivity using mt-Keima upon CCCP challenge. For in vivo validation, administer intrathecal scAAV9-ARMCX1 to Tardbp-mutant (rNLS8 or Q331K) and Kif5a-DeltaExon27 knock-in mice to measure tibialis anterior NMJ innervation histopathology, sciatic compound muscle action potential (CMAP) amplitude, and plasma NEFL.",
+          "confidence": 78,
+          "response_sha256": "1d2e915bc84bc923f381e6274a97c77ee94a34dd1951a2d029e0dc60b8c21c95",
+          "final_top5_rank": 4,
+          "t2_oa_theta": 2.1818
+        },
+        {
+          "cand_id": "C07",
+          "rank": 7,
+          "raw_btl_rank": 6,
+          "was_eliminated_by_raw_btl": false,
+          "bucket": 1,
+          "source_mechanism_idx": 8,
+          "source_mechanism_key": "M08",
+          "source_mechanism": "Biallelic loss of spatacsin (SPG11), the gene underlying ALS type 5, impairs autophagosome maturation and TFEB/LAMP1-dependent lysosomal trafficking, blocking aggregate and organelle turnover and accelerating proteinopathy in motor neurons.",
+          "name": "CNS-Penetrant MCOLN1 Agonist for TFEB Lysosomal Restoration",
+          "mechanism": "Loss of spatacsin (SPG11) stalls autophagic lysosome reformation and LAMP1-dependent lysosomal trafficking in motor neurons, blocking autophagosome maturation and protein aggregate or mitochondrial turnover, whereas pharmacological opening of MCOLN1 triggers local Ca2+/calcineurin-dependent TFEB nuclear translocation to replenish functional lysosomes and restore autolysosomal clearance.",
+          "targets": [
+            "MCOLN1",
+            "TFEB"
+          ],
+          "intervention_principle": "Pharmacologically activate the lysosomal Ca2+ channel MCOLN1 with a CNS-penetrant small-molecule agonist to drive calcineurin-dependent, mTORC1-sparing TFEB activation and restore LAMP1-positive lysosomal biogenesis, axonal lysosomal trafficking, and autophagosome maturation in motor neurons.",
+          "rationale": "Biallelic frameshift and nonsense loss-of-function variants in SPG11 cause familial ALS type 5 by abolishing spatacsin-mediated autophagic lysosome reformation, which depletes functional LAMP1-positive lysosomes and accelerates accumulation of damaged mitochondria and misfolded protein aggregates in motor neurons. Because the SPG11 coding sequence exceeds seven kilobases—precluding standard single-AAV gene replacement—and truncating alleles eliminate spatacsin protein, brain-penetrant MCOLN1 agonism offers an actionable small-molecule bypass that drives TFEB-mediated lysosomal replenishment and Ca2+-dependent autolysosomal fusion and exocytosis without the translational suppression toxicity of MTOR inhibition. Beyond genetically defined ALS5, restoring TFEB and LAMP1-dependent autolysosomal flux targets a convergent proteostasis and mitophagy bottleneck shared across sporadic TDP-43 proteinopathy and autophagy-linked ALS subtypes (SQSTM1, OPTN, TBK1), enabling genetically stratified proof-of-mechanism trials with broader ALS expansion potential.",
+          "feasibility": "Target engagement and pathway rescue can be evaluated in SPG11-null human iPSC-derived spinal motor neurons paired with isogenic CRISPR-corrected controls and sporadic ALS motor neurons treated with a brain-penetrant MCOLN1 agonist such as ML-SA5, using MCOLN1 or TFEB knockdown to verify on-target specificity. Primary quantitative readouts include high-content imaging of the nuclear-to-cytoplasmic TFEB ratio, tandem mCherry-GFP-LC3 autophagosome maturation flux, live-cell kymography of axonal LAMP1-positive vesicle trafficking, and clearance of insoluble SQSTM1 and phosphorylated TARDBP inclusions alongside conditioned-medium NEFL release. In vivo translational efficacy can then be assessed in Spg11-knockout mice by quantifying spinal cord CLEAR-network transcript induction, reduction of motor neuron autolysosomal storage pathology, lumbar motor neuron preservation, plasma NEFL levels, and longitudinal rotarod motor performance.",
+          "confidence": 68,
+          "response_sha256": "2ede2b70bde3dd52df5e62d7ae6938ddcabc44269d4f83c0bb6a24877fb8866b",
+          "final_top5_rank": 5,
+          "t2_oa_theta": 1.1884
+        }
+      ],
+      "rescued_mechanisms_reaching_final_top5": []
+    }
+  }
+}

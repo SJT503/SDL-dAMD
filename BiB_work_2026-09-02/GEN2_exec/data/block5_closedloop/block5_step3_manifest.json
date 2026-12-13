@@ -1,0 +1,40 @@
+{
+  "dAMD_blind_R1": {
+    "disease": "dAMD",
+    "arm": "blind",
+    "stimulus_file": "D:\\Papers\\Robin_Nature_2026\\BiB_work_2026-09-02\\GEN2_exec\\data\\block5_closedloop\\stimuli\\step3_dAMD_blind_R1.json",
+    "n_candidates": 10,
+    "rescued_keys": [
+      "M22"
+    ]
+  },
+  "dAMD_retrieval_R1": {
+    "disease": "dAMD",
+    "arm": "retrieval",
+    "stimulus_file": "D:\\Papers\\Robin_Nature_2026\\BiB_work_2026-09-02\\GEN2_exec\\data\\block5_closedloop\\stimuli\\step3_dAMD_retrieval_R1.json",
+    "n_candidates": 10,
+    "rescued_keys": [
+      "M23",
+      "M20"
+    ]
+  },
+  "ALS_blind_R2": {
+    "disease": "ALS",
+    "arm": "blind",
+    "stimulus_file": "D:\\Papers\\Robin_Nature_2026\\BiB_work_2026-09-02\\GEN2_exec\\data\\block5_closedloop\\stimuli\\step3_ALS_blind_R2.json",
+    "n_candidates": 10,
+    "rescued_keys": [
+      "M26",
+      "M18"
+    ]
+  },
+  "ALS_retrieval_R3": {
+    "disease": "ALS",
+    "arm": "retrieval",
+    "stimulus_file": "D:\\Papers\\Robin_Nature_2026\\BiB_work_2026-09-02\\GEN2_exec\\data\\block5_closedloop\\stimuli\\step3_ALS_retrieval_R3.json",
+    "n_candidates": 10,
+    "rescued_keys": [
+      "M29"
+    ]
+  }
+}
