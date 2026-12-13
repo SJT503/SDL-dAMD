@@ -61,7 +61,7 @@ def build_supp_figures_section(sym):
 **Figure S2. Mendelian HPO call accounting, clinical term-count starvation, 5-way external HGNC `CoT-SRAD` ablation, 2D sensitivity grid, literature footprint, and syndromic decoy attractors.**
 **(A)** Intention-to-diagnose STROBE outcome partition across all 630 canonical 32,768-token Mendelian perturbation evaluations (`GLM-5.3` $n = 359$; `DeepSeek-V4-Pro` $n = 271$; 174 early pilot-ceiling retries excluded), decomposing calls into baseline `Hit@10 = 1` (166 pooled), completed 10-gene misses (236 pooled), and 32,768-token ceiling-truncated 0-gene misses (228 pooled: `27.3%` on `GLM-5.3` vs. `48.0%` on `DeepSeek-V4-Pro`).
 **(B)** Empirical cumulative distribution functions (ECDFs) of the percentage of intact clinical HPO terms deleted per disease profile under `del_topIC` versus `del_lowIC_matched` at 25% and 50% cumulative IC removal (`69.39%` vs. `39.51%` clinical terms deleted at 50% IC, $1.76\\times$ depletion, two-sided Mann–Whitney $p = 4.18 \\times 10^{{-31}}$).
-**(C)** Five-way component ablation of `CoT-SRAD` using an external zero-leakage vocabulary of 3,871 Mendelian HGNC symbols. Non-destructive stream harvesting with Leave-One-Disease-Out attractor filtering on incomplete ceiling-truncated calls rescues `+48` net diagnoses (`26.35%` to `33.97%`, `0` lost hits, exact McNemar $p = 7.11 \\times 10^{{-15}}$: `+11` `GLM-5.3`, `+37` `DeepSeek-V4-Pro`), whereas overwriting completed 10-gene lists loses 14 pleiotropic hits (`+35` net when combined).
+**(C)** Five-way component ablation of Chain-of-Thought Stream Recognition and Attractor Debiasing (CoT-SRAD) using an external zero-leakage vocabulary of 3,871 Mendelian HGNC symbols. Non-destructive stream harvesting with Leave-One-Disease-Out attractor filtering on incomplete ceiling-truncated calls rescues `+48` net diagnoses (`26.35%` to `33.97%`, `0` lost hits, exact McNemar $p = 7.11 \\times 10^{{-15}}$: `+11` `GLM-5.3`, `+37` `DeepSeek-V4-Pro`), whereas overwriting completed 10-gene lists loses 14 pleiotropic hits (`+35` net when combined).
 **(D)** Two-dimensional sensitivity grid of pooled `Recall@10` (%) across LODO attractor document-frequency ban thresholds $\\tau_{{\\text{{ban}}}} \\in \\{{6, 8, 10, 12, 15, 18, 20\\}}$ and minimum stream mentions $\\in \\{{1, 2, 3\\}}$ (`+29` to `+48` net rescues, all $p \\le 0.0015$).
 **(E)** Grouped point-interval comparison (+/- binomial SE) of causal gene `Recall@10` between High (>155 PubMed papers) and Low ($\\le 155$ papers) pretraining disease literature footprint strata (`GLM-5.3`: `38.2%` vs. `23.2%`, $p = 0.0110$; pooled $n = 630$: `32.3%` vs. `20.5%`, Fisher's exact $p = 0.0008$).
 **(F)** Horizontal stacked bar chart of the Top 10 recurrent false-positive syndromic decoy attractors emitted in missed Mendelian calls (`Hit@10 = 0`: `CHD7`, `KMT2D`, `FOXG1`, `ZEB2`, `KANSL1`). Source data are provided in Data S1.
@@ -146,7 +146,7 @@ def main():
 
     header_block = """# Supplemental Information (Document S1)
 
-**Title:** Auditing and correcting ranking, citation, and reasoning failures in agentic biomedical discovery
+**Title:** Auditing and rectifying citation, reasoning, and ranking biases in agentic biomedical discovery
 
 **Authors:** Jiangtao Sheng$^{1,\\*}$, Xueer Liu$^{1}$, Runmin Lin$^{1}$, Qiaochu Sun$^{1}$, Xiaoxuan Chen$^{1}$, Kangsheng Li$^{1}$, and Weiqiang Chen$^{2,\\*}$
 
@@ -167,7 +167,7 @@ $^{*}$Corresponding authors: Jiangtao Sheng (jtsheng@stu.edu.cn); Weiqiang Chen 
   - Methods S1: Complete blind forbidden-token lists (11 dAMD and 24 ALS tokens) and automatic redraft governance
   - Methods S2: Two-tier NCBI Entrez semantic verifier, 100-slot blinded domain-expert audit, and closed-loop Entrez Boolean handoff
   - Methods S3: Mathematical derivation, Monte Carlo identifiability proof, and Stage-4 algebraic decomposition of Order-Adjusted BTL
-  - Methods S4: Zero-leakage external HGNC `CoT-SRAD` ablation, selective calibration gate, and speech-act-gated biomedical NLI audit
+  - Methods S4: Zero-leakage external HGNC CoT-SRAD (Chain-of-Thought Stream Recognition and Attractor Debiasing) ablation, selective calibration gate, and speech-act-gated biomedical NLI audit
 - **Supplemental Boxes 1–3 (Verbatim White-Box Chain-of-Thought Traces)**
 - **Tables S1–S8**
   - Table S1: Complete Top-5 target dossiers and mapped canonical biological axes across all 12 discovery runs (60 protocol targets)

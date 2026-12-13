@@ -4,7 +4,7 @@
 
 Official code, frozen protocol manifests, blinded human domain-expert calibration datasets, symmetric `2 x 2` commercial tier summaries, prospective closed-loop verification ledgers, and `< 0.1 s` offline verification suite for:
 
-> **Auditing and correcting ranking, citation, and reasoning failures in agentic biomedical discovery**  
+> **Auditing and rectifying citation, reasoning, and ranking biases in agentic biomedical discovery**  
 > Jiangtao Sheng\*, Xueer Liu, Runmin Lin, Qiaochu Sun, Xiaoxuan Chen, Kangsheng Li, and Weiqiang Chen\*  
 > *Department of Microbiology and Immunology & First Affiliated Hospital, Shantou University Medical College*
 
@@ -12,7 +12,7 @@ Official code, frozen protocol manifests, blinded human domain-expert calibratio
 
 ## Quickstart (`< 0.1 s`, Zero API Keys Required)
 
-Verify all four deterministic **STAR-Audit** off-the-data-path operators (`Order-Adjusted BTL`, `Nested-CV Selective Platt Gate`, `Epistemic Abstention + Deterministic NCBI Entrez Handoff`, and `CoT-SRAD Stream Harvesting`) offline in `< 0.1 s` using only Python `>= 3.10`, `numpy`, and `scipy`:
+Verify all four deterministic **STAR-Audit** off-the-data-path operators (`Order-Adjusted BTL`, `Nested-CV Selective Platt Gate`, `Epistemic Abstention + Deterministic NCBI Entrez Handoff`, and `Chain-of-Thought Stream Recognition and Attractor Debiasing [CoT-SRAD]`) offline in `< 0.1 s` using only Python `>= 3.10`, `numpy`, and `scipy`:
 
 ```bash
 python BiB_work_2026-09-02/GEN2_exec/star_audit_demo.py

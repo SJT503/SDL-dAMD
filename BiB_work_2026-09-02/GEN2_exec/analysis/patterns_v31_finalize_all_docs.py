@@ -144,7 +144,7 @@ def main():
         "## 引言\n" + sec_zh["INTRODUCTION"],
         "## 结果\n" + sec_zh["RESULTS"],
         "## 讨论\n" + sec_zh["DISCUSSION"],
-        "## 方法\n" + sec_zh["STAR_METHODS"],
+        "## STAR Methods (方法)\n" + sec_zh["STAR_METHODS"],
         "## 补充信息\n" + sec_zh["SUPPLEMENTAL"],
         "## 致谢\n" + sec_zh["ACKNOWLEDGMENTS"],
         "## 作者贡献\n" + sec_zh["CONTRIBUTIONS"],
@@ -191,7 +191,7 @@ def main():
         "project_name": "STAR-Audit_PATTERNS_v3.1_Streamlined",
         "track": "original_research",
         "has_wetlab_experiments": False,
-        "numbers_ledger_csv": "manuscript/numbers_ledger_PATTERNS_v3_1.csv",
+        "numbers_ledger_csv": "D:/Papers/Robin_Nature_2026/BiB_work_2026-09-02/manuscript/numbers_ledger_PATTERNS_v3_1.csv",
         "story_contract": {
             "locked_title": sec_en["TITLE"],
             "conflict_hook": "Multi-agent large language model pipelines rank and ground hypotheses before wet-lab testing, yet scaling test-time reasoning fails to prevent first-slot tournament bias, off-topic Trojan horse citations, and self-pruning of early correct diagnoses.",
@@ -209,18 +209,22 @@ def main():
             "bigger_picture_max_words": 200,
             "abstract_max_words": 150,
             "methods_max_words": 3200,
-            "results_max_words": 3800,
-            "results_max_paragraphs": 16,
+            "results_max_words": 4000,
+            "results_max_paragraphs": 32,
             "discussion_max_words": 1350,
             "imrad_max_words": 9600,
             "zh_methods_max_chars": 6000,
-            "zh_results_max_chars": 7500,
-            "zh_results_max_paragraphs": 16,
+            "zh_results_max_chars": 8000,
+            "zh_results_max_paragraphs": 32,
             "zh_discussion_max_chars": 2800,
             "zh_imrad_max_chars": 19000,
         },
     }
     with open(STATE_OUT, "w", encoding="utf-8") as fh:
+        json.dump(state_obj, fh, indent=2, ensure_ascii=False)
+    with open(os.path.join(BASE, "manuscript", "MANUSCRIPT_STATE.json"), "w", encoding="utf-8") as fh:
+        json.dump(state_obj, fh, indent=2, ensure_ascii=False)
+    with open(os.path.join(PKG_OUT, "MANUSCRIPT_STATE.json"), "w", encoding="utf-8") as fh:
         json.dump(state_obj, fh, indent=2, ensure_ascii=False)
 
     # Build numbers_ledger_PATTERNS_v3_1.csv (updating M01 from 11,818 to 2,688 active 2x2 tiers and adding active Carbon rows)
