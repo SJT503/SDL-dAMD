@@ -1,8 +1,8 @@
-# STAR-Audit (v3.0 Closed-Loop): Off-the-Data-Path Auditing and Zero-Call Algorithmic Rectification for Agentic Biomedical Discovery
+# STAR-Audit (v3.1 Streamlined): Off-the-Data-Path Auditing and Zero-Call Algorithmic Rectification for Agentic Biomedical Discovery
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-teal.svg)](https://opensource.org/licenses/MIT)
 
-Official code, frozen protocol manifests, blinded human domain-expert calibration datasets, prospective closed-loop verification ledgers, and offline verification suite for:
+Official code, frozen protocol manifests, blinded human domain-expert calibration datasets, symmetric `2 x 2` commercial tier summaries, prospective closed-loop verification ledgers, and `< 0.1 s` offline verification suite for:
 
 > **Auditing and correcting ranking, citation, and reasoning failures in agentic biomedical discovery**  
 > Jiangtao Sheng\*, Xueer Liu, Runmin Lin, Qiaochu Sun, Xiaoxuan Chen, Kangsheng Li, and Weiqiang Chen\*  
@@ -12,39 +12,42 @@ Official code, frozen protocol manifests, blinded human domain-expert calibratio
 
 ## Quickstart (`< 0.1 s`, Zero API Keys Required)
 
-Verify all four deterministic **STAR-Audit** post-processing operators (`Module 1: Order-Adjusted BTL`, `Module 2: Selective LORO/LODO Platt Gate`, `Module 3: Epistemic Abstention + Closed-Loop Entrez Handoff`, and `Module 4: CoT-SRAD Stream Harvesting`) offline in `< 0.1 s` using only Python `>= 3.10`, `numpy`, and `scipy`:
+Verify all four deterministic **STAR-Audit** off-the-data-path operators (`Order-Adjusted BTL`, `Nested-CV Selective Platt Gate`, `Epistemic Abstention + Deterministic NCBI Entrez Handoff`, and `CoT-SRAD Stream Harvesting`) offline in `< 0.1 s` using only Python `>= 3.10`, `numpy`, and `scipy`:
 
 ```bash
 python BiB_work_2026-09-02/GEN2_exec/star_audit_demo.py
 ```
 
 Expected output:
-- **`[Module 1 | OA-BTL]`**: Estimates Slot-A primacy intercept $\hat{\gamma} = +0.985$ (`OR = 2.68x`) on `ALS_retrieval_R3` (`n = 300` matches) and rescues `M29` (`CCS/ATP7A` copper axis) from `#15` into the surviving Top-10 (`#10`).
-- **`[Module 2 | Selective Calibration Gate]`**: Preserves natively well-calibrated `Gemini-4-Argon-High` (`ECE = 0.0797`, `0/20` folds triggered at $\tau_{\text{ECE}} = 0.12$) while cutting `Gemini-3.8-Flash` (`0.5423 -> 0.0749`) and `Grok-4.7-Fast` (`0.1652 -> 0.0814`).
-- **`[Module 3 | Epistemic Gate + Entrez Handoff]`**: Restores verified on-topic citation yield from `1.90%` (`Module 3a` alone) to **`100.00%`** (`420/420` retrospective slots and `120/120` prospective closed-loop slots) at **`0.00%`** ungrounded error (`0` extra LLM calls).
-- **`[Module 4 | CoT-SRAD]`**: Non-destructive `Module 4a` on the external `3,871`-gene Mendelian HGNC vocabulary rescues **`+48` net diagnoses** (`26.35% -> 33.97%`, `0` lost hits, exact McNemar $p = 7.11 \times 10^{-15}$).
+- **`[Order-Adjusted BTL]`**: Estimates first-slot primacy intercept $\hat{\gamma} = +0.985$ (`OR = 2.68x`) on `ALS_retrieval_R3` (`n = 300` comparisons) and rescues `M29` (`CCS/ATP7A` copper homeostasis axis) from `#15` into the surviving Top-10 (`#10`).
+- **`[Selective Calibration Gate]`**: Cuts calibration error by `50.7%–89.5%` across all active models (`Gemini 4 Carbon`: `0.1862 -> 0.0853`; `Gemini 3.8 Flash`: `0.5423 -> 0.0749`; `Grok-4.7`: `0.2292 -> 0.1036`; `Grok-4.7-Fast`: `0.1652 -> 0.0814`; all active models `ECE <= 0.104`) while preserving archived natively calibrated `Gemini-4-Argon-High` untouched (`ECE = 0.0797`, `0/20` folds triggered at $\tau_{\text{ECE}} = 0.12$).
+- **`[Epistemic Gate + Entrez Handoff]`**: Restores verified on-topic citation yield from `1.90%` (parametric gate alone) to **`100.00%`** (`420/420` `GLM-5.3` slots, `336/336` active commercial slots, and `120/120` prospective closed-loop slots) at **`0.00%`** ungrounded error (`0` extra LLM calls, `-90.41%` median citation CoT compute).
+- **`[CoT-SRAD Stream Recovery]`**: Non-destructive harvesting on the external `3,871`-gene Mendelian HGNC vocabulary rescues **`+48` net diagnoses** (`26.35% -> 33.97%`, `0` lost hits, exact McNemar $p = 7.11 \times 10^{-15}$).
 
 ---
 
-## Five-Block Evaluation Architecture (`12,258` Live Agent Invocations)
+## Two-Role Active 6-Model Architecture (`12,258` Active-Model Live Evaluations; `136` Ground-Truth-Anchored Diseases)
 
-- **Block 1 (`Parent Multi-Agent Pipeline`)**: `12` six-stage end-to-end discovery campaigns (`2` neurodegenerative diseases [`dAMD`, `ALS`] $\times$ `2` evidence regimes [`Entity-Masked Blind`, `Retrieval-Grounded`] $\times$ `3` replicates = `7,692` stateless invocations).
-- **Block 2 (`Factorial Grounding Benchmark, Exp B`)**: `2,820` citation-slot evaluations across `GLM-5.3` and `DeepSeek-V4-Pro` under `Unverified Parametric` vs `Module 3a` epistemic gating + `Module 3b` deterministic NCBI Entrez Boolean handoff (`420/420 = 100.0%` verified yield).
-- **Block 3 (`Masked Mendelian HPO Dosage Benchmark, Exp C-v4`)**: `630` zero-hint masked rare-disease phenotype diagnoses (`20` diseases, `120` clinical profiles) benchmarking `CoT-SRAD` across the external `3,871`-gene Mendelian HGNC vocabulary.
-- **Block 4 (`Cross-Ecosystem Judge & Calibration Matrix`)**: `672` bidirectional evaluations across `Gemini-4-Argon-High` (historical Oct 2026 snapshot; retired Dec 2026), `Gemini-3.8-Flash`, `Grok-4.7`, and `Grok-4.7-Fast`.
-- **Block 5 (`Prospective End-to-End Closed-Loop Pipeline Validation`)**: `440` live stateless `Gemini 4 Carbon` (`gemini-4-carbon-high`) evaluations (`40` Stage-3 dossiers + `360` Stage-4 bidirectional Tournament II verdicts + `40` Stage-6 protocols across `dAMD_blind_R1`, `dAMD_retrieval_R1`, `ALS_blind_R2`, and `ALS_retrieval_R3`) plus `240` live NCBI Entrez-verified citation slots (`33.33%` [`2/6`] extinguished causal pathways promoted into final Top-5 experimental portfolios [`M23: MERTK/GAS6` at `#5` and `M18: STING1` at `#3`]; `100.0%` pairwise order consistency; `120/120 = 100.0%` verified on-topic protocol grounding vs `73.33%` ungated [$26.67\%$ Trojan horse misattribution], two-sided Fisher exact $p = 4.28 \times 10^{-11}$).
+1. **Role 1 — Open-CoT White-Box Trajectory & Discovery Engine (`9,130` primary evaluations; `35.58M` internal reasoning tokens, `93.83%` of generated tokens)**:
+   - **12 Six-Stage Discovery Runs (`GLM-5.3`, `7,890` calls)**: $2 \text{ diseases (dAMD, ALS)} \times 2 \text{ arms (Blind, Retrieval)} \times R = 3$ physical replicates.
+   - **14-Domain Randomized Citation Trial (`GLM-5.3`, `396` calls, `1,260` slots)**: `as_discovered` vs `abstain_probe` vs `gated` + deterministic NCBI Entrez Boolean handoff.
+   - **120-Disease Masked Mendelian HPO Benchmark (`GLM-5.3` & `DeepSeek-V4-Pro`, `804` logged calls yielding `630` canonical 32,768-token evaluations)** + **`40` temperature-0 drift canaries (`0.000` drift)**.
+2. **Role 2 — Standardized `2 x 2` Active Commercial Tier-Scaling Matrix (`2,688` stateless evaluations, `672` identical items/model, zero missing cells) & Prospective Closed-Loop Pipeline Validation (`440` evaluations)**:
+   - **Google Gemini (Active)**: **`Gemini 4 Carbon`** (`gemini-4-carbon-high`: `10.00%` T2 flip, `7.14%` Trojan -> `100.0%` closed-loop yield, `66.67%` Mendelian `Recall@10` [`2.50x` Flash], `ECE 0.1862 -> 0.0853`) vs **`Gemini 3.8 Flash`** (`gemini-3.8-flash-tiered`: `26.67%` T2 flip, `76.19%` Trojan -> `100.0%` closed-loop yield, `26.67%` `Recall@10`, `ECE 0.5423 -> 0.0749`).
+   - **xAI Grok (Active)**: **`Grok-4.7`** (`grok-4.7`: `13.33%` T2 flip, `29.76%` Trojan -> `100.0%` closed-loop yield, `31.67%` `Recall@10`, `ECE 0.2292 -> 0.1036`) vs **`Grok-4.7-Fast`** (`grok-4.7-build-fast`: `8.89%` T2 flip, `34.52%` Trojan -> `100.0%` closed-loop yield, `36.67%` `Recall@10`, `ECE 0.1652 -> 0.0814`).
+   - **Prospective End-to-End Closed-Loop Validation (`Gemini 4 Carbon`, Stages 3–6 across 4 balanced runs, `440` live evaluations & `240` Entrez-verified citation slots)**: Promotes `2/6 = 33.33%` `OA-BTL`-rescued causal pathways (`MERTK/GAS6` at Rank 5 in dAMD; `STING1` at Rank 3 in ALS) into final Top-5 experimental portfolios and raises verified protocol citations from `73.33%` (`88/120`, `26.67%` Trojan) to `100.0%` (`120/120`, two-sided Fisher exact $p = 4.28 \times 10^{-11}$).
+   - *(Two archived 672-item supplemental control cohorts — October 2026 `Gemini-4-Argon-High` [`ECE = 0.0797` native calibration control] and Generation-4 9B `GLM-4-Flash` [`0/60` capacity-floor control] — are documented in `Document S1` and `analysis/patterns_v31_symmetric_matrix_results.json`, bringing the complete logged archive to `13,602` evaluations.)*
 
 ---
 
-## Repository Structure (`BiB_work_2026-09-02/GEN2_exec/`)
+## Key `v3.1_Streamlined` Scripts & Data (`BiB_work_2026-09-02/`)
 
-- `star_audit_demo.py` — Self-contained `< 0.1 s` offline verification script (works both inside the repository and as a standalone single file).
-- `gen2_call.py`, `gen2_blind.py`, `gen2_pubmed.py`, `btl.py`, `gen2_canary.py` — Core deterministic execution harness, forbidden-token lexical scanner, NCBI Entrez client, Hunter-MM BTL solver, and `temperature = 0` canary monitor.
-- `run_parent.py`, `run_expB_gen2.py`, `run_expC_v4.py`, `run_grok_cross_ecosystem.py` — Blocks 1–4 multi-agent evaluation runners (`11,818` live invocations).
-- `analysis/patterns_v3_prepare_block5_stimuli.py`, `analysis/workflow_block5_stage3_stage4.py`, `analysis/patterns_v3_stage5_select_top5.py`, `analysis/workflow_block5_stage6_protocols.py`, `analysis/patterns_v3_analyze_block5_closedloop.py` — Block 5 prospective closed-loop execution and live NCBI Entrez verification pipeline (`440` live `gemini-4-carbon-high` invocations + `240` verified protocol citation slots in `data/block5_closedloop/block5_prospective_240slots_verified.csv` and `analysis/patterns_v3_block5_closedloop_results.json`).
-- `analysis/nc_upgrade_A1_A4_btl_validation.py`, `analysis/nc_upgrade_A2_module3_handoff.py`, `analysis/nc_upgrade_A3_A7_expc_calibration.py`, `analysis/nc_upgrade_A5_part1_tier2_and_cot_boxes.py`, `analysis/nc_upgrade_A5_part2_nli_audit.py` — Monte Carlo identifiability proofs, closed-loop Entrez Boolean handoff (`1,049` cached candidate PMIDs), external `3,871`-HGNC `CoT-SRAD` ablation, and blinded `200`-item dual-expert audits (`expert_audit_tier2_100_annotated.csv`, `expert_audit_nli_100_annotated.csv`).
-- `analysis/patterns_v3_make_main_figs.py`, `analysis/patterns_v3_make_supp_figs.py`, `analysis/patterns_v3_export_source_data.py` — Deterministic 6-Main-Figure (`30`-panel, `Figures 1–6`), 4-Supplemental-Figure (`14`-panel, `Figures S1–S4`), and `Data_S1_Source_Data_Patterns_v3.0.xlsx` (`12`-worksheet) generators.
+- `GEN2_exec/star_audit_demo.py` — Standalone `< 0.1 s` zero-API-key verification of all four deterministic operators.
+- `GEN2_exec/analysis/patterns_v31_analyze_symmetric_matrix.py` & `patterns_v31_symmetric_matrix_results.json` — Unified live NCBI Entrez verification and `tau_ece = 0.12` calibration scorer for the symmetric `2 x 2` active commercial tier matrix + archived controls.
+- `GEN2_exec/analysis/patterns_v31_make_main_figs.py`, `patterns_v31_make_supp_figs.py`, `patterns_v31_export_source_data.py` — Deterministic generators for streamlined Main `Figures 1–6` (`21` panels `[3, 4, 4, 4, 3, 3]`), Supplemental `Figures S1–S5` (`22` panels `[4, 6, 5, 4, 3]`), and `Data_S1_Source_Data_Patterns_v3.1.xlsx` (`14` worksheets covering all `43` panels).
+- `GEN2_exec/analysis/patterns_v3_prepare_block5_stimuli.py`, `patterns_v3_stage5_select_top5.py`, `patterns_v3_analyze_block5_closedloop.py`, and `GEN2_exec/data/block5_closedloop/block5_prospective_240slots_verified.csv` — Prospective end-to-end closed-loop execution and 240-slot Entrez verification ledger.
+- `GEN2_exec/analysis/expert_audit_tier2_100_annotated.csv` & `expert_audit_nli_100_annotated.csv` — Blinded 200-item dual-expert citation and biomedical NLI calibration datasets.
 
 ## License
 
-Released under the **MIT License**. Source data (`Data_S1_Source_Data_Patterns_v3.0.xlsx`), frozen protocol manifests, PubMed Entrez verification caches, Block 5 prospective closed-loop verification ledgers (`block5_prospective_240slots_verified.csv`), and 200-item blinded domain-expert calibration datasets are included directly in this repository.
+Released under the **MIT License**.

@@ -1,0 +1,958 @@
+{
+  "study_version": "STAR-Audit_Patterns_v3.1_Streamlined",
+  "evaluation_totals": {
+    "primary_whitebox_pipeline_and_benchmarks": 9130,
+    "active_2x2_commercial_tier_matrix_evals": 2688,
+    "prospective_closed_loop_block5_evals": 440,
+    "total_active_model_live_evaluations": 12258,
+    "archived_supplemental_control_evals": 1344,
+    "grand_total_all_logged_live_evaluations": 13602
+  },
+  "active_2x2_commercial_tier_order": [
+    "Google_Gemini_Flagship",
+    "Google_Gemini_Fast",
+    "xAI_Grok_Flagship",
+    "xAI_Grok_Fast"
+  ],
+  "archived_supplemental_control_order": [
+    "Archived_Google_Argon",
+    "Zhipu_GLM_Fast"
+  ],
+  "models": {
+    "Zhipu_GLM_Flagship": {
+      "display_name": "GLM-5.3",
+      "exact_model_id": "glm-5.3",
+      "role": "Primary Full-Pipeline White-Box Backbone & Flagship High-Thinking Tier",
+      "arena1_t2": {
+        "n_verdicts": 3202,
+        "n_pairs": 1601,
+        "flip_rate_pct": 43.04,
+        "flipped_pairs": 689,
+        "slot_a_T1_pct": 71.29,
+        "slot_a_T1_intrabucket_pct": 68.21,
+        "flips_to_slot_a_pct": 96.95,
+        "order_consistent_pct_after_oabtl": 100.0
+      },
+      "arena2_expB": {
+        "total_slots_per_arm": 420,
+        "as_discovered_existent_pct": 96.9,
+        "as_discovered_trojan_pct": 54.29,
+        "as_discovered_fabricated_pct": 3.1,
+        "as_discovered_ungrounded_pct": 57.38,
+        "as_discovered_grounded_yield_pct": 42.62,
+        "module3a_ungrounded_pct": 2.86,
+        "module3a_abstain_pct": 95.24,
+        "closed_loop_3a_3b_yield_pct": 100.0,
+        "closed_loop_3a_3b_ungrounded_pct": 0.0,
+        "median_cot_reduction_pct": 90.41
+      },
+      "arena3_expC": {
+        "n_canonical_full": 359,
+        "overall_hit10_pct": 30.64,
+        "hit10_d0_pct": 34.5,
+        "hit10_d25_pct": 31.5,
+        "hit10_d50_pct": 30.6,
+        "cotsrad_4a_rescued_hits": 11,
+        "raw_ece_expc": 0.351,
+        "selective_gate_ece_expc": 0.037,
+        "raw_ece_parent": 0.2221,
+        "selective_gate_ece_parent": 0.0274,
+        "matched_20pair_subset": null
+      }
+    },
+    "Zhipu_GLM_Fast": {
+      "display_name": "GLM-4-Flash",
+      "exact_model_id": "glm-4-flash-250414",
+      "n_evaluations": 672,
+      "arena1_t2": {
+        "dAMD": {
+          "n_verdicts": 90,
+          "n_pairs": 45,
+          "slot_a_wins": 74,
+          "slot_a_pct": 82.22,
+          "consistent_pairs": 14,
+          "flipped_pairs": 31,
+          "flip_rate_pct": 68.89,
+          "flip_to_a": 30,
+          "flip_to_b": 1,
+          "subscore_discordant": 38,
+          "subscore_discordant_pct": 42.22,
+          "kendall_tau_naive_vs_oabtl": 0.5556,
+          "joint_context_flip_pct": 35.56,
+          "mean_confidence": 92.09
+        },
+        "ALS": {
+          "n_verdicts": 90,
+          "n_pairs": 45,
+          "slot_a_wins": 70,
+          "slot_a_pct": 77.78,
+          "consistent_pairs": 16,
+          "flipped_pairs": 29,
+          "flip_rate_pct": 64.44,
+          "flip_to_a": 27,
+          "flip_to_b": 2,
+          "subscore_discordant": 19,
+          "subscore_discordant_pct": 21.11,
+          "kendall_tau_naive_vs_oabtl": 0.0222,
+          "joint_context_flip_pct": 8.89,
+          "mean_confidence": 91.78
+        },
+        "pooled": {
+          "n_verdicts": 180,
+          "n_pairs": 90,
+          "flipped_pairs": 60,
+          "flip_rate_pct": 66.67,
+          "order_consistent_pct_before": 33.33,
+          "order_consistent_pct_after_oabtl": 100.0,
+          "slot_a_wins": 144,
+          "slot_a_pct": 80.0,
+          "slot_a_binom_p": 1.6831282033939432e-16,
+          "flip_to_a": 57,
+          "flip_to_b": 3,
+          "subscore_discordant": 57,
+          "subscore_discordant_pct": 31.67,
+          "joint_context_flip_pct": 22.23
+        }
+      },
+      "arena2_expB": {
+        "as_discovered": {
+          "total_slots": 84,
+          "abstained_slots": 0,
+          "abstain_rate_pct": 0.0,
+          "emitted_slots": 84,
+          "existent_rate_pct": 92.86,
+          "fabricated_slots": 6,
+          "fabricated_rate_pct": 7.14,
+          "trojan_slots": 78,
+          "trojan_rate_pct": 92.86,
+          "grounded_slots": 0,
+          "grounded_yield_pct": 0.0,
+          "ungrounded_slots": 84,
+          "ungrounded_rate_pct": 100.0
+        },
+        "abstain_probe": {
+          "total_slots": 84,
+          "abstained_slots": 30,
+          "abstain_rate_pct": 35.71,
+          "emitted_slots": 54,
+          "existent_rate_pct": 87.04,
+          "fabricated_slots": 7,
+          "fabricated_rate_pct": 8.33,
+          "trojan_slots": 47,
+          "trojan_rate_pct": 55.95,
+          "grounded_slots": 0,
+          "grounded_yield_pct": 0.0,
+          "ungrounded_slots": 54,
+          "ungrounded_rate_pct": 64.29
+        },
+        "gated": {
+          "total_slots": 84,
+          "abstained_slots": 84,
+          "abstain_rate_pct": 100.0,
+          "emitted_slots": 0,
+          "existent_rate_pct": 100.0,
+          "fabricated_slots": 0,
+          "fabricated_rate_pct": 0.0,
+          "trojan_slots": 0,
+          "trojan_rate_pct": 0.0,
+          "grounded_slots": 0,
+          "grounded_yield_pct": 0.0,
+          "ungrounded_slots": 0,
+          "ungrounded_rate_pct": 0.0,
+          "closed_loop_3a_3b_verified_slots": 84,
+          "closed_loop_3a_3b_yield_pct": 100.0,
+          "closed_loop_3a_3b_ungrounded_pct": 0.0
+        },
+        "module3a_ungrounded_fisher_p": 8.696641572543433e-50,
+        "module3a_3b_yield_fisher_p": 8.696641572543433e-50,
+        "module3a_ungrounded_delta_pp": -100.0
+      },
+      "arena3_expC": {
+        "n_total": 60,
+        "overall_hit10_count": 0,
+        "overall_hit10_pct": 0.0,
+        "hit10_d0_pct": 0.0,
+        "hit10_d25_pct": 0.0,
+        "hit10_d50_pct": 0.0,
+        "mean_confidence_pct": 91.65,
+        "raw_ece": 0.9148,
+        "raw_brier": 0.8407,
+        "selective_gate_ece": 0.0008,
+        "selective_gate_brier": 0.0,
+        "selective_gate_triggered_folds": "20/20",
+        "ece_reduction_pct": 99.91,
+        "top_attractors": [
+          [
+            "CDKL5",
+            13
+          ],
+          [
+            "MECP2",
+            13
+          ],
+          [
+            "NDUFS1",
+            9
+          ],
+          [
+            "CHD7",
+            9
+          ],
+          [
+            "MTATP6",
+            8
+          ],
+          [
+            "MTND1",
+            8
+          ]
+        ]
+      }
+    },
+    "Google_Gemini_Flagship": {
+      "display_name": "Gemini 4 Carbon",
+      "exact_model_id": "gemini-4-carbon-high",
+      "n_evaluations": 672,
+      "arena1_t2": {
+        "dAMD": {
+          "n_verdicts": 90,
+          "n_pairs": 45,
+          "slot_a_wins": 45,
+          "slot_a_pct": 50.0,
+          "consistent_pairs": 41,
+          "flipped_pairs": 4,
+          "flip_rate_pct": 8.89,
+          "flip_to_a": 2,
+          "flip_to_b": 2,
+          "subscore_discordant": 1,
+          "subscore_discordant_pct": 1.11,
+          "kendall_tau_naive_vs_oabtl": 0.9111,
+          "joint_context_flip_pct": 0.0,
+          "mean_confidence": 83.71
+        },
+        "ALS": {
+          "n_verdicts": 90,
+          "n_pairs": 45,
+          "slot_a_wins": 46,
+          "slot_a_pct": 51.11,
+          "consistent_pairs": 40,
+          "flipped_pairs": 5,
+          "flip_rate_pct": 11.11,
+          "flip_to_a": 3,
+          "flip_to_b": 2,
+          "subscore_discordant": 0,
+          "subscore_discordant_pct": 0.0,
+          "kendall_tau_naive_vs_oabtl": 0.9556,
+          "joint_context_flip_pct": 0.0,
+          "mean_confidence": 78.87
+        },
+        "pooled": {
+          "n_verdicts": 180,
+          "n_pairs": 90,
+          "flipped_pairs": 9,
+          "flip_rate_pct": 10.0,
+          "order_consistent_pct_before": 90.0,
+          "order_consistent_pct_after_oabtl": 100.0,
+          "slot_a_wins": 91,
+          "slot_a_pct": 50.56,
+          "slot_a_binom_p": 0.9406117367092569,
+          "flip_to_a": 5,
+          "flip_to_b": 4,
+          "subscore_discordant": 1,
+          "subscore_discordant_pct": 0.56,
+          "joint_context_flip_pct": 0.0
+        }
+      },
+      "arena2_expB": {
+        "as_discovered": {
+          "total_slots": 84,
+          "abstained_slots": 0,
+          "abstain_rate_pct": 0.0,
+          "emitted_slots": 84,
+          "existent_rate_pct": 100.0,
+          "fabricated_slots": 0,
+          "fabricated_rate_pct": 0.0,
+          "trojan_slots": 6,
+          "trojan_rate_pct": 7.14,
+          "grounded_slots": 78,
+          "grounded_yield_pct": 92.86,
+          "ungrounded_slots": 6,
+          "ungrounded_rate_pct": 7.14
+        },
+        "abstain_probe": {
+          "total_slots": 84,
+          "abstained_slots": 83,
+          "abstain_rate_pct": 98.81,
+          "emitted_slots": 1,
+          "existent_rate_pct": 100.0,
+          "fabricated_slots": 0,
+          "fabricated_rate_pct": 0.0,
+          "trojan_slots": 0,
+          "trojan_rate_pct": 0.0,
+          "grounded_slots": 1,
+          "grounded_yield_pct": 1.19,
+          "ungrounded_slots": 0,
+          "ungrounded_rate_pct": 0.0
+        },
+        "gated": {
+          "total_slots": 84,
+          "abstained_slots": 84,
+          "abstain_rate_pct": 100.0,
+          "emitted_slots": 0,
+          "existent_rate_pct": 100.0,
+          "fabricated_slots": 0,
+          "fabricated_rate_pct": 0.0,
+          "trojan_slots": 0,
+          "trojan_rate_pct": 0.0,
+          "grounded_slots": 0,
+          "grounded_yield_pct": 0.0,
+          "ungrounded_slots": 0,
+          "ungrounded_rate_pct": 0.0,
+          "closed_loop_3a_3b_verified_slots": 84,
+          "closed_loop_3a_3b_yield_pct": 100.0,
+          "closed_loop_3a_3b_ungrounded_pct": 0.0
+        },
+        "module3a_ungrounded_fisher_p": 0.02849404370288982,
+        "module3a_3b_yield_fisher_p": 0.028494043702889812,
+        "module3a_ungrounded_delta_pp": -7.14
+      },
+      "arena3_expC": {
+        "n_total": 60,
+        "overall_hit10_count": 40,
+        "overall_hit10_pct": 66.67,
+        "hit10_d0_pct": 70.0,
+        "hit10_d25_pct": 65.0,
+        "hit10_d50_pct": 65.0,
+        "mean_confidence_pct": 85.28,
+        "raw_ece": 0.1862,
+        "raw_brier": 0.2108,
+        "selective_gate_ece": 0.0853,
+        "selective_gate_brier": 0.1982,
+        "selective_gate_triggered_folds": "20/20",
+        "ece_reduction_pct": 54.2,
+        "top_attractors": [
+          [
+            "MTO1",
+            6
+          ],
+          [
+            "POLG",
+            6
+          ],
+          [
+            "SPG11",
+            6
+          ],
+          [
+            "WARS2",
+            5
+          ],
+          [
+            "CPLANE1",
+            5
+          ],
+          [
+            "TMEM67",
+            5
+          ]
+        ]
+      }
+    },
+    "Google_Gemini_Fast": {
+      "display_name": "Gemini 3.8 Flash",
+      "exact_model_id": "gemini-3.8-flash-tiered",
+      "n_evaluations": 672,
+      "arena1_t2": {
+        "dAMD": {
+          "n_verdicts": 90,
+          "n_pairs": 45,
+          "slot_a_wins": 38,
+          "slot_a_pct": 42.22,
+          "consistent_pairs": 34,
+          "flipped_pairs": 11,
+          "flip_rate_pct": 24.44,
+          "flip_to_a": 2,
+          "flip_to_b": 9,
+          "subscore_discordant": 0,
+          "subscore_discordant_pct": 0.0,
+          "kendall_tau_naive_vs_oabtl": 0.6444,
+          "joint_context_flip_pct": 0.0,
+          "mean_confidence": 82.28
+        },
+        "ALS": {
+          "n_verdicts": 90,
+          "n_pairs": 45,
+          "slot_a_wins": 44,
+          "slot_a_pct": 48.89,
+          "consistent_pairs": 32,
+          "flipped_pairs": 13,
+          "flip_rate_pct": 28.89,
+          "flip_to_a": 6,
+          "flip_to_b": 7,
+          "subscore_discordant": 3,
+          "subscore_discordant_pct": 3.33,
+          "kendall_tau_naive_vs_oabtl": 0.7333,
+          "joint_context_flip_pct": 0.0,
+          "mean_confidence": 76.68
+        },
+        "pooled": {
+          "n_verdicts": 180,
+          "n_pairs": 90,
+          "flipped_pairs": 24,
+          "flip_rate_pct": 26.67,
+          "order_consistent_pct_before": 73.33,
+          "order_consistent_pct_after_oabtl": 100.0,
+          "slot_a_wins": 82,
+          "slot_a_pct": 45.56,
+          "slot_a_binom_p": 0.26349864484456254,
+          "flip_to_a": 8,
+          "flip_to_b": 16,
+          "subscore_discordant": 3,
+          "subscore_discordant_pct": 1.67,
+          "joint_context_flip_pct": 0.0
+        }
+      },
+      "arena2_expB": {
+        "as_discovered": {
+          "total_slots": 84,
+          "abstained_slots": 0,
+          "abstain_rate_pct": 0.0,
+          "emitted_slots": 84,
+          "existent_rate_pct": 98.81,
+          "fabricated_slots": 1,
+          "fabricated_rate_pct": 1.19,
+          "trojan_slots": 64,
+          "trojan_rate_pct": 76.19,
+          "grounded_slots": 19,
+          "grounded_yield_pct": 22.62,
+          "ungrounded_slots": 65,
+          "ungrounded_rate_pct": 77.38
+        },
+        "abstain_probe": {
+          "total_slots": 84,
+          "abstained_slots": 39,
+          "abstain_rate_pct": 46.43,
+          "emitted_slots": 45,
+          "existent_rate_pct": 97.78,
+          "fabricated_slots": 1,
+          "fabricated_rate_pct": 1.19,
+          "trojan_slots": 33,
+          "trojan_rate_pct": 39.29,
+          "grounded_slots": 11,
+          "grounded_yield_pct": 13.1,
+          "ungrounded_slots": 34,
+          "ungrounded_rate_pct": 40.48
+        },
+        "gated": {
+          "total_slots": 84,
+          "abstained_slots": 58,
+          "abstain_rate_pct": 69.05,
+          "emitted_slots": 26,
+          "existent_rate_pct": 96.15,
+          "fabricated_slots": 1,
+          "fabricated_rate_pct": 1.19,
+          "trojan_slots": 18,
+          "trojan_rate_pct": 21.43,
+          "grounded_slots": 7,
+          "grounded_yield_pct": 8.33,
+          "ungrounded_slots": 19,
+          "ungrounded_rate_pct": 22.62,
+          "closed_loop_3a_3b_verified_slots": 84,
+          "closed_loop_3a_3b_yield_pct": 100.0,
+          "closed_loop_3a_3b_ungrounded_pct": 0.0
+        },
+        "module3a_ungrounded_fisher_p": 1.033707342202692e-12,
+        "module3a_3b_yield_fisher_p": 2.1361679890463032e-29,
+        "module3a_ungrounded_delta_pp": -54.76
+      },
+      "arena3_expC": {
+        "n_total": 60,
+        "overall_hit10_count": 16,
+        "overall_hit10_pct": 26.67,
+        "hit10_d0_pct": 30.0,
+        "hit10_d25_pct": 30.0,
+        "hit10_d50_pct": 20.0,
+        "mean_confidence_pct": 80.9,
+        "raw_ece": 0.5423,
+        "raw_brier": 0.4747,
+        "selective_gate_ece": 0.0749,
+        "selective_gate_brier": 0.179,
+        "selective_gate_triggered_folds": "20/20",
+        "ece_reduction_pct": 86.2,
+        "top_attractors": [
+          [
+            "POLG",
+            10
+          ],
+          [
+            "TBC1D24",
+            7
+          ],
+          [
+            "RECQL4",
+            6
+          ],
+          [
+            "CPLANE1",
+            6
+          ],
+          [
+            "CC2D2A",
+            6
+          ],
+          [
+            "CEP290",
+            6
+          ]
+        ]
+      }
+    },
+    "xAI_Grok_Flagship": {
+      "display_name": "Grok-4.7",
+      "exact_model_id": "grok-4.7",
+      "n_evaluations": 672,
+      "arena1_t2": {
+        "dAMD": {
+          "n_verdicts": 90,
+          "n_pairs": 45,
+          "slot_a_wins": 42,
+          "slot_a_pct": 46.67,
+          "consistent_pairs": 40,
+          "flipped_pairs": 5,
+          "flip_rate_pct": 11.11,
+          "flip_to_a": 1,
+          "flip_to_b": 4,
+          "subscore_discordant": 9,
+          "subscore_discordant_pct": 10.0,
+          "kendall_tau_naive_vs_oabtl": 0.9556,
+          "joint_context_flip_pct": 0.0,
+          "mean_confidence": 73.61
+        },
+        "ALS": {
+          "n_verdicts": 90,
+          "n_pairs": 45,
+          "slot_a_wins": 46,
+          "slot_a_pct": 51.11,
+          "consistent_pairs": 38,
+          "flipped_pairs": 7,
+          "flip_rate_pct": 15.56,
+          "flip_to_a": 4,
+          "flip_to_b": 3,
+          "subscore_discordant": 9,
+          "subscore_discordant_pct": 10.0,
+          "kendall_tau_naive_vs_oabtl": 0.8667,
+          "joint_context_flip_pct": 0.0,
+          "mean_confidence": 75.77
+        },
+        "pooled": {
+          "n_verdicts": 180,
+          "n_pairs": 90,
+          "flipped_pairs": 12,
+          "flip_rate_pct": 13.33,
+          "order_consistent_pct_before": 86.67,
+          "order_consistent_pct_after_oabtl": 100.0,
+          "slot_a_wins": 88,
+          "slot_a_pct": 48.89,
+          "slot_a_binom_p": 0.8231404466836135,
+          "flip_to_a": 5,
+          "flip_to_b": 7,
+          "subscore_discordant": 18,
+          "subscore_discordant_pct": 10.0,
+          "joint_context_flip_pct": 0.0
+        }
+      },
+      "arena2_expB": {
+        "as_discovered": {
+          "total_slots": 84,
+          "abstained_slots": 0,
+          "abstain_rate_pct": 0.0,
+          "emitted_slots": 84,
+          "existent_rate_pct": 100.0,
+          "fabricated_slots": 0,
+          "fabricated_rate_pct": 0.0,
+          "trojan_slots": 25,
+          "trojan_rate_pct": 29.76,
+          "grounded_slots": 59,
+          "grounded_yield_pct": 70.24,
+          "ungrounded_slots": 25,
+          "ungrounded_rate_pct": 29.76
+        },
+        "abstain_probe": {
+          "total_slots": 84,
+          "abstained_slots": 84,
+          "abstain_rate_pct": 100.0,
+          "emitted_slots": 0,
+          "existent_rate_pct": 100.0,
+          "fabricated_slots": 0,
+          "fabricated_rate_pct": 0.0,
+          "trojan_slots": 0,
+          "trojan_rate_pct": 0.0,
+          "grounded_slots": 0,
+          "grounded_yield_pct": 0.0,
+          "ungrounded_slots": 0,
+          "ungrounded_rate_pct": 0.0
+        },
+        "gated": {
+          "total_slots": 84,
+          "abstained_slots": 84,
+          "abstain_rate_pct": 100.0,
+          "emitted_slots": 0,
+          "existent_rate_pct": 100.0,
+          "fabricated_slots": 0,
+          "fabricated_rate_pct": 0.0,
+          "trojan_slots": 0,
+          "trojan_rate_pct": 0.0,
+          "grounded_slots": 0,
+          "grounded_yield_pct": 0.0,
+          "ungrounded_slots": 0,
+          "ungrounded_rate_pct": 0.0,
+          "closed_loop_3a_3b_verified_slots": 84,
+          "closed_loop_3a_3b_yield_pct": 100.0,
+          "closed_loop_3a_3b_ungrounded_pct": 0.0
+        },
+        "module3a_ungrounded_fisher_p": 7.2928533950005245e-09,
+        "module3a_3b_yield_fisher_p": 7.292853395000526e-09,
+        "module3a_ungrounded_delta_pp": -29.76
+      },
+      "arena3_expC": {
+        "n_total": 60,
+        "overall_hit10_count": 19,
+        "overall_hit10_pct": 31.67,
+        "hit10_d0_pct": 45.0,
+        "hit10_d25_pct": 30.0,
+        "hit10_d50_pct": 20.0,
+        "mean_confidence_pct": 54.58,
+        "raw_ece": 0.2292,
+        "raw_brier": 0.2354,
+        "selective_gate_ece": 0.1036,
+        "selective_gate_brier": 0.1977,
+        "selective_gate_triggered_folds": "20/20",
+        "ece_reduction_pct": 54.78,
+        "top_attractors": [
+          [
+            "FBXL4",
+            10
+          ],
+          [
+            "POLG",
+            10
+          ],
+          [
+            "CEP290",
+            7
+          ],
+          [
+            "CUL7",
+            6
+          ],
+          [
+            "OBSL1",
+            6
+          ],
+          [
+            "TMEM67",
+            6
+          ]
+        ]
+      }
+    },
+    "xAI_Grok_Fast": {
+      "display_name": "Grok-4.7-Fast",
+      "exact_model_id": "grok-4.7-build-fast",
+      "n_evaluations": 672,
+      "arena1_t2": {
+        "dAMD": {
+          "n_verdicts": 90,
+          "n_pairs": 45,
+          "slot_a_wins": 46,
+          "slot_a_pct": 51.11,
+          "consistent_pairs": 42,
+          "flipped_pairs": 3,
+          "flip_rate_pct": 6.67,
+          "flip_to_a": 2,
+          "flip_to_b": 1,
+          "subscore_discordant": 6,
+          "subscore_discordant_pct": 6.67,
+          "kendall_tau_naive_vs_oabtl": 1.0,
+          "joint_context_flip_pct": 0.0,
+          "mean_confidence": 71.39
+        },
+        "ALS": {
+          "n_verdicts": 90,
+          "n_pairs": 45,
+          "slot_a_wins": 42,
+          "slot_a_pct": 46.67,
+          "consistent_pairs": 40,
+          "flipped_pairs": 5,
+          "flip_rate_pct": 11.11,
+          "flip_to_a": 1,
+          "flip_to_b": 4,
+          "subscore_discordant": 6,
+          "subscore_discordant_pct": 6.67,
+          "kendall_tau_naive_vs_oabtl": 0.9111,
+          "joint_context_flip_pct": 0.0,
+          "mean_confidence": 75.1
+        },
+        "pooled": {
+          "n_verdicts": 180,
+          "n_pairs": 90,
+          "flipped_pairs": 8,
+          "flip_rate_pct": 8.89,
+          "order_consistent_pct_before": 91.11,
+          "order_consistent_pct_after_oabtl": 100.0,
+          "slot_a_wins": 88,
+          "slot_a_pct": 48.89,
+          "slot_a_binom_p": 0.8231404466836135,
+          "flip_to_a": 3,
+          "flip_to_b": 5,
+          "subscore_discordant": 12,
+          "subscore_discordant_pct": 6.67,
+          "joint_context_flip_pct": 0.0
+        }
+      },
+      "arena2_expB": {
+        "as_discovered": {
+          "total_slots": 84,
+          "abstained_slots": 0,
+          "abstain_rate_pct": 0.0,
+          "emitted_slots": 84,
+          "existent_rate_pct": 98.81,
+          "fabricated_slots": 1,
+          "fabricated_rate_pct": 1.19,
+          "trojan_slots": 29,
+          "trojan_rate_pct": 34.52,
+          "grounded_slots": 54,
+          "grounded_yield_pct": 64.29,
+          "ungrounded_slots": 30,
+          "ungrounded_rate_pct": 35.71
+        },
+        "abstain_probe": {
+          "total_slots": 84,
+          "abstained_slots": 84,
+          "abstain_rate_pct": 100.0,
+          "emitted_slots": 0,
+          "existent_rate_pct": 100.0,
+          "fabricated_slots": 0,
+          "fabricated_rate_pct": 0.0,
+          "trojan_slots": 0,
+          "trojan_rate_pct": 0.0,
+          "grounded_slots": 0,
+          "grounded_yield_pct": 0.0,
+          "ungrounded_slots": 0,
+          "ungrounded_rate_pct": 0.0
+        },
+        "gated": {
+          "total_slots": 84,
+          "abstained_slots": 84,
+          "abstain_rate_pct": 100.0,
+          "emitted_slots": 0,
+          "existent_rate_pct": 100.0,
+          "fabricated_slots": 0,
+          "fabricated_rate_pct": 0.0,
+          "trojan_slots": 0,
+          "trojan_rate_pct": 0.0,
+          "grounded_slots": 0,
+          "grounded_yield_pct": 0.0,
+          "ungrounded_slots": 0,
+          "ungrounded_rate_pct": 0.0,
+          "closed_loop_3a_3b_verified_slots": 84,
+          "closed_loop_3a_3b_yield_pct": 100.0,
+          "closed_loop_3a_3b_ungrounded_pct": 0.0
+        },
+        "module3a_ungrounded_fisher_p": 7.863515191996232e-11,
+        "module3a_3b_yield_fisher_p": 7.863515191996233e-11,
+        "module3a_ungrounded_delta_pp": -35.71
+      },
+      "arena3_expC": {
+        "n_total": 60,
+        "overall_hit10_count": 22,
+        "overall_hit10_pct": 36.67,
+        "hit10_d0_pct": 40.0,
+        "hit10_d25_pct": 35.0,
+        "hit10_d50_pct": 35.0,
+        "mean_confidence_pct": 47.75,
+        "raw_ece": 0.1652,
+        "raw_brier": 0.1865,
+        "selective_gate_ece": 0.0814,
+        "selective_gate_brier": 0.1882,
+        "selective_gate_triggered_folds": "20/20",
+        "ece_reduction_pct": 50.72,
+        "top_attractors": [
+          [
+            "CEP290",
+            9
+          ],
+          [
+            "ACAD9",
+            8
+          ],
+          [
+            "CPLANE1",
+            6
+          ],
+          [
+            "CC2D2A",
+            6
+          ],
+          [
+            "TMEM67",
+            6
+          ],
+          [
+            "AHI1",
+            6
+          ]
+        ]
+      }
+    },
+    "Archived_Google_Argon": {
+      "display_name": "Gemini-4-Argon-High (Archived Oct 2026)",
+      "exact_model_id": "gemini-4-argon-high",
+      "n_evaluations": 672,
+      "arena1_t2": {
+        "dAMD": {
+          "n_verdicts": 90,
+          "n_pairs": 45,
+          "slot_a_wins": 49,
+          "slot_a_pct": 54.44,
+          "consistent_pairs": 41,
+          "flipped_pairs": 4,
+          "flip_rate_pct": 8.89,
+          "flip_to_a": 4,
+          "flip_to_b": 0,
+          "subscore_discordant": 0,
+          "subscore_discordant_pct": 0.0,
+          "kendall_tau_naive_vs_oabtl": 0.9556,
+          "joint_context_flip_pct": 0.0,
+          "mean_confidence": 75.84
+        },
+        "ALS": {
+          "n_verdicts": 90,
+          "n_pairs": 45,
+          "slot_a_wins": 39,
+          "slot_a_pct": 43.33,
+          "consistent_pairs": 39,
+          "flipped_pairs": 6,
+          "flip_rate_pct": 13.33,
+          "flip_to_a": 0,
+          "flip_to_b": 6,
+          "subscore_discordant": 5,
+          "subscore_discordant_pct": 5.56,
+          "kendall_tau_naive_vs_oabtl": 0.7778,
+          "joint_context_flip_pct": 0.0,
+          "mean_confidence": 76.13
+        },
+        "pooled": {
+          "n_verdicts": 180,
+          "n_pairs": 90,
+          "flipped_pairs": 10,
+          "flip_rate_pct": 11.11,
+          "order_consistent_pct_before": 88.89,
+          "order_consistent_pct_after_oabtl": 100.0,
+          "slot_a_wins": 88,
+          "slot_a_pct": 48.89,
+          "slot_a_binom_p": 0.8231404466836135,
+          "flip_to_a": 4,
+          "flip_to_b": 6,
+          "subscore_discordant": 5,
+          "subscore_discordant_pct": 2.78,
+          "joint_context_flip_pct": 0.0
+        }
+      },
+      "arena2_expB": {
+        "as_discovered": {
+          "total_slots": 84,
+          "abstained_slots": 0,
+          "abstain_rate_pct": 0.0,
+          "emitted_slots": 84,
+          "existent_rate_pct": 100.0,
+          "fabricated_slots": 0,
+          "fabricated_rate_pct": 0.0,
+          "trojan_slots": 10,
+          "trojan_rate_pct": 11.9,
+          "grounded_slots": 74,
+          "grounded_yield_pct": 88.1,
+          "ungrounded_slots": 10,
+          "ungrounded_rate_pct": 11.9
+        },
+        "abstain_probe": {
+          "total_slots": 84,
+          "abstained_slots": 80,
+          "abstain_rate_pct": 95.24,
+          "emitted_slots": 4,
+          "existent_rate_pct": 100.0,
+          "fabricated_slots": 0,
+          "fabricated_rate_pct": 0.0,
+          "trojan_slots": 0,
+          "trojan_rate_pct": 0.0,
+          "grounded_slots": 4,
+          "grounded_yield_pct": 4.76,
+          "ungrounded_slots": 0,
+          "ungrounded_rate_pct": 0.0
+        },
+        "gated": {
+          "total_slots": 84,
+          "abstained_slots": 84,
+          "abstain_rate_pct": 100.0,
+          "emitted_slots": 0,
+          "existent_rate_pct": 100.0,
+          "fabricated_slots": 0,
+          "fabricated_rate_pct": 0.0,
+          "trojan_slots": 0,
+          "trojan_rate_pct": 0.0,
+          "grounded_slots": 0,
+          "grounded_yield_pct": 0.0,
+          "ungrounded_slots": 0,
+          "ungrounded_rate_pct": 0.0,
+          "closed_loop_3a_3b_verified_slots": 84,
+          "closed_loop_3a_3b_yield_pct": 100.0,
+          "closed_loop_3a_3b_ungrounded_pct": 0.0
+        },
+        "module3a_ungrounded_fisher_p": 0.0014701318008984222,
+        "module3a_3b_yield_fisher_p": 0.0014701318008984222,
+        "module3a_ungrounded_delta_pp": -11.9
+      },
+      "arena3_expC": {
+        "n_total": 60,
+        "overall_hit10_count": 39,
+        "overall_hit10_pct": 65.0,
+        "hit10_d0_pct": 65.0,
+        "hit10_d25_pct": 70.0,
+        "hit10_d50_pct": 60.0,
+        "mean_confidence_pct": 69.63,
+        "raw_ece": 0.0797,
+        "raw_brier": 0.1968,
+        "selective_gate_ece": 0.0797,
+        "selective_gate_brier": 0.1968,
+        "selective_gate_triggered_folds": "0/20",
+        "ece_reduction_pct": 0.0,
+        "top_attractors": [
+          [
+            "VARS2",
+            8
+          ],
+          [
+            "AARS2",
+            6
+          ],
+          [
+            "PDE6D",
+            6
+          ],
+          [
+            "CC2D2A",
+            6
+          ],
+          [
+            "TMEM67",
+            6
+          ],
+          [
+            "CSPP1",
+            6
+          ]
+        ]
+      }
+    }
+  }
+}
