@@ -241,6 +241,17 @@ def main():
                 row["denominator_n"] = "2688"
                 row["variable_def"] = "Standardized 2x2 active commercial tier-scaling matrix evaluations"
                 row["value_str"] = "2,688"
+            if row.get("script_line") == "step2_dim2_3_4_rectification.py:L112":
+                row["script_line"] = "step2_dim2_dim4_btl_rectification.py:L305"
+            if "figure_or_table" in row and row["figure_or_table"]:
+                row["figure_or_table"] = (
+                    row["figure_or_table"]
+                    .replace("Fig. 2E", "Fig. 2D")
+                    .replace("Figure 2E", "Figure 2D")
+                    .replace("Fig. 6D-E", "Fig. 6B")
+                    .replace("Figure 6F", "Figure 6C")
+                    .replace("Fig. 6F", "Fig. 6C")
+                )
             rows_out.append(row)
 
     extra_v31_rows = [

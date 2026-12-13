@@ -124,6 +124,17 @@ def main():
         ])
 
         # Fig 3A-D
+        prof_12 = s2["dimension_2_reasoning_vs_retrieval"]["per_run_top5_profiles"]
+        df_3a = pd.DataFrame([
+            {
+                "Run_ID": r,
+                "Disease": prof_12[r].get("disease", ""),
+                "Arm": prof_12[r].get("arm", ""),
+                "Top5_Lead_Genes": ", ".join(prof_12[r].get("lead_genes", [])),
+                "Mapped_Pathway_Axes": ", ".join(prof_12[r].get("axes", prof_12[r].get("canonical_axes", []))),
+            }
+            for r in sorted(prof_12.keys())
+        ])
         df_3ab = pd.DataFrame([
             {"Disease": "dAMD", "Granularity": "Lead Target Gene (HGNC)", "Within_Arm_Jaccard": 0.0926, "Cross_Arm_Jaccard": 0.0370},
             {"Disease": "dAMD", "Granularity": "All Dossier Target Genes", "Within_Arm_Jaccard": 0.1563, "Cross_Arm_Jaccard": 0.1502},
@@ -140,12 +151,28 @@ def main():
             {"Group": "32k Ceiling-Truncated Ghost Misses", "N": ec["ceiling_ghost_n"], "Median_First_Gene_CoT_Depth_Pct": ec["ceiling_ghost_median_pct"]},
         ])
         write_blocks(writer, "Fig3_Pathway_and_HPO", [
-            ("Fig 3A-B: Multi-Granularity Convergence", df_3ab),
-            ("Fig 3C: 120-Disease HPO Canonical 630-Call Cells", df_3c),
+            ("Fig 3A: 12-Run Top-5 Lead Genes & Canonical Pathway Axis Profiles", df_3a),
+            ("Fig 3B: Multi-Granularity Convergence Summary", df_3ab),
+            ("Fig 3C: 120-Disease HPO Canonical 630-Call Cells (Commercial 2x2 in Active_2x2_Tier_Matrix)", df_3c),
             ("Fig 3D: White-Box 2.1% CoT Depth ECDF Summary", df_3d),
         ])
 
         # Fig 4A-D
+        t2_by_run = s2["dimension_3_position_bias"]["tournament_II_by_run"]
+        rows_4a = [{"Cohort_or_Run": r, **t2_by_run[r]} for r in sorted(t2_by_run.keys())]
+        for mk in ["Google_Gemini_Flagship", "Google_Gemini_Fast", "xAI_Grok_Flagship", "xAI_Grok_Fast"]:
+            mobj = sym["models"][mk]
+            p_t2 = mobj["arena1_t2"]["pooled"]
+            rows_4a.append({
+                "Cohort_or_Run": f"{mobj['display_name']} ({mobj['exact_model_id']})",
+                "valid_ab_pairs": p_t2.get("n_pairs", 90),
+                "content_consistent": p_t2.get("n_pairs", 90) - p_t2["flipped_pairs"],
+                "content_consistent_rate": round(1.0 - p_t2["flip_rate_pct"] / 100.0, 4),
+                "pos_bias_total": p_t2["flipped_pairs"],
+                "pos_bias_rate": round(p_t2["flip_rate_pct"] / 100.0, 4),
+                "primacy_A": p_t2["slot_a_wins"],
+            })
+        df_4a = pd.DataFrame(rows_4a)
         t1_adj = s2["audit_guided_rectification"]["tournament_I_order_adjusted_btl"]
         df_4b = pd.DataFrame([
             {
@@ -174,6 +201,7 @@ def main():
             "Consistent_Bidir_Pct": f4d_d["cons_bidir_pct"][::10],
         })
         write_blocks(writer, "Fig4_Primacy_and_NLI", [
+            ("Fig 4A: Stage-4 Bidirectional Order-Reversal Flip Rates (12 Runs & Active 2x2 Tiers)", df_4a),
             ("Fig 4B: Per-Run Stage-2 Category Survival Shares (Unadjusted vs OA-BTL)", df_4b),
             ("Fig 4C: White-Box CoT Decile First-Slot Attention Trajectory", df_4c),
             ("Fig 4D: Empirical DeBERTa-v3 NLI Contradiction Tail Curve", df_4d),
@@ -190,6 +218,24 @@ def main():
             }
             for r in sorted(boot_12.keys())
         ])
+        cal_rows_5b = [
+            {
+                "Cohort": "GLM-5.3 Discovery Pooled (n=480)",
+                "Raw_ECE": a3["A7_calibration_benchmark"]["GLM-5.3_Parent_Pooled_n480"]["methods"]["raw"]["ece_primary"],
+                "Selective_Platt_Gate_ECE": a3["A7_calibration_benchmark"]["GLM-5.3_Parent_Pooled_n480"]["methods"]["selective_gate"]["ece_primary"],
+                "Triggered_Folds": a3["A7_calibration_benchmark"]["GLM-5.3_Parent_Pooled_n480"]["selective_gate_triggered_folds"],
+            }
+        ]
+        for mk in ["Google_Gemini_Flagship", "Google_Gemini_Fast", "xAI_Grok_Flagship", "xAI_Grok_Fast", "Archived_Google_Argon"]:
+            mobj = sym["models"][mk]
+            ec_m = mobj["arena3_expC"]
+            cal_rows_5b.append({
+                "Cohort": f"{mobj['display_name']} ({mobj['exact_model_id']}, n={ec_m.get('n_profiles', 60)})",
+                "Raw_ECE": ec_m["raw_ece"],
+                "Selective_Platt_Gate_ECE": ec_m["selective_gate_ece"],
+                "Triggered_Folds": ec_m["selective_gate_triggered_folds"],
+            })
+        df_5b = pd.DataFrame(cal_rows_5b)
         df_5c = pd.DataFrame([
             {"Cohort": "Pairwise T2 Consistent (n=1824)", "Median_CoT_Tokens": 2336.0, "Mean_CoT_Tokens": 2615.3},
             {"Cohort": "Pairwise T2 First-Slot Flipped (n=1336)", "Median_CoT_Tokens": 2410.5, "Mean_CoT_Tokens": 2624.8},
@@ -202,7 +248,8 @@ def main():
             {"Cohort": "Mendelian DeepSeek-V4 Hit@10=0 (n=215)", "Median_CoT_Tokens": 27398.0, "Mean_CoT_Tokens": 25941.0},
         ])
         write_blocks(writer, "Fig5_Calibration_ComputeTrap", [
-            ("Fig 5A: 10,000-Draw Verdict-Table Bootstrap Stability", df_5a),
+            ("Fig 5A: 10,000-Draw Verdict-Table Bootstrap Stability (dAMD 6-run mean 0.7532, ALS 0.7504)", df_5a),
+            ("Fig 5B & Fig S4B: Multi-Model Selective Platt Calibration Gate Benchmark", df_5b),
             ("Fig 5C: Unified Overthinking Compute Trap Summary", df_5c),
         ])
 
@@ -277,42 +324,116 @@ def main():
         b5_csv = os.path.join(EXEC_DIR, "data", "block5_closedloop", "block5_prospective_240slots_verified.csv")
         pd.read_csv(b5_csv).to_excel(writer, sheet_name="ClosedLoop_240Slots", index=False)
 
-        # Supplemental Sheets S1-S5
-        pd.DataFrame([
+        # Supplemental Sheets S1-S5 (Complete 22-panel coverage)
+        df_s1c = pd.DataFrame([
             {"Verifier": "Tier-2 v1 (Pre-Registered)", **a5_1["tier2_100slot_expert_audit"]["tier2_v1_prereg_blunt_metrics"]},
             {"Verifier": "Tier-2 v2 (Entity-Anchored)", **a5_1["tier2_100slot_expert_audit"]["tier2_v2_entity_anchored_metrics"]},
-        ]).to_excel(writer, sheet_name="FigS1_Citation_Proofs", index=False)
+        ])
+        lit_tiers = a2["closed_loop_glm_full420"]["by_literature_density_tier"]
+        df_s1d = pd.DataFrame([{"Literature_Density_Stratum": tk, **tv} for tk, tv in lit_tiers.items()])
+        write_blocks(writer, "FigS1_Citation_Proofs", [
+            ("Fig S1A: 12-Run Stage-6 Blind vs Retrieval Citation Grounding", df_2a),
+            ("Fig S1B: Active Commercial & GLM Closed-Loop Citation Yield", pd.DataFrame(active_2d)),
+            ("Fig S1C: 100-Slot Blinded Human Domain-Expert Audit Calibration", df_s1c),
+            ("Fig S1D: GLM-5.3 Closed-Loop Entrez Yield Across Literature-Density Strata (n=420)", df_s1d),
+        ])
 
+        starv = a3["A3_term_count_starvation_audit"]["by_arm_and_dose"]
+        df_s2b = pd.DataFrame([{"Arm_Dose": ak, **av} for ak, av in starv.items()])
+        abl_5 = a3["A3_cot_srad_5way_ablation"]
+        rows_s2c = []
+        for var_k, var_d in abl_5.items():
+            for vend_k, vend_d in var_d.items():
+                if isinstance(vend_d, dict):
+                    rows_s2c.append({"Ablation_Variant": var_k, "Cohort": vend_k, **vend_d})
+        df_s2c = pd.DataFrame(rows_s2c)
+        fp = ex["fig3e_lit_footprint"]
+        df_s2e = pd.DataFrame([
+            {
+                "Cohort": ck,
+                "Median_PubMed_Papers_Split": fp[ck]["median_pubmed_papers"],
+                "High_Footprint_Hits": fp[ck]["high"]["k"],
+                "High_Footprint_N": fp[ck]["high"]["n"],
+                "High_Footprint_Recall10_Pct": fp[ck]["high"]["pct"],
+                "Low_Footprint_Hits": fp[ck]["low"]["k"],
+                "Low_Footprint_N": fp[ck]["low"]["n"],
+                "Low_Footprint_Recall10_Pct": fp[ck]["low"]["pct"],
+                "Fisher_TwoSided_P": fp[ck]["fisher_two_sided_p"],
+            }
+            for ck in ["glm", "deepseek", "pooled"]
+        ])
         write_blocks(writer, "FigS2_HPO_Ablations", [
             ("Fig S2A: STROBE 630-Call Accounting", pd.DataFrame([{"Vendor": vk, **vd} for vk, vd in a3["A3_strobe_call_accounting"]["partition_by_vendor"].items()])),
-            ("Fig S2D: 2D Hyperparameter Grid", pd.DataFrame(a3["A3_cot_srad_2d_sensitivity_grid"])),
+            ("Fig S2B: Clinical HPO Term-Count Starvation Audit by Arm and Dose", df_s2b),
+            ("Fig S2C: 5-Way External HGNC CoT-SRAD Component Ablation", df_s2c),
+            ("Fig S2D: 2D Hyperparameter Sensitivity Grid", pd.DataFrame(a3["A3_cot_srad_2d_sensitivity_grid"])),
+            ("Fig S2E: Pretraining Disease Literature Footprint Stratification", df_s2e),
             ("Fig S2F: Top 10 Missed-Call Syndromic Decoys", pd.DataFrame(ex["fig3d_decoys"])),
         ])
 
+        emp_run = a1["A1_empirical_by_run"]
+        df_s3a = pd.DataFrame([{"Run_ID": rk, **emp_run[rk]} for rk in sorted(emp_run.keys())])
+        wb_prim = a1["A1_empirical_within_bucket_primacy"]
+        rows_s3b = [
+            {
+                "Pair_Stratum": "Pooled_Intra_Category_All",
+                "slotA_wins": wb_prim["pooled_within_bucket_slotA_wins"],
+                "total": wb_prim["pooled_within_bucket_total"],
+                "slotA_rate": wb_prim["pooled_within_bucket_slotA_rate"],
+                "binom_p": wb_prim["pooled_within_bucket_binom_p"],
+            }
+        ]
+        for bk, bv in wb_prim["by_bucket"].items():
+            rows_s3b.append({"Pair_Stratum": bk, **bv})
+        df_s3b = pd.DataFrame(rows_s3b)
         write_blocks(writer, "FigS3_OABTL_Proofs", [
+            ("Fig S3A: Per-Run Stage-2 and Stage-4 Primacy Intercepts (Gamma)", df_s3a),
+            ("Fig S3B: Empirical Intra-Category First-Slot Win Rates (n=1,079)", df_s3b),
             ("Fig S3C: Monte Carlo Parameter Recovery", pd.DataFrame(a1["A1_monte_carlo_parameter_recovery"]["scenario1_null_and_scenario2_sweep"])),
             ("Fig S3D: Confounded-Null Identifiability", pd.DataFrame(a1["A1_monte_carlo_parameter_recovery"]["scenario3_confounded_bucket_merit"])),
             ("Fig S3E: Four-Order Ridge Lambda Sweep", pd.DataFrame(a1["A4_lambda_sensitivity_sweep"])),
         ])
 
         write_blocks(writer, "FigS4_MultiModel_NLI", [
-            ("Fig S4C: Cross-Stage NLI by Run", pd.DataFrame([{"Run_ID": r, **v} for r, v in s4["cross_stage_coherence"]["by_run"].items()])),
+            ("Fig S4A-B: Multi-Model Flip Spectrum & Selective Platt Calibration (incl. Archived Controls)", pd.DataFrame(mat_rows)),
+            ("Fig S4C: Cross-Stage NLI by Run (17,990 Assertions)", pd.DataFrame([{"Run_ID": r, **v} for r, v in s4["cross_stage_coherence"]["by_run"].items()])),
             ("Fig S4D: DeBERTa-v3 NLI Threshold Sweep", pd.DataFrame(a6["A9_deberta_nli_tau_sweep"])),
         ])
 
-        pd.DataFrame([
+        df_s5a = pd.DataFrame([
             {"Dimension": "Verified Citation Yield (%)", "Standard_Unrectified": 42.62, "STAR_Audit_Rectified": 100.00},
             {"Dimension": "Pathway Axis Concordance (%)", "Standard_Unrectified": 20.50, "STAR_Audit_Rectified": 48.33},
             {"Dimension": "Stage-4 Order Consistency (%)", "Standard_Unrectified": 56.96, "STAR_Audit_Rectified": 100.00},
             {"Dimension": "Category-3 Uniform-Normalized Parity (%)", "Standard_Unrectified": 40.00, "STAR_Audit_Rectified": 72.50},
             {"Dimension": "Judge NLI Coherence (%)", "Standard_Unrectified": 74.58, "STAR_Audit_Rectified": 90.00},
             {"Dimension": "Calibration Accuracy 100 - 100*ECE (%)", "Standard_Unrectified": 77.79, "STAR_Audit_Rectified": 97.26},
-        ]).to_excel(writer, sheet_name="FigS5_Composite_Profile", index=False)
+        ])
+        fs = a6["A6_composite_score_reconciliation"]["fair_share_normalized_mean"]
+        pillar_names = [
+            "Category-3 Uniform-Normalized Survival (%)",
+            "Stage-4 Order Consistency (%)",
+            "Closed-Loop Verified Citation Yield (%)",
+            "Calibration Accuracy 100 - 100*ECE (%)",
+        ]
+        df_s5b = pd.DataFrame([
+            {
+                "Pillar": pillar_names[i],
+                "Before_Unrectified_Pct": fs["components_before"][i],
+                "Abstention_Safety_Pct": fs["components_abstain_probe_safety"][i],
+                "OABTL_Plus_Platt_Pct": fs["components_oa_btl_and_platt"][i],
+                "Full_ClosedLoop_STAR_Audit_Pct": fs["components_full_star_audit"][i],
+            }
+            for i in range(4)
+        ])
+        write_blocks(writer, "FigS5_Composite_Profile", [
+            ("Fig S5A: Six-Dimension Normalized Trustworthiness Radar", df_s5a),
+            ("Fig S5B: Fair-Share Normalized Four-Pillar Decomposition", df_s5b),
+            ("Fig S5C: Stepwise Cumulative Operator-Addition Progression", df_6b),
+        ])
 
     shutil_dst = os.path.join(FIG_DIR, "Data_S1_Source_Data_Patterns_v3.1.xlsx")
-    if not os.path.exists(shutil_dst):
-        import shutil
-        shutil.copy2(OUT_XLSX, shutil_dst)
+    import shutil
+    shutil.copy2(OUT_XLSX, shutil_dst)
     print("Exported Data S1 ->", OUT_XLSX)
 
 

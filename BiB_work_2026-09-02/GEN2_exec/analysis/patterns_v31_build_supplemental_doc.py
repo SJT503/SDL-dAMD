@@ -141,6 +141,14 @@ def main():
         "across all 420 `GLM-5.3` slots and all 420 cross-ecosystem slots",
         "across all 420 `GLM-5.3` slots and all 336 active commercial slots (plus 168 archived control slots)",
     )
+    middle_methods_boxes_t1_t6 = middle_methods_boxes_t1_t6.replace(
+        "(`retmax=12`)",
+        "(`retmax=20`, and `retmax=25` in prospective Stage-6 execution)",
+    )
+    middle_methods_boxes_t1_t6 = middle_methods_boxes_t1_t6.replace(
+        "(retmax=12)",
+        "(retmax=20, and retmax=25 in prospective Stage-6 execution)",
+    )
     table_s8_block = v30_txt[t8_start:].strip()
     table_s8_block = table_s8_block.replace("Fisher $p = 4.28e-11$", "Fisher $p = 4.28 \\times 10^{-11}$")
 
