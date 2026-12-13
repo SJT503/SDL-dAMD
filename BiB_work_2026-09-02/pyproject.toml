@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "star-audit"
+version = "1.0.0"
+description = "Off-the-data-path external-truth sensors and zero-call mathematical rectification operators for multi-agent scientific discovery"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Jiangtao Sheng", email = "jtsheng@stu.edu.cn"}
+]
+keywords = [
+  "agentic-ai",
+  "multi-agent-systems",
+  "bradley-terry-luce",
+  "position-bias",
+  "citation-grounding",
+  "confidence-calibration",
+  "biomedical-discovery"
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10"
+]
+
+[project.scripts]
+star-audit = "star_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["star_audit*"]

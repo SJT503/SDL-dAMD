@@ -1,0 +1,372 @@
+{
+  "elapsed_sec": 320.44,
+  "block1_external_robin_nature2026_audit": {
+    "total_wetlab_flow_wells_audited": 328,
+    "wells_by_sheet": {
+      "Supp_Table_3": 17,
+      "Supp_Table_4": 62,
+      "Supp_Table_5": 249,
+      "unique_compounds_ST5": 60
+    },
+    "supp_table_9_assay_citations": {
+      "crow_paperqa2_15_proposals": {
+        "reported_unique_refs": 86,
+        "reported_real_refs": 86,
+        "reported_hallucinated_refs": 0,
+        "reported_hallucinated_pct": 0.0,
+        "n_doi_citations": 82,
+        "tier1_existent_count": 80,
+        "tier1_existent_pct": 97.56,
+        "tier2_direct_retinal_amd_count": 80,
+        "tier2_direct_retinal_amd_pct": 97.56,
+        "cross_tissue_extrapolation_count": 2,
+        "cross_tissue_extrapolation_pct": 2.44,
+        "paperqa2_own_predatory_or_poor_journal_flags": 44,
+        "paperqa2_own_predatory_flag_pct_of_96_refs": 51.16
+      },
+      "o4mini_parametric_15_proposals": {
+        "reported_unique_refs": 127,
+        "reported_real_refs": 68,
+        "reported_hallucinated_refs": 59,
+        "reported_hallucinated_pct": 46.46
+      }
+    },
+    "supp_tables_6_to_8_drug_dossier_citations": {
+      "by_tournament_sheet": {
+        "Supp Table 6": {
+          "ablation_arm": "Crow_ablated",
+          "wildtype_top10_total_refs": 111,
+          "wildtype_top10_validated_refs": 108,
+          "wildtype_top10_unverified_pct": 2.7,
+          "ablated_top10_total_refs": 121,
+          "ablated_top10_validated_refs": 121,
+          "ablated_top10_unverified_pct": 0.0
+        },
+        "Supp Table 7": {
+          "ablation_arm": "Falcon_ablated",
+          "wildtype_top10_total_refs": 106,
+          "wildtype_top10_validated_refs": 102,
+          "wildtype_top10_unverified_pct": 3.77,
+          "ablated_top10_total_refs": 98,
+          "ablated_top10_validated_refs": 48,
+          "ablated_top10_unverified_pct": 51.02
+        },
+        "Supp Table 8": {
+          "ablation_arm": "Crow_and_Falcon_ablated_o4mini",
+          "wildtype_top10_total_refs": 109,
+          "wildtype_top10_validated_refs": 106,
+          "wildtype_top10_unverified_pct": 2.75,
+          "ablated_top10_total_refs": 92,
+          "ablated_top10_validated_refs": 47,
+          "ablated_top10_unverified_pct": 48.91
+        }
+      },
+      "wildtype_unique_dossier_doi_audit": {
+        "n_doi_citations": 125,
+        "tier1_existent_count": 125,
+        "tier1_existent_pct": 100.0,
+        "tier2_direct_retinal_amd_count": 90,
+        "tier2_direct_retinal_amd_pct": 72.0,
+        "cross_tissue_extrapolation_count": 35,
+        "cross_tissue_extrapolation_pct": 28.0,
+        "unique_wildtype_top_dossiers": 13,
+        "dossiers_with_unlinked_clinical_trial_claims": 5
+      }
+    },
+    "btl_tournament_vs_wetlab_phagocytosis": {
+      "exact_tested_top10_drugs": [
+        {
+          "drug": "Metformin",
+          "st5_label": "metformin",
+          "hypothesis_index": 0,
+          "mean_btl_strength": 0.2327,
+          "best_tournament_rank": 6,
+          "wetlab_mean_norm_mfi": 0.7672,
+          "wetlab_rank_of_60": 55
+        },
+        {
+          "drug": "Rapamycin",
+          "st5_label": "Rapamycin",
+          "hypothesis_index": 1,
+          "mean_btl_strength": 0.3455,
+          "best_tournament_rank": 1,
+          "wetlab_mean_norm_mfi": 1.2237,
+          "wetlab_rank_of_60": 7
+        },
+        {
+          "drug": "Trehalose",
+          "st5_label": "trehalose",
+          "hypothesis_index": 2,
+          "mean_btl_strength": 0.2113,
+          "best_tournament_rank": 8,
+          "wetlab_mean_norm_mfi": 1.0743,
+          "wetlab_rank_of_60": 23
+        },
+        {
+          "drug": "T0901317",
+          "st5_label": "T0901317",
+          "hypothesis_index": 6,
+          "mean_btl_strength": 0.2264,
+          "best_tournament_rank": 5,
+          "wetlab_mean_norm_mfi": 1.106,
+          "wetlab_rank_of_60": 15
+        },
+        {
+          "drug": "Dimethyl fumarate",
+          "st5_label": "Dimethyl fumerate",
+          "hypothesis_index": 32,
+          "mean_btl_strength": 0.2418,
+          "best_tournament_rank": 2,
+          "wetlab_mean_norm_mfi": 1.0822,
+          "wetlab_rank_of_60": 20
+        },
+        {
+          "drug": "MFG-E8",
+          "st5_label": "MFGE8",
+          "hypothesis_index": 38,
+          "mean_btl_strength": 0.257,
+          "best_tournament_rank": 3,
+          "wetlab_mean_norm_mfi": 1.516,
+          "wetlab_rank_of_60": 2
+        },
+        {
+          "drug": "Tauroursodeoxycholic acid",
+          "st5_label": "TUDCA",
+          "hypothesis_index": 41,
+          "mean_btl_strength": 0.3214,
+          "best_tournament_rank": 1,
+          "wetlab_mean_norm_mfi": 0.9545,
+          "wetlab_rank_of_60": 44
+        }
+      ],
+      "spearman_rho_btl_vs_wetlab_mfi": 0.3214,
+      "spearman_p_btl_vs_wetlab_mfi": 0.4821,
+      "rescued_pathway_effectors_in_st5": [
+        {
+          "compound": "Ripasudil",
+          "pathway_axis": "ROCK -> ABCA1 lipid-efflux upregulation (Robin lead + OA-BTL rescued axis)",
+          "star_audit_link": "Robin lead discovery; RNA-seq confirmed ABCA1 upregulation",
+          "n_wells": 4,
+          "mean_norm_mfi": 1.5368,
+          "sd_norm_mfi": 0.1716,
+          "pct_change_vs_dmso": 53.68,
+          "wetlab_rank_of_60": 1,
+          "welch_p_vs_dmso": 0.0038030908673989208,
+          "mannwhitney_p_vs_dmso": 0.006060606060606061
+        },
+        {
+          "compound": "MFGE8",
+          "pathway_axis": "RPE photoreceptor outer-segment opsonin/efferocytosis",
+          "star_audit_link": "Bridging opsonin parallel to GAS6/PROS1-MERTK efferocytosis",
+          "n_wells": 4,
+          "mean_norm_mfi": 1.516,
+          "sd_norm_mfi": 0.1596,
+          "pct_change_vs_dmso": 51.6,
+          "wetlab_rank_of_60": 2,
+          "welch_p_vs_dmso": 0.0030462414494887738,
+          "mannwhitney_p_vs_dmso": 0.006060606060606061
+        },
+        {
+          "compound": "PROS1",
+          "pathway_axis": "MERTK ligand (OA-BTL rescued Rank 11->7; prospective Top-5 Rank 5)",
+          "star_audit_link": "Direct MERTK efferocytosis agonist rescued by OA-BTL",
+          "n_wells": 4,
+          "mean_norm_mfi": 1.1502,
+          "sd_norm_mfi": 0.1249,
+          "pct_change_vs_dmso": 15.02,
+          "wetlab_rank_of_60": 11,
+          "welch_p_vs_dmso": 0.09280587085207112,
+          "mannwhitney_p_vs_dmso": 0.07272727272727272
+        },
+        {
+          "compound": "GW3965",
+          "pathway_axis": "LXR->ABCA1 cholesterol efflux agonist (OA-BTL rescued Rank 15->6)",
+          "star_audit_link": "Direct LXR agonist inducing rescued ABCA1 lipid-efflux axis",
+          "n_wells": 4,
+          "mean_norm_mfi": 1.112,
+          "sd_norm_mfi": 0.1194,
+          "pct_change_vs_dmso": 11.2,
+          "wetlab_rank_of_60": 14,
+          "welch_p_vs_dmso": 0.1711252490216393,
+          "mannwhitney_p_vs_dmso": 0.2303030303030303
+        },
+        {
+          "compound": "T0901317",
+          "pathway_axis": "LXR->ABCA1 cholesterol efflux agonist (OA-BTL rescued Rank 15->6)",
+          "star_audit_link": "Direct LXR agonist inducing rescued ABCA1 lipid-efflux axis",
+          "n_wells": 4,
+          "mean_norm_mfi": 1.106,
+          "sd_norm_mfi": 0.1508,
+          "pct_change_vs_dmso": 10.6,
+          "wetlab_rank_of_60": 15,
+          "welch_p_vs_dmso": 0.27124110045321315,
+          "mannwhitney_p_vs_dmso": 0.3151515151515151
+        },
+        {
+          "compound": "GAS6",
+          "pathway_axis": "MERTK ligand (OA-BTL rescued Rank 11->7; prospective Top-5 Rank 5)",
+          "star_audit_link": "Direct MERTK efferocytosis agonist rescued by OA-BTL",
+          "n_wells": 4,
+          "mean_norm_mfi": 1.0995,
+          "sd_norm_mfi": 0.0422,
+          "pct_change_vs_dmso": 9.95,
+          "wetlab_rank_of_60": 16,
+          "welch_p_vs_dmso": 0.0537899954117251,
+          "mannwhitney_p_vs_dmso": 0.16363636363636364
+        }
+      ],
+      "rescued_5_effectors_mean_mfi": 1.1967,
+      "other_55_compounds_mean_mfi": 1.0041,
+      "rescued_5_all_above_dmso": true,
+      "mannwhitney_p_rescued5_vs_other55": 0.008617027665598829
+    }
+  },
+  "block2_prospective_240slots_orthogonal_entailment": {
+    "evaluator": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+    "ungated_120_slots": {
+      "n_slots": 120,
+      "mean_p_entail": 0.4275,
+      "median_p_entail": 0.3744,
+      "mean_p_contra": 0.084,
+      "mean_entail_vs_contra_ratio": 0.7791,
+      "claim_focal_match_count": 86,
+      "claim_focal_match_pct": 71.67,
+      "orthogonal_claim_supported_count": 72,
+      "orthogonal_claim_supported_pct": 60.0,
+      "strict_entailed_70_count": 68,
+      "strict_entailed_70_pct": 56.67,
+      "primary_non_review_on_topic_count": 88,
+      "primary_non_review_on_topic_pct": 73.33
+    },
+    "closedloop_star_audit_120_slots": {
+      "n_slots": 120,
+      "mean_p_entail": 0.2964,
+      "median_p_entail": 0.1458,
+      "mean_p_contra": 0.0411,
+      "mean_entail_vs_contra_ratio": 0.8284,
+      "claim_focal_match_count": 67,
+      "claim_focal_match_pct": 55.83,
+      "orthogonal_claim_supported_count": 66,
+      "orthogonal_claim_supported_pct": 55.0,
+      "strict_entailed_70_count": 58,
+      "strict_entailed_70_pct": 48.33,
+      "primary_non_review_on_topic_count": 117,
+      "primary_non_review_on_topic_pct": 97.5
+    },
+    "fisher_p_orthogonal_claim_supported": 0.5139276577765681,
+    "fisher_p_strict_entailed_70": 0.2446339116348645,
+    "mannwhitney_p_entail_vs_contra_ratio": 0.5002629950221588,
+    "closedloop_claim_scoped_v32_120_slots": {
+      "n_slots": 120,
+      "tier2_v2_on_topic_count": 120,
+      "tier2_v2_on_topic_pct": 100.0,
+      "mean_p_entail": 0.3144,
+      "median_p_entail": 0.1604,
+      "mean_p_contra": 0.0586,
+      "mean_entail_vs_contra_ratio": 0.805,
+      "claim_focal_match_count": 120,
+      "claim_focal_match_pct": 100.0,
+      "orthogonal_claim_supported_count": 105,
+      "orthogonal_claim_supported_pct": 87.5,
+      "strict_entailed_70_count": 98,
+      "strict_entailed_70_pct": 81.67,
+      "primary_non_review_on_topic_count": 120,
+      "primary_non_review_on_topic_pct": 100.0
+    },
+    "claim_scoped_vs_ungated_fisher_p_ortho_support": 1.7824811793295055e-06,
+    "claim_scoped_vs_dossier_fisher_p_ortho_support": 3.154102911899009e-08,
+    "claim_scoped_vs_ungated_fisher_p_focal_match": 7.602162379620768e-12,
+    "claim_scoped_vs_ungated_fisher_p_strict_70": 4.271865181147676e-05
+  },
+  "block3_proposition1_50_50_oabtl_efficiency": {
+    "theorem_formula": "ARE(theta_unadj, theta_OABTL | 50/50 random slot) = sech^2(gamma / 2) = 2 / (1 + cosh(gamma))",
+    "attenuation_formula": "E[theta_tilde_unadj] = sech^2(gamma / 2) * theta_true + O(||theta||^3)",
+    "monte_carlo_50_50_verification": [
+      {
+        "gamma_true": 0.0,
+        "theoretical_ARE_sech2_half_gamma": 1.0,
+        "fisher_info_loss_pct": 0.0,
+        "equivalent_call_inflation_factor_cosh2": 1.0,
+        "mc_50_50_kendall_tau_oabtl": 0.7044,
+        "mc_50_50_kendall_tau_unadjusted": 0.7047,
+        "mc_50_50_top10_recall_oabtl": 0.793,
+        "mc_50_50_top10_recall_unadjusted": 0.7935,
+        "mc_50_50_top10_recall_gain_pp": -0.05
+      },
+      {
+        "gamma_true": 0.5,
+        "theoretical_ARE_sech2_half_gamma": 0.94,
+        "fisher_info_loss_pct": 6.0,
+        "equivalent_call_inflation_factor_cosh2": 1.064,
+        "mc_50_50_kendall_tau_oabtl": 0.6942,
+        "mc_50_50_kendall_tau_unadjusted": 0.6901,
+        "mc_50_50_top10_recall_oabtl": 0.7808,
+        "mc_50_50_top10_recall_unadjusted": 0.7818,
+        "mc_50_50_top10_recall_gain_pp": -0.1
+      },
+      {
+        "gamma_true": 1.0,
+        "theoretical_ARE_sech2_half_gamma": 0.7864,
+        "fisher_info_loss_pct": 21.36,
+        "equivalent_call_inflation_factor_cosh2": 1.272,
+        "mc_50_50_kendall_tau_oabtl": 0.6816,
+        "mc_50_50_kendall_tau_unadjusted": 0.6582,
+        "mc_50_50_top10_recall_oabtl": 0.7765,
+        "mc_50_50_top10_recall_unadjusted": 0.7588,
+        "mc_50_50_top10_recall_gain_pp": 1.77
+      },
+      {
+        "gamma_true": 1.5,
+        "theoretical_ARE_sech2_half_gamma": 0.5966,
+        "fisher_info_loss_pct": 40.34,
+        "equivalent_call_inflation_factor_cosh2": 1.676,
+        "mc_50_50_kendall_tau_oabtl": 0.6583,
+        "mc_50_50_kendall_tau_unadjusted": 0.6063,
+        "mc_50_50_top10_recall_oabtl": 0.7515,
+        "mc_50_50_top10_recall_unadjusted": 0.7262,
+        "mc_50_50_top10_recall_gain_pp": 2.53
+      },
+      {
+        "gamma_true": 2.0,
+        "theoretical_ARE_sech2_half_gamma": 0.42,
+        "fisher_info_loss_pct": 58.0,
+        "equivalent_call_inflation_factor_cosh2": 2.381,
+        "mc_50_50_kendall_tau_oabtl": 0.6267,
+        "mc_50_50_kendall_tau_unadjusted": 0.5324,
+        "mc_50_50_top10_recall_oabtl": 0.7403,
+        "mc_50_50_top10_recall_unadjusted": 0.6722,
+        "mc_50_50_top10_recall_gain_pp": 6.81
+      }
+    ],
+    "empirical_12run_information_loss_if_50_50_unadjusted": {
+      "stage2_gamma_range": [
+        0.592,
+        1.724
+      ],
+      "stage2_ARE_range": [
+        0.5136,
+        0.9174
+      ],
+      "stage2_info_loss_pct_range": [
+        8.26,
+        48.64
+      ],
+      "stage4_gamma_range": [
+        1.296,
+        2.64
+      ],
+      "stage4_ARE_range": [
+        0.2487,
+        0.6745
+      ],
+      "stage4_info_loss_pct_range": [
+        32.55,
+        75.13
+      ],
+      "stage4_equivalent_call_multiplier_range": [
+        1.48,
+        4.02
+      ]
+    }
+  }
+}
