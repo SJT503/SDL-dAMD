@@ -2,11 +2,12 @@
 
 **Title:** Auditing and rectifying citation, reasoning, and ranking biases in agentic biomedical discovery
 
-**Authors:** Jiangtao Sheng$^{1,\*}$, Xueer Liu$^{1}$, Runmin Lin$^{1}$, Qiaochu Sun$^{1}$, Xiaoxuan Chen$^{1}$, Kangsheng Li$^{1}$, and Weiqiang Chen$^{2,\*}$
+**Authors:** Jiangtao Sheng$^{1,3,\*}$, Xueer Liu$^{1}$, Runmin Lin$^{1}$, Qiaochu Sun$^{1}$, Xiaoxuan Chen$^{1}$, Kangsheng Li$^{1}$, and Weiqiang Chen$^{2,\*}$
 
 $^{1}$Department of Microbiology and Immunology, Shantou University Medical College, 22 Xinling Road, Shantou 515041, Guangdong, China
 $^{2}$Department of Neurosurgery, The First Affiliated Hospital of Shantou University Medical College, 57 Changping Road, Shantou 515041, Guangdong, China
-$^{*}$Corresponding authors: Jiangtao Sheng (jtsheng@stu.edu.cn); Weiqiang Chen (wqchen@stu.edu.cn)
+$^{3}$Lead contact: Jiangtao Sheng (jtsheng@stu.edu.cn)
+$^{*}$Correspondence: Jiangtao Sheng (jtsheng@stu.edu.cn); Weiqiang Chen (wqchen@stu.edu.cn)
 
 **Code, Data & Protocol Repository:** https://github.com/SJT503/SDL-dAMD
 

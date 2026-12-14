@@ -2,15 +2,15 @@
 Auditing and rectifying citation, reasoning, and ranking biases in agentic biomedical discovery
 
 @@FRONT
-**Jiangtao Sheng$^{1,\*}$, Xueer Liu$^{1}$, Runmin Lin$^{1}$, Qiaochu Sun$^{1}$, Xiaoxuan Chen$^{1}$, Kangsheng Li$^{1}$, and Weiqiang Chen$^{2,\*}$**
+**Jiangtao Sheng$^{1,3,\*}$, Xueer Liu$^{1}$, Runmin Lin$^{1}$, Qiaochu Sun$^{1}$, Xiaoxuan Chen$^{1}$, Kangsheng Li$^{1}$, and Weiqiang Chen$^{2,\*}$**
 
 $^{1}$Department of Microbiology and Immunology, Shantou University Medical College, 22 Xinling Road, Shantou 515041, Guangdong, China
 
 $^{2}$Department of Neurosurgery, The First Affiliated Hospital of Shantou University Medical College, 57 Changping Road, Shantou 515041, Guangdong, China
 
-$^{*}$Correspondence: Jiangtao Sheng (jtsheng@stu.edu.cn; ORCID: 0000-0003-2438-7345); Weiqiang Chen (wqchen@stu.edu.cn; ORCID: 0000-0002-2612-0890)
+$^{3}$Lead contact: Jiangtao Sheng (jtsheng@stu.edu.cn)
 
-$^{\#}$Lead contact: Jiangtao Sheng (jtsheng@stu.edu.cn)
+$^{*}$Correspondence: Jiangtao Sheng (jtsheng@stu.edu.cn; ORCID: 0000-0003-2438-7345); Weiqiang Chen (wqchen@stu.edu.cn; ORCID: 0000-0002-2612-0890)
 
 @@HIGHLIGHTS
 - Abstention plus claim-scoped PubMed handoff yielded 100% verified citations

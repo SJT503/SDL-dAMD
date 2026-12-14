@@ -152,8 +152,14 @@ def main():
     recs_630 = json.load(open(os.path.join(HERE, "patterns_v33_expc_630_fixed_records.json"), encoding="utf-8"))
     v31_txt = io.open(V31_SI_MD, encoding="utf-8").read()
 
-    # 1. Update Contents table & section heading (Tables S1-S9 + Proposition 1)
+    # 1. Update Author footnotes (Cell Press 1,3,* Lead contact) + Contents table & section heading (Tables S1-S9 + Proposition 1)
     txt = v31_txt.replace(
+        "**Authors:** Jiangtao Sheng$^{1,\\*}$, Xueer Liu$^{1}$, Runmin Lin$^{1}$, Qiaochu Sun$^{1}$, Xiaoxuan Chen$^{1}$, Kangsheng Li$^{1}$, and Weiqiang Chen$^{2,\\*}$",
+        "**Authors:** Jiangtao Sheng$^{1,3,\\*}$, Xueer Liu$^{1}$, Runmin Lin$^{1}$, Qiaochu Sun$^{1}$, Xiaoxuan Chen$^{1}$, Kangsheng Li$^{1}$, and Weiqiang Chen$^{2,\\*}$",
+    ).replace(
+        "$^{*}$Corresponding authors: Jiangtao Sheng (jtsheng@stu.edu.cn); Weiqiang Chen (wqchen@stu.edu.cn)",
+        "$^{3}$Lead contact: Jiangtao Sheng (jtsheng@stu.edu.cn)\n$^{*}$Correspondence: Jiangtao Sheng (jtsheng@stu.edu.cn); Weiqiang Chen (wqchen@stu.edu.cn)",
+    ).replace(
         "- **Tables S1–S8**",
         "- **Tables S1–S9**",
     ).replace(
