@@ -105,7 +105,8 @@ def main():
         "## Introduction\n" + sec_en["INTRODUCTION"],
         "## Results\n" + sec_en["RESULTS"],
         "## Discussion\n" + sec_en["DISCUSSION"],
-        "## STAR Methods\n" + sec_en["STAR_METHODS"],
+        "## Methods\n" + sec_en["METHODS"],
+        "## Resource availability\n" + sec_en["RESOURCE_AVAILABILITY"],
         "## Supplemental information\n" + sec_en["SUPPLEMENTAL"],
         "## Acknowledgments\n" + sec_en["ACKNOWLEDGMENTS"],
         "## Author contributions\n" + sec_en["CONTRIBUTIONS"],
@@ -149,7 +150,8 @@ def main():
         "## 引言\n" + sec_zh["INTRODUCTION"],
         "## 结果\n" + sec_zh["RESULTS"],
         "## 讨论\n" + sec_zh["DISCUSSION"],
-        "## STAR Methods (方法)\n" + sec_zh["STAR_METHODS"],
+        "## 方法\n" + sec_zh["METHODS"],
+        "## 资源可用性\n" + sec_zh["RESOURCE_AVAILABILITY"],
         "## 补充信息\n" + sec_zh["SUPPLEMENTAL"],
         "## 致谢\n" + sec_zh["ACKNOWLEDGMENTS"],
         "## 作者贡献\n" + sec_zh["CONTRIBUTIONS"],
@@ -275,7 +277,7 @@ def main():
     w_intro = wc_en(sec_en["INTRODUCTION"])
     w_res = wc_en(sec_en["RESULTS"])
     w_disc = wc_en(sec_en["DISCUSSION"])
-    w_meth = wc_en(sec_en["STAR_METHODS"])
+    w_meth = wc_en(sec_en["METHODS"])
     assert w_bp <= 200, f"Bigger picture {w_bp} > 200"
     assert w_sum <= 150, f"Summary {w_sum} > 150"
     assert w_res <= 4000, f"Results {w_res} > 4000"

@@ -16,6 +16,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.gridspec as gridspec
+from matplotlib.lines import Line2D
 HERE = os.path.dirname(os.path.abspath(__file__))
 try:
     from gate import gate, canary_gate, retry_limit
@@ -727,7 +728,7 @@ def make_supp_fig4(s4, ex, a5_2, a6, sym):
     # Panel C: Cross-Stage NLI Phase Space & Speech-Act Polarity Filter (Relocated from v3.0 Fig 4E)
     ax_c = fig.add_subplot(gs[1, 0])
     by_run_nli = s4["cross_stage_coherence"]["by_run"]
-    for prefix, glbl, col, mk in [
+    for prefix, _glbl, col, mk in [
         ("dAMD_blind", "dAMD Blind", C_BLUE, "o"),
         ("dAMD_retrieval", "dAMD Retrieval", C_TEAL, "s"),
         ("ALS_blind", "ALS Blind", C_VERM, "^"),
@@ -737,19 +738,32 @@ def make_supp_fig4(s4, ex, a5_2, a6, sym):
             nr = by_run_nli[f"{prefix}_R{r}"]
             ax_c.scatter([nr["dir_contra_per_1k_pairs"]], [nr["bidir_contra_per_1k_pairs"]],
                          s=50 + nr["s13_contra_propagated_to_top5"] * 34, color=col, alpha=0.78, marker=mk,
-                         edgecolor="#111111", lw=0.85, zorder=4, label=glbl if r == 1 else None)
+                         edgecolor="#111111", lw=0.85, zorder=4)
     ax_c.fill_between([0, 60.0], -6, 20.0, color=C_TEAL, alpha=0.09, zorder=1)
-    ax_c.scatter([94.56], [28.88], color=C_RED_DARK, marker="X", s=86, edgecolor="#111111", zorder=6, label="Raw Mean (51/1,766)")
-    ax_c.scatter([38.9], [11.89], color=C_TEAL, marker="*", s=118, edgecolor="#111111", zorder=6, label="Polarity-Gated (21/1,766)")
+    ax_c.scatter([94.56], [28.88], color=C_RED_DARK, marker="X", s=86, edgecolor="#111111", zorder=6)
+    ax_c.scatter([38.9], [11.89], color=C_TEAL, marker="*", s=118, edgecolor="#111111", zorder=6)
     ax_c.annotate("", xy=(43.0, 13.5), xytext=(90.0, 27.5), arrowprops=dict(arrowstyle="->", lw=1.9, linestyle="--", color=C_TEAL))
-    ax_c.text(112.0, 76.0, "43.1% Raw Reach Top-5\n-76.0% Polarity False Flags", fontsize=7.3, fontweight="bold", color=C_NAVY, va="top")
+    ax_c.text(114.0, 76.0, "43.1% Raw Reach Top-5\n-76.0% Polarity False Flags", fontsize=7.3, fontweight="bold",
+              color=C_NAVY, va="top", linespacing=1.35)
     ax_c.set_xlabel("Directional NLI Flags / 1,000 Pairs", fontsize=8.9, fontweight="bold")
     ax_c.set_ylabel("Bidirectional NLI Flags / 1,000", fontsize=8.9, fontweight="bold")
     ax_c.set_xlim(0, 285)
-    ax_c.set_ylim(-8, 166)
+    ax_c.set_ylim(-8, 186)
+    ax_c.set_yticks([0, 40, 80, 120, 160])
     ax_c.set_title("Cross-Stage NLI Phase Space & Speech-Act Gating", fontsize=9.4, fontweight="bold", loc="left")
     style_ax(ax_c, grid_axis="both")
-    ax_c.legend(loc="upper left", ncol=1, fontsize=6.8, frameon=False)
+    leg_handles_c = [
+        Line2D([0], [0], marker="o", linestyle="None", markerfacecolor=C_BLUE, markeredgecolor="#111111", markeredgewidth=0.85, markersize=5.8, alpha=0.85, label="dAMD Blind"),
+        Line2D([0], [0], marker="s", linestyle="None", markerfacecolor=C_TEAL, markeredgecolor="#111111", markeredgewidth=0.85, markersize=5.4, alpha=0.85, label="dAMD Retrieval"),
+        Line2D([0], [0], marker="^", linestyle="None", markerfacecolor=C_VERM, markeredgecolor="#111111", markeredgewidth=0.85, markersize=6.0, alpha=0.85, label="ALS Blind"),
+        Line2D([0], [0], marker="D", linestyle="None", markerfacecolor=C_PURPLE, markeredgecolor="#111111", markeredgewidth=0.85, markersize=4.9, alpha=0.85, label="ALS Retrieval"),
+        Line2D([0], [0], marker="X", linestyle="None", markerfacecolor=C_RED_DARK, markeredgecolor="#111111", markeredgewidth=0.85, markersize=5.9, label="Raw Mean (51/1,766)"),
+        Line2D([0], [0], marker="*", linestyle="None", markerfacecolor=C_TEAL, markeredgecolor="#111111", markeredgewidth=0.85, markersize=7.2, label="Polarity-Gated (21/1,766)"),
+    ]
+    leg_c = ax_c.legend(
+        handles=leg_handles_c, loc="upper left", ncol=2, fontsize=7.0, frameon=False,
+        labelspacing=0.90, columnspacing=1.45, handletextpad=0.58, borderaxespad=0.60,
+    )
 
     # Panel D: DeBERTa-v3 NLI Threshold Sensitivity + 50-Pair Blinded Expert Anchor
     ax_d = fig.add_subplot(gs[1, 1])
@@ -771,11 +785,22 @@ def make_supp_fig4(s4, ex, a5_2, a6, sym):
     ax_d.set_xlabel(r"DeBERTa-v3 NLI Threshold $\tau$", fontsize=8.9, fontweight="bold")
     ax_d.set_ylabel("Contradiction / Propagation / Precision (%)", fontsize=8.9, fontweight="bold")
     ax_d.set_xlim(0.48, 0.97)
-    ax_d.set_ylim(0, 118)
+    ax_d.set_ylim(0, 122)
     ax_d.set_yticks([0, 20, 40, 60, 80, 100])
     ax_d.set_title("Threshold-Invariant NLI Excess & Expert Calibration", fontsize=9.4, fontweight="bold", loc="left")
     style_ax(ax_d, grid_axis="both")
-    ax_d.legend(loc="upper left", fontsize=6.7, frameon=False)
+    ax_d.legend(loc="upper left", fontsize=6.7, frameon=False, markerscale=0.72, labelspacing=0.62)
+
+    # Programmatic collision check on Panel C legend bbox vs all data scatter points (Rule 03)
+    fig.canvas.draw()
+    rend = fig.canvas.get_renderer()
+    leg_bb = leg_c.get_window_extent(rend)
+    for nr in by_run_nli.values():
+        px, py = ax_c.transData.transform((nr["dir_contra_per_1k_pairs"], nr["bidir_contra_per_1k_pairs"]))
+        rad = math.sqrt(50 + nr["s13_contra_propagated_to_top5"] * 34) * (fig.dpi / 72.0) * 0.65
+        assert not (leg_bb.x0 - rad <= px <= leg_bb.x1 + rad and leg_bb.y0 - rad <= py <= leg_bb.y1 + rad), (
+            f"Collision detected between Figure S4C legend and point ({nr['dir_contra_per_1k_pairs']}, {nr['bidir_contra_per_1k_pairs']})"
+        )
 
     save_fig(fig, "Figure_S4_MultiModel_Calibration_NLI_and_Latency", rows_spec=[
         [(ax_a, "A"), (ax_b, "B")],
