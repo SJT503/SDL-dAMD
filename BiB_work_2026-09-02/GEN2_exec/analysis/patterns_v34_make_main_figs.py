@@ -541,7 +541,6 @@ def make_fig2(a2, ex, expB_slots, raw, sym):
                   arrowprops=dict(arrowstyle="->", lw=1.8, linestyle="--", color=C_NAVY))
     ax_c.annotate("", xy=(centroids[2][0] + 0.45, centroids[2][1] + 1.5), xytext=(centroids[1][0] - 0.45, centroids[1][1] - 1.5),
                   arrowprops=dict(arrowstyle="->", lw=1.8, linestyle="--", color=C_TEAL))
-    ax_c.text(8.8, 84.0, "-90.41% Median CoT\n(11.80k -> 1.13k)", fontsize=7.8, fontweight="bold", color=C_TEAL)
 
     ax_c.set_xlabel("Per-Call Citation CoT Compute (k Tokens)", fontsize=9.1, fontweight="bold")
     ax_c.set_ylabel("Domain Ungrounded Citation Rate (%)", fontsize=9.1, fontweight="bold")
@@ -713,8 +712,6 @@ def make_fig3(s2, ex, sym):
             ax_b.scatter([g_idx + dx], [float(np.mean(vals))], color="white", edgecolor=col, marker="D", s=25, lw=1.2, zorder=5,
                          label=glbl if g_idx == 0 else None)
 
-    ax_b.text(2.0 - 0.27, 0.85, "2.81x", ha="center", fontsize=7.9, fontweight="bold", color=C_NAVY)
-    ax_b.text(2.0 + 0.09, 0.57, "4.26x", ha="center", fontsize=7.9, fontweight="bold", color=C_TEAL)
     ax_b.set_xticks(gran_x)
     ax_b.set_xticklabels(gran_labels, fontsize=8.1, fontweight="bold")
     ax_b.set_ylabel("Pairwise Run Top-5 Jaccard Similarity", fontsize=9.1, fontweight="bold")
@@ -781,8 +778,6 @@ def make_fig3(s2, ex, sym):
     ax_d.step(p_v, np.arange(1, len(p_v) + 1) / len(p_v), where="post", color=C_VERM, linestyle="-.", lw=2.1,
               label=f"Self-Pruned Misses (n={len(p_v)}, {ec['self_pruned_rate_of_completed_misses_pct']:.1f}% FN, Med = {ec['self_pruned_median_pct']:.1f}%)")
     ax_d.axhline(0.50, color="#888888", linestyle=":", lw=1.0)
-    ax_d.annotate(f"Median = {ec['hits_median_pct']:.2f}%\nCoT Depth", xy=(ec['hits_median_pct'], 0.50), xytext=(18.5, 0.44),
-                  fontsize=7.7, fontweight="bold", color=C_TEAL, arrowprops=dict(arrowstyle="->", lw=1.1, color=C_TEAL))
 
     ax_d.set_xlabel("Normalized CoT Depth of First True Causal Gene (%)", fontsize=9.0, fontweight="bold")
     ax_d.set_ylabel("Empirical Cumulative Fraction", fontsize=9.1, fontweight="bold")
@@ -914,7 +909,6 @@ def make_fig4(s2, ex, raw, sym):
         ax_b.text(bi - 0.19, float(np.max(v_raw)) + 4.8, f"{raw_means[bi]:.1f}%", ha="center", fontsize=7.6, fontweight="bold", color=C_VERM)
         ax_b.text(bi + 0.19, float(np.max(v_adj)) + 4.8, f"{adj_means[bi]:.1f}%", ha="center", fontsize=7.6, fontweight="bold", color=C_TEAL)
 
-    ax_b.text(2.0, 69.5, "+81.3% Category-3\nRescue", ha="center", fontsize=7.8, fontweight="bold", color=C_TEAL)
     ax_b.set_xticks(b_x)
     ax_b.set_xticklabels(b_lbls, fontsize=8.0, fontweight="bold")
     ax_b.set_ylabel("Surviving Top-10 Share Across 12 Runs (%)", fontsize=9.1, fontweight="bold")
@@ -937,7 +931,6 @@ def make_fig4(s2, ex, raw, sym):
     ax_c.axhline(50.0, color="#555555", linestyle="--", lw=1.2, label="Symmetric Mention Parity (50.0%)")
     ax_c.plot(dec_x, t1_att, "-o", color=C_BLUE, lw=2.2, markersize=5.8, label=f"Stage 2 Tournament 1 (n={att['t1_n_unique_traces']:,}: D1={t1_att[0]:.1f}%)")
     ax_c.plot(dec_x, t2_att, "-D", color=C_VERM, lw=2.2, markersize=5.8, label=f"Stage 4 Tournament 2 (n={att['t2_n_unique_traces']:,}: D1={t2_att[0]:.1f}%)")
-    ax_c.text(2.3, 86.0, f"{t1_att[0]:.1f}%-{t2_att[0]:.1f}%\nFirst-Slot Anchor", fontsize=7.8, fontweight="bold", color=C_VERM)
 
     ax_c.set_xticks([1, 2, 4, 6, 8, 10])
     ax_c.set_xlabel("Reasoning Trace Decile (1 = Start, 10 = End)", fontsize=9.0, fontweight="bold")
@@ -1145,15 +1138,19 @@ def make_fig5(s2, s3, ex, raw, sym):
 
     ax_c.axhline(3.5, color="#888888", linestyle="--", lw=1.0)
     ax_c.axhline(6.5, color="#888888", linestyle="--", lw=1.0)
-    ax_c.text(36.2, 0.5, f"{ot_info['deepseek_ratio']:.2f}x Spin (p = {ot_info['deepseek_mw_two_sided_p']:.1e}***)", va="center", fontsize=7.7, fontweight="bold", color=C_RED_DARK)
-    ax_c.text(36.2, 2.5, f"{ot_info['glm_ratio']:.2f}x Spin (p = {ot_info['glm_mw_two_sided_p']:.1e}***)", va="center", fontsize=7.7, fontweight="bold", color=C_VERM)
-    ax_c.text(27.5, 5.0, f"-90.4% CoT (p = {ot_info['expb_ungated_vs_gated_70v70_mw_two_sided_p']:.1e}***)", va="center", fontsize=7.7, fontweight="bold", color=C_TEAL)
-    ax_c.text(14.0, 7.5, f"Flipped > Consistent (p = {ot_info['t2_flipped_vs_concordant_mw_two_sided_p']:.4f}*)", va="center", fontsize=7.7, fontweight="bold", color=C_VERM)
+    for y_lo_b, y_hi_b, x_br, p_txt, b_col in [
+        (0.0, 1.0, 35.6, f"p = {ot_info['deepseek_mw_two_sided_p']:.1e}***", C_RED_DARK),
+        (2.0, 3.0, 35.6, f"p = {ot_info['glm_mw_two_sided_p']:.1e}***", C_VERM),
+        (4.0, 6.0, 35.6, f"p = {ot_info['expb_ungated_vs_gated_70v70_mw_two_sided_p']:.1e}***", C_TEAL),
+        (7.0, 8.0, 10.6, f"p = {ot_info['t2_flipped_vs_concordant_mw_two_sided_p']:.3f}*", C_VERM),
+    ]:
+        ax_c.plot([x_br - 0.45, x_br, x_br, x_br - 0.45], [y_lo_b, y_lo_b, y_hi_b, y_hi_b], color="#333333", lw=1.0)
+        ax_c.text(x_br + 0.45, 0.5 * (y_lo_b + y_hi_b), p_txt, va="center", fontsize=7.6, fontweight="bold", color=b_col)
 
     ax_c.set_yticks(y_c)
     ax_c.set_yticklabels(c_labels, fontsize=8.0, fontweight="bold")
     ax_c.set_xlabel("Per-Call Internal Reasoning Tokens (k)", fontsize=9.2, fontweight="bold")
-    ax_c.set_xlim(-0.5, 48.5)
+    ax_c.set_xlim(-0.5, 42.8)
     ax_c.set_ylim(-0.7, 9.2)
     ax_c.set_title("Unified Overthinking Compute Trap Across Mendelian Pruning, Citation Dredging & Judge Flips", fontsize=9.8, fontweight="bold", loc="left")
     style_ax(ax_c, grid_axis="x")
@@ -1285,11 +1282,11 @@ def make_fig6(ex, raw, b5):
     p_cit = cit_b5["fisher_exact_p_verified_yield"]
 
     b5_rows = [
-        ("Rescued Causal Targets in Final Top-5\n(MERTK/GAS6 #5 in dAMD; STING1 #3 in ALS)", 0.0, resc_pct, None, None, "0/6 -> 2/6 Finalists"),
-        ("Dossier Survival Calibration Accuracy\n(100 - 100 x ECE, n = 40 Dossiers)", cal_bef, cal_aft, None, None, "ECE 0.247 -> 0.159"),
-        ("Out-of-Loop DeBERTa-v3 Claim Support\n(Claim-Scoped Entrez Handoff, n = 240 Slots)", u_ortho, c_ortho, None, None, "72/120 -> 105/120 (Dossier p = 3.7e-4***)"),
-        ("Bidirectional Stage-4 Order Consistency\n(n = 180 Unordered Dossier Pairs)", t2_b5["order_consistency_before_pct"], 100.0, t2_runs_bef, t2_runs_aft, "156/180 -> 180/180 (Neutralized)"),
-        ("Stage-6 Topical Entity-Anchored Citations\n(n = 240 Live Entrez-Verified Slots)", u_ver, c_ver, cit_runs_bef, cit_runs_aft, f"88/120 -> 120/120 (p = {p_cit:.1e}***)"),
+        ("Rescued Causal Targets in Final Top-5\n(MERTK/GAS6 #5 in dAMD; STING1 #3 in ALS)", 0.0, resc_pct, None, None, " (2/6)"),
+        ("Dossier Survival Calibration Accuracy\n(100 - 100 x ECE, n = 40 Dossiers)", cal_bef, cal_aft, None, None, ""),
+        ("Out-of-Loop DeBERTa-v3 Claim Support\n(Claim-Scoped Entrez Handoff, n = 240 Slots)", u_ortho, c_ortho, None, None, " (p = 3.7e-4***)"),
+        ("Bidirectional Stage-4 Order Consistency\n(n = 180 Unordered Dossier Pairs)", t2_b5["order_consistency_before_pct"], 100.0, t2_runs_bef, t2_runs_aft, ""),
+        ("Stage-6 Topical Entity-Anchored Citations\n(n = 240 Live Entrez-Verified Slots)", u_ver, c_ver, cit_runs_bef, cit_runs_aft, f" (p = {p_cit:.1e}***)"),
     ]
     yf = np.arange(len(b5_rows))
     rng_6c = np.random.default_rng(606)
@@ -1310,13 +1307,13 @@ def make_fig6(ex, raw, b5):
                      label="Prospective Closed-Loop STAR-Audit" if idx == 0 else None)
         ax_c.text(v0 - 1.8 if v0 > 8 else v0 + 1.8, yf[idx] + (0.18 if v0 > 8 else 0.28), f"{v0:.1f}%",
                   va="center", ha="right" if v0 > 8 else "left", fontsize=7.7, fontweight="bold", color=C_VERM)
-        ax_c.text(v1 + 1.6, yf[idx] - 0.16, f"{v1:.1f}%  [{tag_s}]",
+        ax_c.text(v1 + 1.6, yf[idx] - 0.16, f"{v1:.1f}%{tag_s}",
                   va="center", ha="left", fontsize=7.7, fontweight="bold", color=C_TEAL)
 
     ax_c.set_yticks(yf)
     ax_c.set_yticklabels([r[0] for r in b5_rows], fontsize=7.8, fontweight="bold")
     ax_c.set_xlabel("Prospective End-to-End Pipeline Outcome (0-100%)", fontsize=9.0, fontweight="bold")
-    ax_c.set_xlim(-6, 136)
+    ax_c.set_xlim(-5, 122)
     ax_c.set_xticks([0, 20, 40, 60, 80, 100])
     ax_c.set_ylim(-0.75, 5.45)
     ax_c.set_title("Prospective Closed-Loop Re-Execution & Independent Claim-Support Audit (Gemini 4 Carbon, n = 440)", fontsize=9.7, fontweight="bold", loc="left")
@@ -1381,8 +1378,8 @@ def make_fig6(ex, raw, b5):
         ("GW3965", 14, 1.1120, 19.5, 1.62, 19.3, 1.59, C_TEAL, "GW3965 (#14, 1.11x)"),
         ("T0901317", 15, 1.1060, 29.5, 1.56, 29.3, 1.54, C_TEAL, "T0901317 (#15, 1.11x)"),
         ("GAS6", 16, 1.0995, 31.5, 1.30, 31.3, 1.29, C_TEAL, "GAS6 (#16, 1.10x)"),
-        ("TUDCA", 44, 0.9545, 31.0, 0.34, 40.5, 0.42, C_VERM, "TUDCA (#44, 0.95x; BTL #1)"),
-        ("metformin", 55, 0.7672, 45.5, 1.38, 52.0, 1.30, C_VERM, "Metformin (#55, 0.77x; Idx 0)"),
+        ("TUDCA", 44, 0.9545, 32.5, 0.34, 40.5, 0.42, C_VERM, "TUDCA (#44, 0.95x)"),
+        ("metformin", 55, 0.7672, 47.0, 1.38, 52.0, 1.30, C_VERM, "Metformin (#55, 0.77x)"),
     ]
     for c_key, rk_x, mn_y, tx_x, tx_y, ar_x, ar_y, col_c, lbl_c in callouts:
         ax_d.annotate(

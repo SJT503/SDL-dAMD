@@ -28,6 +28,42 @@
     "zh_results_max_chars": 8000,
     "zh_results_max_paragraphs": 32,
     "zh_discussion_max_chars": 2800,
-    "zh_imrad_max_chars": 19500
+    "zh_imrad_max_chars": 19500,
+    "verified_section_contract": {
+      "benchmark_pmids": [
+        "PMID:42630761",
+        "PMID:42328200",
+        "PMID:42891289",
+        "PMID:42891292",
+        "PMID:43101201",
+        "PMID:43101615"
+      ],
+      "required_sections_ordered": [
+        "Highlights",
+        "The bigger picture",
+        "Summary",
+        "Introduction",
+        "Results",
+        "Discussion",
+        "Limitations of the study",
+        "Conclusion",
+        "Methods",
+        "Resource availability",
+        "Lead contact",
+        "Materials availability",
+        "Data and code availability",
+        "Supplemental information",
+        "Acknowledgments",
+        "Author contributions",
+        "Declaration of interests"
+      ],
+      "forbidden_cross_journal_headings": [
+        "STAR Methods",
+        "Key resources table",
+        "Extended Data",
+        "Declarations"
+      ],
+      "allows_terminal_limitations": false
+    }
   }
 }

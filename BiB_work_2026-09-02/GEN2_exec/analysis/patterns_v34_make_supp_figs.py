@@ -614,7 +614,6 @@ def make_supp_fig3(s2, a1, ex):
     ax_d.fill_between(deltas, b3_true_sc3 - 2.0, b3_true_sc3 + 2.0, color=C_NAVY, alpha=0.10, label="Reference Band (+/-2 pp)")
     ax_d.plot(deltas, b3_true_sc3, "-^", color=C_NAVY, lw=2.2, markersize=5.6, label="True Oracle Share")
     ax_d.plot(deltas, b3_oa_sc3, "--s", color=C_BLUE, lw=2.1, markersize=5.4, label="OA-BTL Estimated Share")
-    ax_d.text(0.75, 34.0, r"Zero False Primacy" + "\n" + r"($\hat{\gamma} \in [-0.003, +0.023]$)", ha="center", fontsize=7.2, fontweight="bold", color=C_NAVY)
     ax_d.set_xlabel(r"True Merit Gap $\Delta_{\mathrm{C1-C3}}$ ($\gamma=0$)", fontsize=8.8, fontweight="bold")
     ax_d.set_ylabel("Category-3 Top-10 Share (%)", fontsize=8.8, fontweight="bold")
     ax_d.set_xlim(-0.08, 1.60)
@@ -743,8 +742,6 @@ def make_supp_fig4(s4, ex, a5_2, a6, sym):
     ax_c.scatter([94.56], [28.88], color=C_RED_DARK, marker="X", s=86, edgecolor="#111111", zorder=6)
     ax_c.scatter([38.9], [11.89], color=C_TEAL, marker="*", s=118, edgecolor="#111111", zorder=6)
     ax_c.annotate("", xy=(43.0, 13.5), xytext=(90.0, 27.5), arrowprops=dict(arrowstyle="->", lw=1.9, linestyle="--", color=C_TEAL))
-    ax_c.text(114.0, 76.0, "43.1% Raw Reach Top-5\n-76.0% Polarity False Flags", fontsize=7.3, fontweight="bold",
-              color=C_NAVY, va="top", linespacing=1.35)
     ax_c.set_xlabel("Directional NLI Flags / 1,000 Pairs", fontsize=8.9, fontweight="bold")
     ax_c.set_ylabel("Bidirectional NLI Flags / 1,000", fontsize=8.9, fontweight="bold")
     ax_c.set_xlim(0, 285)
