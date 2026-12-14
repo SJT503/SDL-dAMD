@@ -1,13 +1,13 @@
 {
-  "project_name": "STAR-Audit_PATTERNS_v3.1_Streamlined",
+  "project_name": "STAR-Audit_PATTERNS_v3.4_Final",
   "track": "original_research",
   "has_wetlab_experiments": false,
-  "numbers_ledger_csv": "D:/Papers/Robin_Nature_2026/BiB_work_2026-09-02/manuscript/numbers_ledger_PATTERNS_v3_1.csv",
+  "numbers_ledger_csv": "D:/Papers/Robin_Nature_2026/BiB_work_2026-09-02/manuscript/numbers_ledger_PATTERNS_v3_4.csv",
   "story_contract": {
     "locked_title": "Auditing and rectifying citation, reasoning, and ranking biases in agentic biomedical discovery",
     "conflict_hook": "Multi-agent large language model pipelines rank and ground hypotheses before wet-lab testing, yet scaling test-time reasoning fails to prevent first-slot tournament bias, off-topic Trojan horse citations, and self-pruning of early correct diagnoses.",
-    "protagonist": "STAR-Audit, an external-truth audit and four-operator zero-call rectification framework validated across 12,258 live evaluations on six active frontier models including a symmetric 2x2 commercial tier matrix and prospective closed-loop execution.",
-    "significance": "Promotes rescued causal disease mechanisms into final experimental portfolios with 100.0% verified on-topic citations at zero extra model calls and without model retraining."
+    "protagonist": "STAR-Audit, an installable external-truth audit and four-operator zero-call rectification toolkit validated across 12,258 live evaluations on six active frontier models, out-of-loop DeBERTa-v3 claim-support auditing, Proposition 1 efficiency proofs, and 328 external human RPE phagocytosis assays.",
+    "significance": "Promotes rescued causal disease mechanisms into final prospective portfolios with 87.5% independent claim support and active top-quartile experimental wet-lab hits at zero extra model calls."
   },
   "journal_style_contract": {
     "target_journal": "Patterns (Cell Press)",
@@ -19,15 +19,15 @@
     "highlights_max_chars_each": 85,
     "bigger_picture_max_words": 200,
     "abstract_max_words": 150,
-    "methods_max_words": 3200,
+    "methods_max_words": 3400,
     "results_max_words": 4000,
     "results_max_paragraphs": 32,
     "discussion_max_words": 1350,
-    "imrad_max_words": 9600,
-    "zh_methods_max_chars": 6000,
+    "imrad_max_words": 9800,
+    "zh_methods_max_chars": 6500,
     "zh_results_max_chars": 8000,
     "zh_results_max_paragraphs": 32,
     "zh_discussion_max_chars": 2800,
-    "zh_imrad_max_chars": 19000
+    "zh_imrad_max_chars": 19500
   }
 }

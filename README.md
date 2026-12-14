@@ -1,4 +1,4 @@
-# STAR-Audit (`v3.3 Codex-Verified` / `star-audit v1.0.1`): Off-the-Data-Path Auditing and Zero-Call Algorithmic Rectification for Agentic Biomedical Discovery
+# STAR-Audit (`v3.4 Final` / `star-audit v1.0.1`): Off-the-Data-Path Auditing and Zero-Call Algorithmic Rectification for Agentic Biomedical Discovery
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-teal.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
@@ -68,7 +68,7 @@ slots = verify_and_fill_citations(
 
 ---
 
-## 2. Highlights of Empirical & Theoretical Validation (`v3.3 Codex-Verified`)
+## 2. Highlights of Empirical & Theoretical Validation (`v3.4 Final`)
 
 1. **`12,258` Active-Model Live Evaluations Across 6 Frontier Models & `136` Ground-Truth-Anchored Diseases**:
    - **Role 1 (Open-CoT White-Box Trajectory & Discovery, `9,130` logged invocations / `8,933` succeeded non-canary evaluations, `35.58M` reasoning tokens)**: 12 six-stage discovery runs (`GLM-5.3`, `7,890` calls), 14-domain randomized citation trial (`1,260` slots), 120-disease masked Mendelian HPO benchmark (`GLM-5.3` & `DeepSeek-V4-Pro`, `630` canonical 32k calls; non-destructive `CoT-SRAD` rescues `+22` ceiling-truncated diagnoses [`30.63% -> 34.13%`, `0` lost hits, McNemar $p = 4.77 \times 10^{-7}$]), and `40` zero-drift canaries.
@@ -79,7 +79,7 @@ slots = verify_and_fill_citations(
    - Evaluated out-of-loop by `MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli` (never accessed during retrieval), **Claim-Scoped Lexical Entrez Handoff** delivers **`100.0%` (`120/120`) verified entity-anchored topical articles (`80.0%` primary research articles and `20.0%` peer-reviewed reviews)** ($p = 4.28 \times 10^{-11}$) and lifts independent claim-to-abstract support from **`60.00%` (`72/120`) ungated (`50.83%` dossier-wide) to `87.50%` (`105/120`, 20-dossier paired Wilcoxon $p = 0.00037$, slot Fisher $p = 1.78 \times 10^{-6}$)** at zero extra LLM calls.
 4. **External Real-World Citation (`524` Audited Reference Slots) & Human RPE Phagocytosis Functional Anchor (*Nature* 2026 `Robin`, `328` Wells)**:
    - Blind external audit of published supplemental data from Ghareeb et al. (*Nature*, 2026; `193` unique wild-type DOIs [`191` Crossref-resolved] + `317` ablated citations; `524` reference slots evaluated) confirms `46.46%` (`59/127`) fabricated assay citations when literature agents are ablated, `51.16%` (`44/86`) embedded `PaperQA2` low-quality/predatory journal warnings under active RAG, and weak correlation between unadjusted BTL scores and human ARPE-19 phagocytosis ($\rho = 0.3214, p = 0.4821$; index-0 `Metformin` `0.7672x` `#55/60`, primary-sheet BTL `#1` `TUDCA` `0.9545x` `#44/60`).
-   - Conversely, **4 of 5 (`80.0%`, Fisher exact $p = 0.0118$) tested effectors along the `*MERTK*/*ITGAV*` (`MFG-E8` `1.5160x` `#2`, `PROS1` `1.1502x` `#11`, `GAS6` `1.0995x` `#16`) and `*ABCA1*` (`GW3965` `1.1120x` `#14`, `T0901317` `1.1060x` `#15`) pathways rescued by `OA-BTL` rank in the strict experimental top quartile (`Ranks 1–15/60`), and all `5/5` (`100%`) rank in the top 16 of 60 (mean `1.1967x` vs. `1.0041x` across remaining 55 compounds, Mann–Whitney $p = 0.0086$)** alongside `*ABCA1*`-upregulating lead `Ripasudil` (`1.5368x` `#1/60`).
+   - Conversely, **4 of 5 (`80.0%`, Fisher exact $p = 0.0118$) tested effectors along the `*MERTK*/*ITGAV*` (`MFG-E8` `1.5160x` `#2`, `PROS1` `1.1502x` `#11`, `GAS6` `1.0995x` `#16`) and `*ABCA1*` (`GW3965` `1.1120x` `#14`, `T0901317` `1.1060x` `#15`) pathways rescued by `OA-BTL` rank in the strict experimental top quartile (`Ranks 1–15/60`), and all `5/5` (`100%`) rank within `Ranks 2–16/60` (mean `1.1967x` vs. `1.0041x` across remaining 55 compounds, Mann–Whitney $p = 0.0086$), including three active agonists (`PROS1`, `GAS6`, and `GW3965`) missed by Robin's unadjusted Top 10**, alongside `*ABCA1*`-upregulating lead `Ripasudil` (`1.5368x` `#1/60`).
 
 ---
 
@@ -88,7 +88,7 @@ slots = verify_and_fill_citations(
 - `pyproject.toml`, `star_audit/`, `tests/test_star_audit_sdk.py` — `pip`-installable `star-audit` (`v1.0.1`) Python SDK, CLI (`star-audit oabtl | platt | cot-srad | citations | selftest`), and `7/7` unit tests.
 - `GEN2_exec/star_audit_demo.py` — Standalone `< 0.1 s` zero-API-key empirical demonstration.
 - `GEN2_exec/analysis/patterns_v33_build_verified_arrays.py`, `patterns_v33_codex_verified_results.json`, `patterns_v32_flagship_upgrades.py`, `patterns_v32_claim_scoped_handoff.py` — Zero-simulation ground-truth analytical builder, external *Nature* 2026 `Robin` audit, Proposition 1 Monte Carlo verification, and claim-scoped Entrez + out-of-loop `DeBERTa-v3` entailment pipeline.
-- `GEN2_exec/analysis/patterns_v33_make_main_figs.py`, `patterns_v33_make_supp_figs.py`, `patterns_v33_export_source_data.py` — Deterministic generators for Main `Figures 1–6` (`22` panels `[3, 4, 4, 4, 3, 4]`), Supplemental `Figures S1–S5` (`22` panels `[4, 6, 5, 4, 3]`), and `Data_S1_Source_Data_Patterns_v3.3.xlsx` (`15` worksheets covering all `44` panels).
+- `GEN2_exec/analysis/patterns_v34_make_main_figs.py`, `patterns_v34_make_supp_figs.py`, `patterns_v34_export_source_data.py` — Deterministic generators for Main `Figures 1–6` (`22` panels `[3, 4, 4, 4, 3, 4]`), Supplemental `Figures S1–S5` (`22` panels `[4, 6, 5, 4, 3]`), and `Data_S1_Source_Data_Patterns_v3.4.xlsx` (`15` worksheets covering all `44` panels).
 - `GEN2_exec/data/commercial_336slots_verified_handoff_v33.csv`, `GEN2_exec/data/block5_closedloop/block5_prospective_240slots_claim_scoped_v33.csv`, & `GEN2_exec/analysis/expert_audit_*.csv` — Explicit commercial 336-slot and prospective 240-slot Entrez verification ledgers plus 200-item blinded dual-expert audit tables.
 
 ## License

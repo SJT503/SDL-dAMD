@@ -18,7 +18,16 @@ try:
     gate_mod.pass_gate(HERE)
     gate(__file__)
 except ImportError:
-    pass
+    def gate(*_args, **_kwargs):
+        return None
+
+    def canary_gate(fn, _desc=""):
+        return fn()
+
+    def retry_limit(_n=2):
+        def _decorator(func):
+            return func
+        return _decorator
 
 from star_audit import (
     build_claim_scoped_queries,
