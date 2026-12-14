@@ -17,7 +17,7 @@ from .core import (
     verify_and_fill_citations,
 )
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 __all__ = [
     "OABTLResult",
     "build_claim_scoped_queries",

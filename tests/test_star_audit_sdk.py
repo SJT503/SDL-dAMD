@@ -1,18 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Unit test suite for the installable star_audit Python SDK & CLI."""
-try:
-    from gate import gate, canary_gate, retry_limit
-    import gate as gate_mod
-    _HAS_GATE = True
-except ImportError:
-    _HAS_GATE = False
-    def gate(_f): pass
-    def canary_gate(fn, _m=''): return fn()
-    def retry_limit(_n):
-        def _d(f): return f
-        return _d
-
 import math
 import os
 import sys
@@ -24,9 +12,13 @@ ROOT = os.path.dirname(HERE)
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
-if _HAS_GATE:
+try:
+    from gate import gate, canary_gate, retry_limit
+    import gate as gate_mod
     gate_mod.pass_gate(HERE)
-gate(__file__)
+    gate(__file__)
+except ImportError:
+    pass
 
 from star_audit import (
     build_claim_scoped_queries,
@@ -77,6 +69,35 @@ class TestStarAuditSDK(unittest.TestCase):
         ]
         res = neutralize_bidirectional_verdicts(verdicts)
         self.assertAlmostEqual(float(res.theta[0]), float(res.theta[1]), places=5)
+
+        # Unanimous bidirectional winner A > B must rank A first (no gamma collapse!)
+        unanimous = [
+            {"slot_a": "A", "slot_b": "B", "first_slot_win": 1.0, "judge_id": "J1"},
+            {"slot_a": "B", "slot_b": "A", "first_slot_win": 0.0, "judge_id": "J1"},
+            {"slot_a": "A", "slot_b": "C", "first_slot_win": 1.0, "judge_id": "J1"},
+            {"slot_a": "C", "slot_b": "A", "first_slot_win": 0.0, "judge_id": "J1"},
+        ]
+        res_u = neutralize_bidirectional_verdicts(unanimous)
+        self.assertEqual(res_u.ranking[0], "A")
+
+    def test_edge_cases_separation_and_guards(self):
+        # Complete separation on unpenalized gamma must flag converged=False
+        sep = fit_oabtl(["A", "B"], ["B", "A"], [1.0, 1.0])
+        self.assertFalse(sep.converged)
+        with self.assertRaises(ValueError):
+            fit_oabtl(["A"], ["A"], [1.0])
+        with self.assertRaises(ValueError):
+            selective_platt_gate([], [], [])
+        with self.assertRaises(ValueError):
+            build_claim_scoped_queries([], ["MERTK"], "MERTK claim")
+        # Non-destructive is_truncated=False preservation + lowercase 'orf' HGNC symbol harvesting
+        recs = [
+            {"disease_id": "D1", "predictions": ["FTL"], "reasoning_text": "C19orf12", "is_truncated": False},
+            {"disease_id": "D2", "predictions": [], "reasoning_text": "Early C19orf12 mention", "is_truncated": True},
+        ]
+        out_s = harvest_cot_srad(recs, ["FTL", "C19ORF12"], lodo_ban_threshold=5, top_k=5)
+        self.assertEqual(out_s[0], ["FTL"])
+        self.assertEqual(out_s[1], ["C19ORF12"])
 
     def test_selective_platt_preserves_calibrated_and_fixes_overconfident(self):
         # Well-calibrated -> 0 folds triggered

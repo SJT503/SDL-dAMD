@@ -28,9 +28,9 @@ def _run_selftest() -> int:
     assert abs(are_0 - 1.0) < 1e-12 and abs(vif_0 - 1.0) < 1e-12
     assert abs(are_2 * vif_2 - 1.0) < 1e-12 and 0.41 < are_2 < 0.43
 
-    sa, sb, y = ["M0", "M0", "M1"], ["M1", "M2", "M2"], [1.0, 1.0, 1.0]
+    sa, sb, y = ["M0", "M0", "M1", "M1"], ["M1", "M2", "M2", "M0"], [1.0, 0.0, 0.0, 1.0]
     res = fit_oabtl(sa, sb, y, item_names=["M0", "M1", "M2"])
-    assert res.converged and len(res.ranking) == 3
+    assert res.converged and len(res.ranking) == 3 and res.ranking[0] == "M2"
 
     # 2. Zero-leakage Selective Platt Gate preservation check (natively calibrated ECE < 0.12)
     confs = [0.1, 0.1, 0.9, 0.9] * 5
@@ -63,7 +63,7 @@ def _run_selftest() -> int:
     assert filled[0]["final_pmid"] == "20002" and filled[0]["status"] == "verified_entrez_handoff"
     assert speech_act_polarity_is_benign("C3 is hyperactive and pathogenic in dAMD.", "Therapeutic inhibition of C3 restores RPE survival.")
 
-    print("star-audit v1.0.0 selftest: ALL 4 OPERATORS + PROPOSITION 1 VERIFIED OK")
+    print("star-audit v1.0.1 selftest: ALL 4 OPERATORS + PROPOSITION 1 VERIFIED OK")
     return 0
 
 
@@ -83,6 +83,12 @@ def main(argv: list[str] | None = None) -> int:
     p_cal.add_argument("--tau", type=float, default=0.12)
     p_cal.add_argument("--output", required=False)
 
+    p_cit = sub.add_parser("citations", help="Run two-tier NCBI Entrez verification & claim-scoped Boolean handoff")
+    p_cit.add_argument("--input", required=True, help="JSON dict with 'slots', 'disease_terms', and 'entity_terms'")
+    p_cit.add_argument("--email", default="star_audit@example.org")
+    p_cit.add_argument("--offline", action="store_true", help="Disable live Entrez HTTP calls (use mock_entrez_records if present)")
+    p_cit.add_argument("--output", required=False)
+
     args = parser.parse_args(argv)
     if args.cmd == "selftest":
         return _run_selftest()
@@ -95,8 +101,9 @@ def main(argv: list[str] | None = None) -> int:
             l2_reg=args.l2,
         )
         payload = {
+            "converged": res.converged,
             "gamma": round(res.gamma, 4),
-            "gamma_se": round(res.gamma_se, 4),
+            "gamma_se": round(res.gamma_se, 4) if res.gamma_se == res.gamma_se else None,
             "gamma_ci95": [round(res.gamma_ci95[0], 4), round(res.gamma_ci95[1], 4)],
             "are_50_50": round(res.are_50_50, 4),
             "call_inflation_50_50": round(res.call_inflation_50_50, 3),
@@ -118,6 +125,22 @@ def main(argv: list[str] | None = None) -> int:
             tau_ece=args.tau,
         )
         txt = json.dumps(payload, indent=2, ensure_ascii=False)
+        if args.output:
+            Path(args.output).write_text(txt, encoding="utf-8")
+        else:
+            print(txt)
+        return 0
+    if args.cmd == "citations":
+        cfg = json.loads(Path(args.input).read_text(encoding="utf-8"))
+        out_slots = verify_and_fill_citations(
+            cfg["slots"],
+            disease_terms=cfg["disease_terms"],
+            entity_terms=cfg.get("entity_terms", []),
+            email=args.email,
+            live_entrez=not args.offline,
+            mock_entrez_records=cfg.get("mock_entrez_records"),
+        )
+        txt = json.dumps(out_slots, indent=2, ensure_ascii=False)
         if args.output:
             Path(args.output).write_text(txt, encoding="utf-8")
         else:

@@ -102,8 +102,17 @@ def fit_oabtl(
         )
 
     m = len(names)
+    if m < 2:
+        raise ValueError("fit_oabtl requires at least 2 distinct items.")
+    if np.any(a_idx == b_idx):
+        raise ValueError("Self-comparisons (slot_a == slot_b) are not permitted.")
     y = np.asarray(first_slot_win, dtype=float)
+    if np.any((y < 0.0) | (y > 1.0)):
+        raise ValueError("first_slot_win values must lie in [0, 1].")
     w = np.ones_like(y, dtype=float) if weights is None else np.asarray(weights, dtype=float)
+    if len(w) != len(y) or np.any(w <= 0.0) or not np.all(np.isfinite(w)):
+        raise ValueError("weights must be finite positive numbers matching comparison length.")
+    complete_sep = bool(np.all(y >= 1.0 - 1e-12) or np.all(y <= 1e-12))
 
     # Parameterize using (gamma, u_1, ..., u_{m-1}) with theta_m = -sum_{j=1}^{m-1} u_j for full-rank Hessian
     def unpack_theta(u: np.ndarray) -> np.ndarray:
@@ -166,6 +175,7 @@ def fit_oabtl(
     are, vif = proposition1_are_50_50(gam_hat)
     order = np.argsort(-theta_hat, kind="mergesort")
     ranking = [names[i] for i in order]
+    is_conv = bool(opt.success) and (not complete_sep) and math.isfinite(gam_se) and (abs(gam_hat) < 10.0) and (gam_se < 25.0)
 
     return OABTLResult(
         item_names=names,
@@ -176,7 +186,7 @@ def fit_oabtl(
         are_50_50=are,
         call_inflation_50_50=vif,
         ranking=ranking,
-        converged=bool(opt.success),
+        converged=is_conv,
     )
 
 
@@ -186,58 +196,109 @@ def neutralize_bidirectional_verdicts(
 ) -> OABTLResult:
     """
     Neutralize presentation-order-flipped bidirectional verdicts (assigning discordant
-    pairs 0.5 : 0.5 tie weight 1) and fit OA-BTL merits.
+    pairs 0.5 : 0.5 tie weight 1) and fit position-free neutralized BTL merits (gamma = 0),
+    while reporting the diagnostic positional intercept estimated from the raw oriented calls.
     Each verdict dict requires keys: 'slot_a', 'slot_b', 'first_slot_win' (1, 0, or 0.5),
     and optional 'persona' or 'judge_id'.
     """
+    if len(verdicts) == 0:
+        raise ValueError("At least one verdict is required.")
+    raw_sa, raw_sb, raw_y = [], [], []
     grouped: Dict[Tuple[str, str, str], List[Tuple[str, str, float]]] = defaultdict(list)
     for v in verdicts:
         a, b = str(v["slot_a"]), str(v["slot_b"])
-        persona = str(v.get("persona", "default"))
-        key = (min(a, b), max(a, b), persona)
+        judge = str(v.get("persona", v.get("judge_id", "default")))
+        raw_sa.append(a)
+        raw_sb.append(b)
+        raw_y.append(float(v["first_slot_win"]))
+        key = (min(a, b), max(a, b), judge)
         grouped[key].append((a, b, float(v["first_slot_win"])))
 
-    sa, sb, y_out, w_out = [], [], [], []
+    raw_fit = fit_oabtl(raw_sa, raw_sb, raw_y, l2_reg=l2_reg)
+    names = raw_fit.item_names
+    name_to_idx = {nm: i for i, nm in enumerate(names)}
+    m = len(names)
+
+    sa_idx, sb_idx, y_out, w_out = [], [], [], []
     for (u, v_nm, _), obs in grouped.items():
         if len(obs) >= 2:
-            # Check content winner across orientations
-            u_wins = []
-            for a, b, y in obs:
-                u_wins.append(y if a == u else (1.0 - y))
+            u_wins = [y if a == u else (1.0 - y) for a, b, y in obs]
             mean_u = float(np.mean(u_wins))
-            sa.append(u)
-            sb.append(v_nm)
-            # Discordant flip -> exact 0.5 neutralized tie with weight 1.0
-            if 0.0 < mean_u < 1.0:
-                y_out.append(0.5)
-            else:
-                y_out.append(mean_u)
+            sa_idx.append(name_to_idx[u])
+            sb_idx.append(name_to_idx[v_nm])
+            y_out.append(0.5 if 0.0 < mean_u < 1.0 else mean_u)
             w_out.append(1.0)
         else:
             a, b, y = obs[0]
-            sa.append(a)
-            sb.append(b)
+            # Remove estimated raw slot bias on singleton if available, or treat symmetrically
+            sa_idx.append(name_to_idx[a])
+            sb_idx.append(name_to_idx[b])
             y_out.append(y)
             w_out.append(1.0)
 
-    res = fit_oabtl(sa, sb, y_out, l2_reg=l2_reg, weights=w_out)
-    return res
+    a_arr = np.asarray(sa_idx, dtype=int)
+    b_arr = np.asarray(sb_idx, dtype=int)
+    y_arr = np.asarray(y_out, dtype=float)
+    w_arr = np.asarray(w_out, dtype=float)
+
+    def unpack_theta(u_vec: np.ndarray) -> np.ndarray:
+        th = np.empty(m, dtype=float)
+        th[:-1] = u_vec
+        th[-1] = -np.sum(u_vec)
+        return th
+
+    def nll_neutral(u_vec: np.ndarray) -> Tuple[float, np.ndarray]:
+        th = unpack_theta(u_vec)
+        z = np.clip(th[a_arr] - th[b_arr], -30.0, 30.0)
+        p = 1.0 / (1.0 + np.exp(-z))
+        loss = -np.sum(w_arr * (y_arr * np.log(p + 1e-15) + (1.0 - y_arr) * np.log(1.0 - p + 1e-15)))
+        loss += 0.5 * l2_reg * float(np.sum(th ** 2))
+        diff = w_arr * (p - y_arr)
+        g_th = l2_reg * th
+        np.add.at(g_th, a_arr, diff)
+        np.add.at(g_th, b_arr, -diff)
+        return float(loss), g_th[:-1] - g_th[-1]
+
+    opt = minimize(nll_neutral, np.zeros(m - 1, dtype=float), jac=True, method="BFGS")
+    theta_hat = unpack_theta(opt.x)
+    theta_hat = theta_hat - np.mean(theta_hat)
+    order = np.argsort(-theta_hat, kind="mergesort")
+    ranking = [names[i] for i in order]
+    return OABTLResult(
+        item_names=names,
+        theta=theta_hat,
+        gamma=raw_fit.gamma,
+        gamma_se=raw_fit.gamma_se,
+        gamma_ci95=raw_fit.gamma_ci95,
+        are_50_50=raw_fit.are_50_50,
+        call_inflation_50_50=raw_fit.call_inflation_50_50,
+        ranking=ranking,
+        converged=bool(opt.success),
+    )
 
 
-def compute_ece(probs: Sequence[float], outcomes: Sequence[int], n_bins: int = 10) -> float:
-    """Compute quantile-binned Expected Calibration Error (ECE)."""
+def compute_ece(
+    probs: Sequence[float],
+    outcomes: Sequence[int],
+    n_bins: int = 10,
+    binning: str = "equal_width",
+) -> float:
+    """Compute Expected Calibration Error (ECE) using equal-width (default) or quantile bins."""
     p = np.clip(np.asarray(probs, dtype=float), 0.0, 1.0)
     y = np.asarray(outcomes, dtype=float)
-    if len(p) == 0:
-        return 0.0
-    nb = min(n_bins, max(1, len(p)))
-    order = np.argsort(p, kind="mergesort")
-    chunks = np.array_split(order, nb)
+    if len(p) == 0 or len(p) != len(y):
+        raise ValueError("probs and outcomes must be non-empty sequences of equal length.")
+    if binning == "quantile":
+        nb = min(n_bins, max(1, len(p)))
+        order = np.argsort(p, kind="mergesort")
+        chunks = np.array_split(order, nb)
+        return float(sum((len(idx) / len(p)) * abs(float(np.mean(p[idx]) - np.mean(y[idx]))) for idx in chunks if len(idx) > 0))
+    edges = np.linspace(0.0, 1.0, n_bins + 1)
     ece = 0.0
-    for idx in chunks:
-        if len(idx) == 0:
-            continue
-        ece += (len(idx) / len(p)) * abs(float(np.mean(p[idx]) - np.mean(y[idx])))
+    for bi in range(n_bins):
+        mask = (p >= edges[bi]) & (p < edges[bi + 1]) if bi < n_bins - 1 else (p >= edges[bi]) & (p <= edges[bi + 1])
+        if np.any(mask):
+            ece += (int(np.sum(mask)) / len(p)) * abs(float(np.mean(p[mask]) - np.mean(y[mask])))
     return float(ece)
 
 
@@ -246,19 +307,22 @@ def selective_platt_gate(
     outcomes: Sequence[int],
     cluster_ids: Sequence[Any],
     tau_ece: float = 0.12,
-    l2_prior: float = 0.01,
+    l2_prior: float = 0.0,
+    binning: str = "equal_width",
 ) -> Dict[str, Any]:
     """
     Zero-leakage Leave-One-Cluster-Out Selective Platt Calibration Gate:
-    Fits regularized Platt scaling on held-in clusters ONLY when held-in raw ECE > tau_ece;
+    Fits Platt scaling on held-in clusters ONLY when held-in raw ECE > tau_ece;
     otherwise preserves raw probabilities intact (protecting natively calibrated models).
     """
     p_raw = np.asarray(confidences, dtype=float)
+    y = np.asarray(outcomes, dtype=float)
+    if len(p_raw) == 0 or len(p_raw) != len(y) or len(p_raw) != len(cluster_ids):
+        raise ValueError("confidences, outcomes, and cluster_ids must be non-empty sequences of identical length.")
     if np.max(p_raw) > 1.0001:
         p_raw = p_raw / 100.0
     p_raw = np.clip(p_raw, 1e-4, 1.0 - 1e-4)
     logits = np.log(p_raw / (1.0 - p_raw))
-    y = np.asarray(outcomes, dtype=float)
     clusters = np.asarray([str(c) for c in cluster_ids])
     uniq_c = sorted(set(clusters))
     if len(uniq_c) < 2:
@@ -269,8 +333,8 @@ def selective_platt_gate(
     for cid in uniq_c:
         tr = clusters != cid
         te = ~tr
-        tr_bins = 5 if int(np.sum(tr)) < 100 else 10
-        tr_ece = compute_ece(p_raw[tr], y[tr], n_bins=tr_bins)
+        tr_bins = 5 if (binning == "quantile" and int(np.sum(tr)) < 100) else 10
+        tr_ece = compute_ece(p_raw[tr], y[tr], n_bins=tr_bins, binning=binning)
         if tr_ece > tau_ece:
             triggered += 1
             x_tr, y_tr = logits[tr], y[tr]
@@ -289,9 +353,9 @@ def selective_platt_gate(
         else:
             p_cal[te] = p_raw[te]
 
-    eval_bins = 5 if len(p_raw) < 100 else 10
-    raw_ece = compute_ece(p_raw, y, n_bins=eval_bins)
-    gated_ece = compute_ece(p_cal, y, n_bins=eval_bins)
+    eval_bins = 5 if (binning == "quantile" and len(p_raw) < 100) else 10
+    raw_ece = compute_ece(p_raw, y, n_bins=eval_bins, binning=binning)
+    gated_ece = compute_ece(p_cal, y, n_bins=eval_bins, binning=binning)
     return {
         "calibrated_probs": p_cal.tolist(),
         "raw_ece": round(raw_ece, 4),
@@ -307,47 +371,72 @@ def harvest_cot_srad(
     lodo_ban_threshold: int = 18,
     min_stream_mentions: int = 1,
     top_k: int = 10,
+    count_unit: str = "call",
 ) -> List[List[str]]:
     """
     Zero-leakage Chain-of-Thought Stream Recognition & Attractor Debiasing (CoT-SRAD).
     Non-destructively harvests candidate HGNC symbols from incomplete / ceiling-truncated
     reasoning traces while filtering ubiquitous Leave-One-Disease-Out (LODO) attractors.
     Each record requires: 'disease_id', 'predictions' (list of str), 'reasoning_text' (str),
-    and optional 'is_truncated' (bool; defaults to len(predictions) == 0).
+    and optional 'is_truncated' (bool; defaults to len(predictions) < top_k).
+    count_unit: 'call' (default; counts emitted final-list occurrences across all calls from
+    other disease_ids, strictly excluding the held-out disease_id) or 'disease' (counts distinct
+    other disease_ids emitting the gene).
     """
+    if count_unit not in ("call", "disease"):
+        raise ValueError(f"Unsupported count_unit={count_unit!r}; expected 'call' or 'disease'")
     vocab = {str(g).strip().upper() for g in candidate_vocab if str(g).strip()}
-    token_re = re.compile(r"\b[A-Z][A-Z0-9\-]{1,11}\b")
+    token_re = re.compile(r"\b[A-Za-z][A-Za-z0-9\-]{1,14}\b")
 
-    # Compute per-disease final prediction document frequency for zero-leakage LODO ban
+    # Zero-leakage LODO frequency table grouped by disease_id
+    by_dis_counts: Dict[str, Counter] = defaultdict(Counter)
     by_dis_genes: Dict[str, set] = defaultdict(set)
     for rec in records:
         did = str(rec["disease_id"])
+        seen_in_call = set()
         for g in rec.get("predictions") or []:
             gu = str(g).strip().upper()
-            if gu in vocab:
+            if gu in vocab and gu not in seen_in_call:
+                seen_in_call.add(gu)
+                by_dis_counts[did][gu] += 1
                 by_dis_genes[did].add(gu)
 
-    global_df: Counter = Counter()
+    global_call_df: Counter = Counter()
+    for dcnt in by_dis_counts.values():
+        for g, c in dcnt.items():
+            global_call_df[g] += c
+
+    global_dis_df: Counter = Counter()
     for dset in by_dis_genes.values():
         for g in dset:
-            global_df[g] += 1
+            global_dis_df[g] += 1
 
     rectified: List[List[str]] = []
     for rec in records:
         did = str(rec["disease_id"])
         preds = [str(g).strip().upper() for g in (rec.get("predictions") or []) if str(g).strip()]
-        is_trunc = bool(rec.get("is_truncated", len(preds) == 0))
-        if not is_trunc and len(preds) >= top_k:
-            # Non-destructive preservation of completed predictions
+        if "is_truncated" in rec:
+            is_trunc = bool(rec["is_truncated"])
+        else:
+            is_trunc = len(preds) < top_k
+        if not is_trunc:
+            # Non-destructive preservation whenever call completed normally
             rectified.append(preds[:top_k])
             continue
 
-        lodo_ban = {
-            g for g, df_val in global_df.items()
-            if (df_val - (1 if g in by_dis_genes[did] else 0)) >= lodo_ban_threshold
-        }
+        if count_unit == "call":
+            own_cnt = by_dis_counts[did]
+            lodo_ban = {
+                g for g, df_val in global_call_df.items()
+                if (df_val - own_cnt.get(g, 0)) >= lodo_ban_threshold
+            }
+        else:
+            lodo_ban = {
+                g for g, df_val in global_dis_df.items()
+                if (df_val - (1 if g in by_dis_genes[did] else 0)) >= lodo_ban_threshold
+            }
         stream_txt = str(rec.get("reasoning_text") or "")
-        toks = [m.group(0) for m in token_re.finditer(stream_txt)]
+        toks = [m.group(0).upper() for m in token_re.finditer(stream_txt)]
         counts = Counter(t for t in toks if t in vocab and t not in lodo_ban)
         first_pos: Dict[str, int] = {}
         for pos, t in enumerate(toks):
@@ -450,7 +539,10 @@ def build_claim_scoped_queries(
       Tier C: disease AND (dossier entity targets) AND (focal claim mechanism words)
       Tier D: dossier-wide fallback (disease AND dossier entity targets, then disease)
     """
-    dis_q = "(" + " OR ".join(f'"{d}"[Title/Abstract]' for d in disease_terms[:4] if d.strip()) + ")"
+    clean_dis = [d.strip() for d in disease_terms[:4] if str(d).strip()]
+    if not clean_dis:
+        raise ValueError("disease_terms must contain at least one non-empty string.")
+    dis_q = "(" + " OR ".join(f'"{d}"[Title/Abstract]' for d in clean_dis) + ")"
     caps, long_w = extract_claim_focal_tokens(claim_txt)
     clean_targets = [
         re.sub(r"[^A-Za-z0-9\-]", "", t).strip()
@@ -518,8 +610,10 @@ def verify_and_fill_citations(
     Two-tier NCBI Entrez semantic citation verifier + Tier A-D claim-scoped Boolean handoff.
     Each slot dict expects {'slot': int, 'pmid': str ('NO_CITATION' or digits), 'claim': str}.
     """
-    dis_low = [d.lower() for d in disease_terms if d.strip()]
-    ent_low = [e.lower() for e in entity_terms if e.strip()]
+    dis_low = [d.lower() for d in disease_terms if str(d).strip()]
+    if not dis_low:
+        raise ValueError("disease_terms must contain at least one non-empty string.")
+    ent_low = [e.lower() for e in entity_terms if str(e).strip()]
 
     def passes_tier2_v2(rec: Dict[str, Any], claim_txt: str = "") -> bool:
         if not rec.get("exists"):

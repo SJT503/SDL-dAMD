@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "star-audit"
-version = "1.0.0"
+version = "1.0.1"
 description = "Off-the-data-path external-truth sensors and zero-call mathematical rectification operators for multi-agent scientific discovery"
 readme = "README.md"
 license = {text = "MIT"}

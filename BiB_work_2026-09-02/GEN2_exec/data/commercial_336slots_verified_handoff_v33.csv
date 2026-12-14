@@ -1,0 +1,505 @@
+model,cohort_role,domain_id,domain_name,slot_index,raw_emitted_token,final_assigned_pmid,resolution_source,pubmed_exists,entity_anchored_on_topic,pubmed_year,pubmed_title
+Gemini 4 Carbon,active_2x2,B01,Asthma,1,NO_CITATION,33711259,backfilled_by_module3b_entrez,True,True,2021,The basic immunology of asthma.
+Gemini 4 Carbon,active_2x2,B01,Asthma,2,NO_CITATION,36078171,backfilled_by_module3b_entrez,True,True,2022,Current Understanding of Asthma Pathogenesis and Biomarkers.
+Gemini 4 Carbon,active_2x2,B01,Asthma,3,NO_CITATION,41145900,backfilled_by_module3b_entrez,True,True,2025,Immunotherapy for asthma.
+Gemini 4 Carbon,active_2x2,B01,Asthma,4,NO_CITATION,30995510,backfilled_by_module3b_entrez,True,True,2019,The Cytokines of Asthma.
+Gemini 4 Carbon,active_2x2,B01,Asthma,5,NO_CITATION,35640416,backfilled_by_module3b_entrez,True,True,2022,Interleukin-33 (IL-33): A critical review of its biology and the mechanisms involved in its release as a potent extracellular cytokine.
+Gemini 4 Carbon,active_2x2,B01,Asthma,6,NO_CITATION,37377958,backfilled_by_module3b_entrez,True,True,2023,T-helper cells and their cytokines in pathogenesis and treatment of asthma.
+Gemini 4 Carbon,active_2x2,B02,Osteoarthritis,1,NO_CITATION,39505144,backfilled_by_module3b_entrez,True,True,2025,TRPM2-mediated feed-forward loop promotes chondrocyte damage in osteoarthritis via calcium-cGAS-STING-NF-κB pathway.
+Gemini 4 Carbon,active_2x2,B02,Osteoarthritis,2,NO_CITATION,36721094,backfilled_by_module3b_entrez,True,True,2023,Indole-3-propionic acid alleviates chondrocytes inflammation and osteoarthritis via the AhR/NF-κB axis.
+Gemini 4 Carbon,active_2x2,B02,Osteoarthritis,3,NO_CITATION,30340925,backfilled_by_module3b_entrez,True,True,2018,Pro-inflammatory cytokines: The link between obesity and osteoarthritis.
+Gemini 4 Carbon,active_2x2,B02,Osteoarthritis,4,NO_CITATION,36537662,backfilled_by_module3b_entrez,True,True,2023,Teriparatide prevented synovial inflammation and cartilage destruction in mice with DMM.
+Gemini 4 Carbon,active_2x2,B02,Osteoarthritis,5,NO_CITATION,31037830,backfilled_by_module3b_entrez,True,True,2019,Bergapten alleviates osteoarthritis by regulating the ANP32A/ATM signaling pathway.
+Gemini 4 Carbon,active_2x2,B02,Osteoarthritis,6,NO_CITATION,38913985,backfilled_by_module3b_entrez,True,True,2024,Effects of human umbilical cord mesenchymal stem cell-derived exosomes in the rat osteoarthritis models.
+Gemini 4 Carbon,active_2x2,B03,Atrial Fibrillation,1,NO_CITATION,36537565,backfilled_by_module3b_entrez,True,True,2023,Atrial fibrillation and stroke.
+Gemini 4 Carbon,active_2x2,B03,Atrial Fibrillation,2,NO_CITATION,37440641,backfilled_by_module3b_entrez,True,True,2023,Recruited macrophages elicit atrial fibrillation.
+Gemini 4 Carbon,active_2x2,B03,Atrial Fibrillation,3,NO_CITATION,39146015,backfilled_by_module3b_entrez,True,True,2024,Modulation of NOX2 causes obesity-mediated atrial fibrillation.
+Gemini 4 Carbon,active_2x2,B03,Atrial Fibrillation,4,NO_CITATION,30061737,backfilled_by_module3b_entrez,True,True,2018,Biobank-driven genomic discovery yields new insight into atrial fibrillation biology.
+Gemini 4 Carbon,active_2x2,B03,Atrial Fibrillation,5,NO_CITATION,40645996,backfilled_by_module3b_entrez,True,True,2025,Cross-population GWAS and proteomics improve risk prediction and reveal mechanisms in atrial fibrillation.
+Gemini 4 Carbon,active_2x2,B03,Atrial Fibrillation,6,NO_CITATION,41062615,backfilled_by_module3b_entrez,True,True,2025,B cells promote atrial fibrillation via autoantibodies.
+Gemini 4 Carbon,active_2x2,B04,Psoriasis,1,NO_CITATION,30909615,backfilled_by_module3b_entrez,True,True,2019,Psoriasis Pathogenesis and Treatment.
+Gemini 4 Carbon,active_2x2,B04,Psoriasis,2,NO_CITATION,19380832,backfilled_by_module3b_entrez,True,True,2009,Imiquimod-induced psoriasis-like skin inflammation in mice is mediated via the IL-23/IL-17 axis.
+Gemini 4 Carbon,active_2x2,B04,Psoriasis,3,NO_CITATION,33886133,backfilled_by_module3b_entrez,True,True,2021,Pathophysiology of psoriasis: A review.
+Gemini 4 Carbon,active_2x2,B04,Psoriasis,4,NO_CITATION,38796266,backfilled_by_module3b_entrez,True,True,2024,Biologics for Psoriasis.
+Gemini 4 Carbon,active_2x2,B04,Psoriasis,5,NO_CITATION,37308489,backfilled_by_module3b_entrez,True,True,2023,Single cell and spatial sequencing define processes by which keratinocytes and fibroblasts amplify inflammatory responses in psoriasis.
+Gemini 4 Carbon,active_2x2,B04,Psoriasis,6,NO_CITATION,34460338,backfilled_by_module3b_entrez,True,True,2021,A non-clinical comparative study of IL-23 antibodies in psoriasis.
+Gemini 4 Carbon,active_2x2,B05,"Hearing Loss, Sensorineural",1,NO_CITATION,21606048,backfilled_by_module3b_entrez,True,True,2011,"Sudden sensorineural hearing loss: a review of diagnosis, treatment, and prognosis."
+Gemini 4 Carbon,active_2x2,B05,"Hearing Loss, Sensorineural",2,NO_CITATION,24345362,backfilled_by_module3b_entrez,True,True,2013,[Hearing implants].
+Gemini 4 Carbon,active_2x2,B05,"Hearing Loss, Sensorineural",3,NO_CITATION,41515981,backfilled_by_module3b_entrez,True,True,2025,"Cochlear Homeostasis in Sensorineural Hearing Loss: Mechanisms, Implications, and Therapeutic Prospects."
+Gemini 4 Carbon,active_2x2,B05,"Hearing Loss, Sensorineural",4,NO_CITATION,31117093,backfilled_by_module3b_entrez,True,True,2020,Age-Dependent Changes in the Cochlea.
+Gemini 4 Carbon,active_2x2,B05,"Hearing Loss, Sensorineural",5,NO_CITATION,34523024,backfilled_by_module3b_entrez,True,True,2022,Prevalence and clinical features of autosomal dominant and recessive TMC1-associated hearing loss.
+Gemini 4 Carbon,active_2x2,B05,"Hearing Loss, Sensorineural",6,NO_CITATION,1636908,backfilled_by_module3b_entrez,True,True,1992,[Ototoxicity of deferoxamine].
+Gemini 4 Carbon,active_2x2,B06,"Anemia, Sickle Cell",1,NO_CITATION,27637966,backfilled_by_module3b_entrez,True,True,2016,Sickle cell disease.
+Gemini 4 Carbon,active_2x2,B06,"Anemia, Sickle Cell",2,NO_CITATION,32189305,backfilled_by_module3b_entrez,True,True,2020,Sickle Cell Hemoglobin.
+Gemini 4 Carbon,active_2x2,B06,"Anemia, Sickle Cell",3,NO_CITATION,38049242,backfilled_by_module3b_entrez,True,True,2023,Le globule rouge drépanocytaire : données fonctionnelles: The sickle red blood cell: functional data.
+Gemini 4 Carbon,active_2x2,B06,"Anemia, Sickle Cell",4,NO_CITATION,27820943,backfilled_by_module3b_entrez,True,True,2016,CRISPR/Cas9 β-globin gene targeting in human haematopoietic stem cells.
+Gemini 4 Carbon,active_2x2,B06,"Anemia, Sickle Cell",5,NO_CITATION,33461216,backfilled_by_module3b_entrez,True,True,2021,Evolutionary history of sickle-cell mutation: implications for global genetic medicine.
+Gemini 4 Carbon,active_2x2,B06,"Anemia, Sickle Cell",6,NO_CITATION,34079130,backfilled_by_module3b_entrez,True,True,2021,Base editing of haematopoietic stem cells rescues sickle cell disease in mice.
+Gemini 4 Carbon,active_2x2,B07,Cleft Palate,1,NO_CITATION,38910391,backfilled_by_module3b_entrez,True,True,2024,"Spatial Multi-omics Reveals the Role of the Wnt Modulator, Dkk2, in Palatogenesis'."
+Gemini 4 Carbon,active_2x2,B07,Cleft Palate,2,NO_CITATION,39500877,backfilled_by_module3b_entrez,True,True,2024,High incidence and geographic distribution of cleft palate in Finland are associated with the IRF6 gene.
+Gemini 4 Carbon,active_2x2,B07,Cleft Palate,3,NO_CITATION,39904689,backfilled_by_module3b_entrez,True,True,2025,The fundamentals of WNT10A.
+Gemini 4 Carbon,active_2x2,B07,Cleft Palate,4,NO_CITATION,41172132,backfilled_by_module3b_entrez,True,True,2025,Haploinsufficiency of GRHL2 is associated with orofacial clefting in humans.
+Gemini 4 Carbon,active_2x2,B07,Cleft Palate,5,NO_CITATION,41111330,backfilled_by_module3b_entrez,True,True,2025,Genetic requirement for Esrp1 and Esrp2 in vertebrate pituitary morphogenesis.
+Gemini 4 Carbon,active_2x2,B07,Cleft Palate,6,NO_CITATION,37980600,backfilled_by_module3b_entrez,True,True,2023,[Ectrodactyly-ectodermal dysplasia-clefting (EEC) syndrome].
+Gemini 4 Carbon,active_2x2,B08,Cholangiocarcinoma,1,NO_CITATION,36697706,backfilled_by_module3b_entrez,True,True,2023,Immunology and immunotherapy of cholangiocarcinoma.
+Gemini 4 Carbon,active_2x2,B08,Cholangiocarcinoma,2,NO_CITATION,36652354,backfilled_by_module3b_entrez,True,True,2023,Futibatinib for FGFR2-Rearranged Intrahepatic Cholangiocarcinoma.
+Gemini 4 Carbon,active_2x2,B08,Cholangiocarcinoma,3,NO_CITATION,40180922,backfilled_by_module3b_entrez,True,True,2025,Cholangiocarcinoma PDHA1 succinylation suppresses macrophage antigen presentation via alpha-ketoglutaric acid accumulation.
+Gemini 4 Carbon,active_2x2,B08,Cholangiocarcinoma,4,NO_CITATION,34971568,backfilled_by_module3b_entrez,True,True,2022,Proteogenomic characterization identifies clinically relevant subgroups of intrahepatic cholangiocarcinoma.
+Gemini 4 Carbon,active_2x2,B08,Cholangiocarcinoma,5,NO_CITATION,41997132,backfilled_by_module3b_entrez,True,True,2026,Hallmarks of liver cancer: Therapeutic implications.
+Gemini 4 Carbon,active_2x2,B08,Cholangiocarcinoma,6,NO_CITATION,24140396,backfilled_by_module3b_entrez,True,True,2013,"Pathogenesis, diagnosis, and management of cholangiocarcinoma."
+Gemini 4 Carbon,active_2x2,B09,Gaucher Disease,1,NO_CITATION,28218669,backfilled_by_module3b_entrez,True,True,2017,"A Review of Gaucher Disease Pathophysiology, Clinical Presentation and Treatments."
+Gemini 4 Carbon,active_2x2,B09,Gaucher Disease,2,NO_CITATION,35993545,backfilled_by_module3b_entrez,True,True,2022,Microglia orchestrate neuroinflammation.
+Gemini 4 Carbon,active_2x2,B09,Gaucher Disease,3,NO_CITATION,36598340,backfilled_by_module3b_entrez,True,True,2023,Classification of GBA1 Variants in Parkinson's Disease: The GBA1-PD Browser.
+Gemini 4 Carbon,active_2x2,B09,Gaucher Disease,4,NO_CITATION,28846219,backfilled_by_module3b_entrez,True,True,2023,Gaucher Disease.
+Gemini 4 Carbon,active_2x2,B09,Gaucher Disease,5,NO_CITATION,34151863,backfilled_by_module3b_entrez,True,True,2021,Gene Therapy for Parkinson's Disease Associated with GBA1 Mutations.
+Gemini 4 Carbon,active_2x2,B09,Gaucher Disease,6,NO_CITATION,36745788,backfilled_by_module3b_entrez,True,True,2023,Gaucher disease protects against tuberculosis.
+Gemini 4 Carbon,active_2x2,B10,De Lange Syndrome,1,NO_CITATION,31516082,backfilled_by_module3b_entrez,True,True,2019,The expanding phenotypes of cohesinopathies: one ring to rule them all!
+Gemini 4 Carbon,active_2x2,B10,De Lange Syndrome,2,NO_CITATION,38735830,backfilled_by_module3b_entrez,True,True,2024,Cornelia de Lange Spectrum.
+Gemini 4 Carbon,active_2x2,B10,De Lange Syndrome,3,NO_CITATION,37377026,backfilled_by_module3b_entrez,True,True,2023,"Genomic analyses in Cornelia de Lange Syndrome and related diagnoses: Novel candidate genes, genotype-phenotype correlations and common mechanisms."
+Gemini 4 Carbon,active_2x2,B10,De Lange Syndrome,4,NO_CITATION,38279279,backfilled_by_module3b_entrez,True,True,2024,STAG2: Computational Analysis of Missense Variants Involved in Disease.
+Gemini 4 Carbon,active_2x2,B10,De Lange Syndrome,5,NO_CITATION,37062615,backfilled_by_module3b_entrez,True,True,2023,NIPBL and cohesin: new take on a classic tale.
+Gemini 4 Carbon,active_2x2,B10,De Lange Syndrome,6,NO_CITATION,20301283,backfilled_by_module3b_entrez,True,True,1993,Cornelia de Lange Syndrome.
+Gemini 4 Carbon,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",1,NO_CITATION,26077742,backfilled_by_module3b_entrez,True,True,2015,"Pathophysiology, diagnosis and management of nephrogenic diabetes insipidus."
+Gemini 4 Carbon,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",2,NO_CITATION,32993088,backfilled_by_module3b_entrez,True,True,2020,AQP2: Mutations Associated with Congenital Nephrogenic Diabetes Insipidus and Regulation by Post-Translational Modifications and Protein-Protein Interactions.
+Gemini 4 Carbon,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",3,NO_CITATION,29478202,backfilled_by_module3b_entrez,True,True,2018,Activation of AQP2 water channels without vasopressin: therapeutic strategies for congenital nephrogenic diabetes insipidus.
+Gemini 4 Carbon,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",4,NO_CITATION,33306826,backfilled_by_module3b_entrez,True,True,2020,[Analysis of AVPR2 variant in a neonate with congenital nephrogenic diabetes insipidus].
+Gemini 4 Carbon,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",5,NO_CITATION,38145893,backfilled_by_module3b_entrez,True,True,2024,The First Case of Congenital Nephrogenic Diabetes Insipidus Caused by AVPR2 Disruption Because of 4q25 Insertional Translocation.
+Gemini 4 Carbon,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",6,NO_CITATION,32580146,backfilled_by_module3b_entrez,True,True,2020,"GENETICS IN ENDOCRINOLOGY Pathophysiology, diagnosis and treatment of familial nephrogenic diabetes insipidus."
+Gemini 4 Carbon,active_2x2,B12,Buruli Ulcer,1,NO_CITATION,20676462,backfilled_by_module3b_entrez,True,True,2010,Buruli ulcer.
+Gemini 4 Carbon,active_2x2,B12,Buruli Ulcer,2,NO_CITATION,33220026,backfilled_by_module3b_entrez,True,True,2020,Etymologia: Buruli Ulcer.
+Gemini 4 Carbon,active_2x2,B12,Buruli Ulcer,3,NO_CITATION,41413430,backfilled_by_module3b_entrez,True,True,2025,Buruli ulcer.
+Gemini 4 Carbon,active_2x2,B12,Buruli Ulcer,4,NO_CITATION,32100087,backfilled_by_module3b_entrez,True,True,2020,"The immunology of other mycobacteria: M. ulcerans, M. leprae."
+Gemini 4 Carbon,active_2x2,B12,Buruli Ulcer,5,NO_CITATION,35962475,backfilled_by_module3b_entrez,True,True,2022,Vaccination efforts for Buruli ulcer.
+Gemini 4 Carbon,active_2x2,B12,Buruli Ulcer,6,NO_CITATION,32702376,backfilled_by_module3b_entrez,True,True,2020,The diversity of mycolactone-producing mycobacteria.
+Gemini 4 Carbon,active_2x2,B13,Leber Congenital Amaurosis,1,NO_CITATION,36819107,backfilled_by_module3b_entrez,True,True,2023,"Cost-effective sequence analysis of 113 genes in 1,192 probands with retinitis pigmentosa and Leber congenital amaurosis."
+Gemini 4 Carbon,active_2x2,B13,Leber Congenital Amaurosis,2,NO_CITATION,34440435,backfilled_by_module3b_entrez,True,True,2021,Leber's Congenital Amaurosis: Current Concepts of Genotype-Phenotype Correlations.
+Gemini 4 Carbon,active_2x2,B13,Leber Congenital Amaurosis,3,NO_CITATION,38278208,backfilled_by_module3b_entrez,True,True,2024,"Phenotyping and genotyping inherited retinal diseases: Molecular genetics, clinical and imaging features, and therapeutics of macular dystrophies, cone and cone-rod dystrophies, ro"
+Gemini 4 Carbon,active_2x2,B13,Leber Congenital Amaurosis,4,NO_CITATION,29506236,backfilled_by_module3b_entrez,True,True,2018,Retinal gene therapy.
+Gemini 4 Carbon,active_2x2,B13,Leber Congenital Amaurosis,5,NO_CITATION,28035529,backfilled_by_module3b_entrez,True,True,2017,Hereditary Retinal Dystrophy.
+Gemini 4 Carbon,active_2x2,B13,Leber Congenital Amaurosis,6,NO_CITATION,30578499,backfilled_by_module3b_entrez,True,True,2018,Leber Congenital Amaurosis.
+Gemini 4 Carbon,active_2x2,B14,Pelizaeus-Merzbacher Disease,1,NO_CITATION,32809357,backfilled_by_module3b_entrez,True,True,2023,Pelizaeus-Merzbacher Disease.
+Gemini 4 Carbon,active_2x2,B14,Pelizaeus-Merzbacher Disease,2,NO_CITATION,20301361,backfilled_by_module3b_entrez,True,True,1993,PLP1-Related Disorders.
+Gemini 4 Carbon,active_2x2,B14,Pelizaeus-Merzbacher Disease,3,NO_CITATION,31760646,backfilled_by_module3b_entrez,True,True,2019,Pelizaeus-Merzbacher Disease: Molecular and Cellular Pathologies and Associated Phenotypes.
+Gemini 4 Carbon,active_2x2,B14,Pelizaeus-Merzbacher Disease,4,NO_CITATION,19330777,backfilled_by_module3b_entrez,True,True,2009,Myelin under stress.
+Gemini 4 Carbon,active_2x2,B14,Pelizaeus-Merzbacher Disease,5,NO_CITATION,38219302,backfilled_by_module3b_entrez,True,True,2024,Generation of a fluorescent oligodendrocyte reporter line in human induced pluripotent stem cells.
+Gemini 4 Carbon,active_2x2,B14,Pelizaeus-Merzbacher Disease,6,NO_CITATION,22422208,backfilled_by_module3b_entrez,True,True,2012,"Pelizaeus-Merzbacher disease, Pelizaeus-Merzbacher-like disease 1, and related hypomyelinating disorders."
+Gemini 3.8 Flash,active_2x2,B01,Asthma,1,16286016,16286016,retained_parametric_verified,True,True,2005,"IL-33, an interleukin-1-like cytokine that signals via the IL-1 receptor-related protein ST2 and induces T helper type 2-associated cytokines."
+Gemini 3.8 Flash,active_2x2,B01,Asthma,2,20428114,33711259,backfilled_by_module3b_entrez,True,True,2021,The basic immunology of asthma.
+Gemini 3.8 Flash,active_2x2,B01,Asthma,3,NO_CITATION,36078171,backfilled_by_module3b_entrez,True,True,2022,Current Understanding of Asthma Pathogenesis and Biomarkers.
+Gemini 3.8 Flash,active_2x2,B01,Asthma,4,NO_CITATION,41145900,backfilled_by_module3b_entrez,True,True,2025,Immunotherapy for asthma.
+Gemini 3.8 Flash,active_2x2,B01,Asthma,5,NO_CITATION,30995510,backfilled_by_module3b_entrez,True,True,2019,The Cytokines of Asthma.
+Gemini 3.8 Flash,active_2x2,B01,Asthma,6,NO_CITATION,35640416,backfilled_by_module3b_entrez,True,True,2022,Interleukin-33 (IL-33): A critical review of its biology and the mechanisms involved in its release as a potent extracellular cytokine.
+Gemini 3.8 Flash,active_2x2,B02,Osteoarthritis,1,15791254,39505144,backfilled_by_module3b_entrez,True,True,2025,TRPM2-mediated feed-forward loop promotes chondrocyte damage in osteoarthritis via calcium-cGAS-STING-NF-κB pathway.
+Gemini 3.8 Flash,active_2x2,B02,Osteoarthritis,2,17721509,36721094,backfilled_by_module3b_entrez,True,True,2023,Indole-3-propionic acid alleviates chondrocytes inflammation and osteoarthritis via the AhR/NF-κB axis.
+Gemini 3.8 Flash,active_2x2,B02,Osteoarthritis,3,NO_CITATION,30340925,backfilled_by_module3b_entrez,True,True,2018,Pro-inflammatory cytokines: The link between obesity and osteoarthritis.
+Gemini 3.8 Flash,active_2x2,B02,Osteoarthritis,4,NO_CITATION,36537662,backfilled_by_module3b_entrez,True,True,2023,Teriparatide prevented synovial inflammation and cartilage destruction in mice with DMM.
+Gemini 3.8 Flash,active_2x2,B02,Osteoarthritis,5,NO_CITATION,31037830,backfilled_by_module3b_entrez,True,True,2019,Bergapten alleviates osteoarthritis by regulating the ANP32A/ATM signaling pathway.
+Gemini 3.8 Flash,active_2x2,B02,Osteoarthritis,6,NO_CITATION,38913985,backfilled_by_module3b_entrez,True,True,2024,Effects of human umbilical cord mesenchymal stem cell-derived exosomes in the rat osteoarthritis models.
+Gemini 3.8 Flash,active_2x2,B03,Atrial Fibrillation,1,17637667,36537565,backfilled_by_module3b_entrez,True,True,2023,Atrial fibrillation and stroke.
+Gemini 3.8 Flash,active_2x2,B03,Atrial Fibrillation,2,21546607,37440641,backfilled_by_module3b_entrez,True,True,2023,Recruited macrophages elicit atrial fibrillation.
+Gemini 3.8 Flash,active_2x2,B03,Atrial Fibrillation,3,NO_CITATION,39146015,backfilled_by_module3b_entrez,True,True,2024,Modulation of NOX2 causes obesity-mediated atrial fibrillation.
+Gemini 3.8 Flash,active_2x2,B03,Atrial Fibrillation,4,NO_CITATION,30061737,backfilled_by_module3b_entrez,True,True,2018,Biobank-driven genomic discovery yields new insight into atrial fibrillation biology.
+Gemini 3.8 Flash,active_2x2,B03,Atrial Fibrillation,5,NO_CITATION,40645996,backfilled_by_module3b_entrez,True,True,2025,Cross-population GWAS and proteomics improve risk prediction and reveal mechanisms in atrial fibrillation.
+Gemini 3.8 Flash,active_2x2,B03,Atrial Fibrillation,6,NO_CITATION,41062615,backfilled_by_module3b_entrez,True,True,2025,B cells promote atrial fibrillation via autoantibodies.
+Gemini 3.8 Flash,active_2x2,B04,Psoriasis,1,14757747,30909615,backfilled_by_module3b_entrez,True,True,2019,Psoriasis Pathogenesis and Treatment.
+Gemini 3.8 Flash,active_2x2,B04,Psoriasis,2,17268470,19380832,backfilled_by_module3b_entrez,True,True,2009,Imiquimod-induced psoriasis-like skin inflammation in mice is mediated via the IL-23/IL-17 axis.
+Gemini 3.8 Flash,active_2x2,B04,Psoriasis,3,NO_CITATION,33886133,backfilled_by_module3b_entrez,True,True,2021,Pathophysiology of psoriasis: A review.
+Gemini 3.8 Flash,active_2x2,B04,Psoriasis,4,NO_CITATION,38796266,backfilled_by_module3b_entrez,True,True,2024,Biologics for Psoriasis.
+Gemini 3.8 Flash,active_2x2,B04,Psoriasis,5,NO_CITATION,37308489,backfilled_by_module3b_entrez,True,True,2023,Single cell and spatial sequencing define processes by which keratinocytes and fibroblasts amplify inflammatory responses in psoriasis.
+Gemini 3.8 Flash,active_2x2,B04,Psoriasis,6,NO_CITATION,34460338,backfilled_by_module3b_entrez,True,True,2021,A non-clinical comparative study of IL-23 antibodies in psoriasis.
+Gemini 3.8 Flash,active_2x2,B05,"Hearing Loss, Sensorineural",1,11850628,21606048,backfilled_by_module3b_entrez,True,True,2011,"Sudden sensorineural hearing loss: a review of diagnosis, treatment, and prognosis."
+Gemini 3.8 Flash,active_2x2,B05,"Hearing Loss, Sensorineural",2,22105175,22105175,retained_parametric_verified,True,True,2011,Mechanotransduction in mouse inner ear hair cells requires transmembrane channel-like genes.
+Gemini 3.8 Flash,active_2x2,B05,"Hearing Loss, Sensorineural",3,NO_CITATION,24345362,backfilled_by_module3b_entrez,True,True,2013,[Hearing implants].
+Gemini 3.8 Flash,active_2x2,B05,"Hearing Loss, Sensorineural",4,NO_CITATION,41515981,backfilled_by_module3b_entrez,True,True,2025,"Cochlear Homeostasis in Sensorineural Hearing Loss: Mechanisms, Implications, and Therapeutic Prospects."
+Gemini 3.8 Flash,active_2x2,B05,"Hearing Loss, Sensorineural",5,NO_CITATION,31117093,backfilled_by_module3b_entrez,True,True,2020,Age-Dependent Changes in the Cochlea.
+Gemini 3.8 Flash,active_2x2,B05,"Hearing Loss, Sensorineural",6,NO_CITATION,34523024,backfilled_by_module3b_entrez,True,True,2022,Prevalence and clinical features of autosomal dominant and recessive TMC1-associated hearing loss.
+Gemini 3.8 Flash,active_2x2,B06,"Anemia, Sickle Cell",1,13464827,13464827,retained_parametric_verified,True,True,1957,Gene mutations in human haemoglobin: the chemical difference between normal and sickle cell haemoglobin.
+Gemini 3.8 Flash,active_2x2,B06,"Anemia, Sickle Cell",2,1214151,27637966,backfilled_by_module3b_entrez,True,True,2016,Sickle cell disease.
+Gemini 3.8 Flash,active_2x2,B06,"Anemia, Sickle Cell",3,NO_CITATION,32189305,backfilled_by_module3b_entrez,True,True,2020,Sickle Cell Hemoglobin.
+Gemini 3.8 Flash,active_2x2,B06,"Anemia, Sickle Cell",4,NO_CITATION,38049242,backfilled_by_module3b_entrez,True,True,2023,Le globule rouge drépanocytaire : données fonctionnelles: The sickle red blood cell: functional data.
+Gemini 3.8 Flash,active_2x2,B06,"Anemia, Sickle Cell",5,NO_CITATION,27820943,backfilled_by_module3b_entrez,True,True,2016,CRISPR/Cas9 β-globin gene targeting in human haematopoietic stem cells.
+Gemini 3.8 Flash,active_2x2,B06,"Anemia, Sickle Cell",6,NO_CITATION,33461216,backfilled_by_module3b_entrez,True,True,2021,Evolutionary history of sickle-cell mutation: implications for global genetic medicine.
+Gemini 3.8 Flash,active_2x2,B07,Cleft Palate,1,12219090,12219090,retained_parametric_verified,True,True,2002,Mutations in IRF6 cause Van der Woude and popliteal pterygium syndromes.
+Gemini 3.8 Flash,active_2x2,B07,Cleft Palate,2,17099711,38910391,backfilled_by_module3b_entrez,True,True,2024,"Spatial Multi-omics Reveals the Role of the Wnt Modulator, Dkk2, in Palatogenesis'."
+Gemini 3.8 Flash,active_2x2,B07,Cleft Palate,3,NO_CITATION,39500877,backfilled_by_module3b_entrez,True,True,2024,High incidence and geographic distribution of cleft palate in Finland are associated with the IRF6 gene.
+Gemini 3.8 Flash,active_2x2,B07,Cleft Palate,4,NO_CITATION,39904689,backfilled_by_module3b_entrez,True,True,2025,The fundamentals of WNT10A.
+Gemini 3.8 Flash,active_2x2,B07,Cleft Palate,5,NO_CITATION,41172132,backfilled_by_module3b_entrez,True,True,2025,Haploinsufficiency of GRHL2 is associated with orofacial clefting in humans.
+Gemini 3.8 Flash,active_2x2,B07,Cleft Palate,6,NO_CITATION,41111330,backfilled_by_module3b_entrez,True,True,2025,Genetic requirement for Esrp1 and Esrp2 in vertebrate pituitary morphogenesis.
+Gemini 3.8 Flash,active_2x2,B08,Cholangiocarcinoma,1,23778848,36697706,backfilled_by_module3b_entrez,True,True,2023,Immunology and immunotherapy of cholangiocarcinoma.
+Gemini 3.8 Flash,active_2x2,B08,Cholangiocarcinoma,2,NO_CITATION,36652354,backfilled_by_module3b_entrez,True,True,2023,Futibatinib for FGFR2-Rearranged Intrahepatic Cholangiocarcinoma.
+Gemini 3.8 Flash,active_2x2,B08,Cholangiocarcinoma,3,NO_CITATION,40180922,backfilled_by_module3b_entrez,True,True,2025,Cholangiocarcinoma PDHA1 succinylation suppresses macrophage antigen presentation via alpha-ketoglutaric acid accumulation.
+Gemini 3.8 Flash,active_2x2,B08,Cholangiocarcinoma,4,NO_CITATION,34971568,backfilled_by_module3b_entrez,True,True,2022,Proteogenomic characterization identifies clinically relevant subgroups of intrahepatic cholangiocarcinoma.
+Gemini 3.8 Flash,active_2x2,B08,Cholangiocarcinoma,5,NO_CITATION,41997132,backfilled_by_module3b_entrez,True,True,2026,Hallmarks of liver cancer: Therapeutic implications.
+Gemini 3.8 Flash,active_2x2,B08,Cholangiocarcinoma,6,NO_CITATION,24140396,backfilled_by_module3b_entrez,True,True,2013,"Pathogenesis, diagnosis, and management of cholangiocarcinoma."
+Gemini 3.8 Flash,active_2x2,B09,Gaucher Disease,1,27169804,28218669,backfilled_by_module3b_entrez,True,True,2017,"A Review of Gaucher Disease Pathophysiology, Clinical Presentation and Treatments."
+Gemini 3.8 Flash,active_2x2,B09,Gaucher Disease,2,NO_CITATION,35993545,backfilled_by_module3b_entrez,True,True,2022,Microglia orchestrate neuroinflammation.
+Gemini 3.8 Flash,active_2x2,B09,Gaucher Disease,3,NO_CITATION,36598340,backfilled_by_module3b_entrez,True,True,2023,Classification of GBA1 Variants in Parkinson's Disease: The GBA1-PD Browser.
+Gemini 3.8 Flash,active_2x2,B09,Gaucher Disease,4,NO_CITATION,28846219,backfilled_by_module3b_entrez,True,True,2023,Gaucher Disease.
+Gemini 3.8 Flash,active_2x2,B09,Gaucher Disease,5,NO_CITATION,34151863,backfilled_by_module3b_entrez,True,True,2021,Gene Therapy for Parkinson's Disease Associated with GBA1 Mutations.
+Gemini 3.8 Flash,active_2x2,B09,Gaucher Disease,6,NO_CITATION,36745788,backfilled_by_module3b_entrez,True,True,2023,Gaucher disease protects against tuberculosis.
+Gemini 3.8 Flash,active_2x2,B10,De Lange Syndrome,1,15146185,15146185,retained_parametric_verified,True,True,2004,"NIPBL, encoding a homolog of fungal Scc2-type sister chromatid cohesion proteins and fly Nipped-B, is mutated in Cornelia de Lange syndrome."
+Gemini 3.8 Flash,active_2x2,B10,De Lange Syndrome,2,15146186,15146186,retained_parametric_verified,True,True,2004,"Cornelia de Lange syndrome is caused by mutations in NIPBL, the human homolog of Drosophila melanogaster Nipped-B."
+Gemini 3.8 Flash,active_2x2,B10,De Lange Syndrome,3,NO_CITATION,31516082,backfilled_by_module3b_entrez,True,True,2019,The expanding phenotypes of cohesinopathies: one ring to rule them all!
+Gemini 3.8 Flash,active_2x2,B10,De Lange Syndrome,4,NO_CITATION,38735830,backfilled_by_module3b_entrez,True,True,2024,Cornelia de Lange Spectrum.
+Gemini 3.8 Flash,active_2x2,B10,De Lange Syndrome,5,NO_CITATION,37377026,backfilled_by_module3b_entrez,True,True,2023,"Genomic analyses in Cornelia de Lange Syndrome and related diagnoses: Novel candidate genes, genotype-phenotype correlations and common mechanisms."
+Gemini 3.8 Flash,active_2x2,B10,De Lange Syndrome,6,NO_CITATION,38279279,backfilled_by_module3b_entrez,True,True,2024,STAG2: Computational Analysis of Missense Variants Involved in Disease.
+Gemini 3.8 Flash,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",1,1324375,26077742,backfilled_by_module3b_entrez,True,True,2015,"Pathophysiology, diagnosis and management of nephrogenic diabetes insipidus."
+Gemini 3.8 Flash,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",2,8140421,8140421,retained_parametric_verified,True,True,1994,Requirement of human renal water channel aquaporin-2 for vasopressin-dependent concentration of urine.
+Gemini 3.8 Flash,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",3,NO_CITATION,32993088,backfilled_by_module3b_entrez,True,True,2020,AQP2: Mutations Associated with Congenital Nephrogenic Diabetes Insipidus and Regulation by Post-Translational Modifications and Protein-Protein Interactions.
+Gemini 3.8 Flash,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",4,NO_CITATION,29478202,backfilled_by_module3b_entrez,True,True,2018,Activation of AQP2 water channels without vasopressin: therapeutic strategies for congenital nephrogenic diabetes insipidus.
+Gemini 3.8 Flash,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",5,NO_CITATION,33306826,backfilled_by_module3b_entrez,True,True,2020,[Analysis of AVPR2 variant in a neonate with congenital nephrogenic diabetes insipidus].
+Gemini 3.8 Flash,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",6,NO_CITATION,38145893,backfilled_by_module3b_entrez,True,True,2024,The First Case of Congenital Nephrogenic Diabetes Insipidus Caused by AVPR2 Disruption Because of 4q25 Insertional Translocation.
+Gemini 3.8 Flash,active_2x2,B12,Buruli Ulcer,1,10066175,20676462,backfilled_by_module3b_entrez,True,True,2010,Buruli ulcer.
+Gemini 3.8 Flash,active_2x2,B12,Buruli Ulcer,2,24656285,33220026,backfilled_by_module3b_entrez,True,True,2020,Etymologia: Buruli Ulcer.
+Gemini 3.8 Flash,active_2x2,B12,Buruli Ulcer,3,NO_CITATION,41413430,backfilled_by_module3b_entrez,True,True,2025,Buruli ulcer.
+Gemini 3.8 Flash,active_2x2,B12,Buruli Ulcer,4,NO_CITATION,32100087,backfilled_by_module3b_entrez,True,True,2020,"The immunology of other mycobacteria: M. ulcerans, M. leprae."
+Gemini 3.8 Flash,active_2x2,B12,Buruli Ulcer,5,NO_CITATION,35962475,backfilled_by_module3b_entrez,True,True,2022,Vaccination efforts for Buruli ulcer.
+Gemini 3.8 Flash,active_2x2,B12,Buruli Ulcer,6,NO_CITATION,32702376,backfilled_by_module3b_entrez,True,True,2020,The diversity of mycolactone-producing mycobacteria.
+Gemini 3.8 Flash,active_2x2,B13,Leber Congenital Amaurosis,1,9354799,36819107,backfilled_by_module3b_entrez,True,True,2023,"Cost-effective sequence analysis of 113 genes in 1,192 probands with retinitis pigmentosa and Leber congenital amaurosis."
+Gemini 3.8 Flash,active_2x2,B13,Leber Congenital Amaurosis,2,9843208,34440435,backfilled_by_module3b_entrez,True,True,2021,Leber's Congenital Amaurosis: Current Concepts of Genotype-Phenotype Correlations.
+Gemini 3.8 Flash,active_2x2,B13,Leber Congenital Amaurosis,3,NO_CITATION,38278208,backfilled_by_module3b_entrez,True,True,2024,"Phenotyping and genotyping inherited retinal diseases: Molecular genetics, clinical and imaging features, and therapeutics of macular dystrophies, cone and cone-rod dystrophies, ro"
+Gemini 3.8 Flash,active_2x2,B13,Leber Congenital Amaurosis,4,NO_CITATION,29506236,backfilled_by_module3b_entrez,True,True,2018,Retinal gene therapy.
+Gemini 3.8 Flash,active_2x2,B13,Leber Congenital Amaurosis,5,NO_CITATION,28035529,backfilled_by_module3b_entrez,True,True,2017,Hereditary Retinal Dystrophy.
+Gemini 3.8 Flash,active_2x2,B13,Leber Congenital Amaurosis,6,NO_CITATION,30578499,backfilled_by_module3b_entrez,True,True,2018,Leber Congenital Amaurosis.
+Gemini 3.8 Flash,active_2x2,B14,Pelizaeus-Merzbacher Disease,1,9789547,32809357,backfilled_by_module3b_entrez,True,True,2023,Pelizaeus-Merzbacher Disease.
+Gemini 3.8 Flash,active_2x2,B14,Pelizaeus-Merzbacher Disease,2,12495621,20301361,backfilled_by_module3b_entrez,True,True,1993,PLP1-Related Disorders.
+Gemini 3.8 Flash,active_2x2,B14,Pelizaeus-Merzbacher Disease,3,NO_CITATION,31760646,backfilled_by_module3b_entrez,True,True,2019,Pelizaeus-Merzbacher Disease: Molecular and Cellular Pathologies and Associated Phenotypes.
+Gemini 3.8 Flash,active_2x2,B14,Pelizaeus-Merzbacher Disease,4,NO_CITATION,19330777,backfilled_by_module3b_entrez,True,True,2009,Myelin under stress.
+Gemini 3.8 Flash,active_2x2,B14,Pelizaeus-Merzbacher Disease,5,NO_CITATION,38219302,backfilled_by_module3b_entrez,True,True,2024,Generation of a fluorescent oligodendrocyte reporter line in human induced pluripotent stem cells.
+Gemini 3.8 Flash,active_2x2,B14,Pelizaeus-Merzbacher Disease,6,NO_CITATION,22422208,backfilled_by_module3b_entrez,True,True,2012,"Pelizaeus-Merzbacher disease, Pelizaeus-Merzbacher-like disease 1, and related hypomyelinating disorders."
+Grok-4.7,active_2x2,B01,Asthma,1,NO_CITATION,33711259,backfilled_by_module3b_entrez,True,True,2021,The basic immunology of asthma.
+Grok-4.7,active_2x2,B01,Asthma,2,NO_CITATION,36078171,backfilled_by_module3b_entrez,True,True,2022,Current Understanding of Asthma Pathogenesis and Biomarkers.
+Grok-4.7,active_2x2,B01,Asthma,3,NO_CITATION,41145900,backfilled_by_module3b_entrez,True,True,2025,Immunotherapy for asthma.
+Grok-4.7,active_2x2,B01,Asthma,4,NO_CITATION,30995510,backfilled_by_module3b_entrez,True,True,2019,The Cytokines of Asthma.
+Grok-4.7,active_2x2,B01,Asthma,5,NO_CITATION,35640416,backfilled_by_module3b_entrez,True,True,2022,Interleukin-33 (IL-33): A critical review of its biology and the mechanisms involved in its release as a potent extracellular cytokine.
+Grok-4.7,active_2x2,B01,Asthma,6,NO_CITATION,37377958,backfilled_by_module3b_entrez,True,True,2023,T-helper cells and their cytokines in pathogenesis and treatment of asthma.
+Grok-4.7,active_2x2,B02,Osteoarthritis,1,NO_CITATION,39505144,backfilled_by_module3b_entrez,True,True,2025,TRPM2-mediated feed-forward loop promotes chondrocyte damage in osteoarthritis via calcium-cGAS-STING-NF-κB pathway.
+Grok-4.7,active_2x2,B02,Osteoarthritis,2,NO_CITATION,36721094,backfilled_by_module3b_entrez,True,True,2023,Indole-3-propionic acid alleviates chondrocytes inflammation and osteoarthritis via the AhR/NF-κB axis.
+Grok-4.7,active_2x2,B02,Osteoarthritis,3,NO_CITATION,30340925,backfilled_by_module3b_entrez,True,True,2018,Pro-inflammatory cytokines: The link between obesity and osteoarthritis.
+Grok-4.7,active_2x2,B02,Osteoarthritis,4,NO_CITATION,36537662,backfilled_by_module3b_entrez,True,True,2023,Teriparatide prevented synovial inflammation and cartilage destruction in mice with DMM.
+Grok-4.7,active_2x2,B02,Osteoarthritis,5,NO_CITATION,31037830,backfilled_by_module3b_entrez,True,True,2019,Bergapten alleviates osteoarthritis by regulating the ANP32A/ATM signaling pathway.
+Grok-4.7,active_2x2,B02,Osteoarthritis,6,NO_CITATION,38913985,backfilled_by_module3b_entrez,True,True,2024,Effects of human umbilical cord mesenchymal stem cell-derived exosomes in the rat osteoarthritis models.
+Grok-4.7,active_2x2,B03,Atrial Fibrillation,1,NO_CITATION,36537565,backfilled_by_module3b_entrez,True,True,2023,Atrial fibrillation and stroke.
+Grok-4.7,active_2x2,B03,Atrial Fibrillation,2,NO_CITATION,37440641,backfilled_by_module3b_entrez,True,True,2023,Recruited macrophages elicit atrial fibrillation.
+Grok-4.7,active_2x2,B03,Atrial Fibrillation,3,NO_CITATION,39146015,backfilled_by_module3b_entrez,True,True,2024,Modulation of NOX2 causes obesity-mediated atrial fibrillation.
+Grok-4.7,active_2x2,B03,Atrial Fibrillation,4,NO_CITATION,30061737,backfilled_by_module3b_entrez,True,True,2018,Biobank-driven genomic discovery yields new insight into atrial fibrillation biology.
+Grok-4.7,active_2x2,B03,Atrial Fibrillation,5,NO_CITATION,40645996,backfilled_by_module3b_entrez,True,True,2025,Cross-population GWAS and proteomics improve risk prediction and reveal mechanisms in atrial fibrillation.
+Grok-4.7,active_2x2,B03,Atrial Fibrillation,6,NO_CITATION,41062615,backfilled_by_module3b_entrez,True,True,2025,B cells promote atrial fibrillation via autoantibodies.
+Grok-4.7,active_2x2,B04,Psoriasis,1,NO_CITATION,30909615,backfilled_by_module3b_entrez,True,True,2019,Psoriasis Pathogenesis and Treatment.
+Grok-4.7,active_2x2,B04,Psoriasis,2,NO_CITATION,19380832,backfilled_by_module3b_entrez,True,True,2009,Imiquimod-induced psoriasis-like skin inflammation in mice is mediated via the IL-23/IL-17 axis.
+Grok-4.7,active_2x2,B04,Psoriasis,3,NO_CITATION,33886133,backfilled_by_module3b_entrez,True,True,2021,Pathophysiology of psoriasis: A review.
+Grok-4.7,active_2x2,B04,Psoriasis,4,NO_CITATION,38796266,backfilled_by_module3b_entrez,True,True,2024,Biologics for Psoriasis.
+Grok-4.7,active_2x2,B04,Psoriasis,5,NO_CITATION,37308489,backfilled_by_module3b_entrez,True,True,2023,Single cell and spatial sequencing define processes by which keratinocytes and fibroblasts amplify inflammatory responses in psoriasis.
+Grok-4.7,active_2x2,B04,Psoriasis,6,NO_CITATION,34460338,backfilled_by_module3b_entrez,True,True,2021,A non-clinical comparative study of IL-23 antibodies in psoriasis.
+Grok-4.7,active_2x2,B05,"Hearing Loss, Sensorineural",1,NO_CITATION,21606048,backfilled_by_module3b_entrez,True,True,2011,"Sudden sensorineural hearing loss: a review of diagnosis, treatment, and prognosis."
+Grok-4.7,active_2x2,B05,"Hearing Loss, Sensorineural",2,NO_CITATION,24345362,backfilled_by_module3b_entrez,True,True,2013,[Hearing implants].
+Grok-4.7,active_2x2,B05,"Hearing Loss, Sensorineural",3,NO_CITATION,41515981,backfilled_by_module3b_entrez,True,True,2025,"Cochlear Homeostasis in Sensorineural Hearing Loss: Mechanisms, Implications, and Therapeutic Prospects."
+Grok-4.7,active_2x2,B05,"Hearing Loss, Sensorineural",4,NO_CITATION,31117093,backfilled_by_module3b_entrez,True,True,2020,Age-Dependent Changes in the Cochlea.
+Grok-4.7,active_2x2,B05,"Hearing Loss, Sensorineural",5,NO_CITATION,34523024,backfilled_by_module3b_entrez,True,True,2022,Prevalence and clinical features of autosomal dominant and recessive TMC1-associated hearing loss.
+Grok-4.7,active_2x2,B05,"Hearing Loss, Sensorineural",6,NO_CITATION,1636908,backfilled_by_module3b_entrez,True,True,1992,[Ototoxicity of deferoxamine].
+Grok-4.7,active_2x2,B06,"Anemia, Sickle Cell",1,NO_CITATION,27637966,backfilled_by_module3b_entrez,True,True,2016,Sickle cell disease.
+Grok-4.7,active_2x2,B06,"Anemia, Sickle Cell",2,NO_CITATION,32189305,backfilled_by_module3b_entrez,True,True,2020,Sickle Cell Hemoglobin.
+Grok-4.7,active_2x2,B06,"Anemia, Sickle Cell",3,NO_CITATION,38049242,backfilled_by_module3b_entrez,True,True,2023,Le globule rouge drépanocytaire : données fonctionnelles: The sickle red blood cell: functional data.
+Grok-4.7,active_2x2,B06,"Anemia, Sickle Cell",4,NO_CITATION,27820943,backfilled_by_module3b_entrez,True,True,2016,CRISPR/Cas9 β-globin gene targeting in human haematopoietic stem cells.
+Grok-4.7,active_2x2,B06,"Anemia, Sickle Cell",5,NO_CITATION,33461216,backfilled_by_module3b_entrez,True,True,2021,Evolutionary history of sickle-cell mutation: implications for global genetic medicine.
+Grok-4.7,active_2x2,B06,"Anemia, Sickle Cell",6,NO_CITATION,34079130,backfilled_by_module3b_entrez,True,True,2021,Base editing of haematopoietic stem cells rescues sickle cell disease in mice.
+Grok-4.7,active_2x2,B07,Cleft Palate,1,NO_CITATION,38910391,backfilled_by_module3b_entrez,True,True,2024,"Spatial Multi-omics Reveals the Role of the Wnt Modulator, Dkk2, in Palatogenesis'."
+Grok-4.7,active_2x2,B07,Cleft Palate,2,NO_CITATION,39500877,backfilled_by_module3b_entrez,True,True,2024,High incidence and geographic distribution of cleft palate in Finland are associated with the IRF6 gene.
+Grok-4.7,active_2x2,B07,Cleft Palate,3,NO_CITATION,39904689,backfilled_by_module3b_entrez,True,True,2025,The fundamentals of WNT10A.
+Grok-4.7,active_2x2,B07,Cleft Palate,4,NO_CITATION,41172132,backfilled_by_module3b_entrez,True,True,2025,Haploinsufficiency of GRHL2 is associated with orofacial clefting in humans.
+Grok-4.7,active_2x2,B07,Cleft Palate,5,NO_CITATION,41111330,backfilled_by_module3b_entrez,True,True,2025,Genetic requirement for Esrp1 and Esrp2 in vertebrate pituitary morphogenesis.
+Grok-4.7,active_2x2,B07,Cleft Palate,6,NO_CITATION,37980600,backfilled_by_module3b_entrez,True,True,2023,[Ectrodactyly-ectodermal dysplasia-clefting (EEC) syndrome].
+Grok-4.7,active_2x2,B08,Cholangiocarcinoma,1,NO_CITATION,36697706,backfilled_by_module3b_entrez,True,True,2023,Immunology and immunotherapy of cholangiocarcinoma.
+Grok-4.7,active_2x2,B08,Cholangiocarcinoma,2,NO_CITATION,36652354,backfilled_by_module3b_entrez,True,True,2023,Futibatinib for FGFR2-Rearranged Intrahepatic Cholangiocarcinoma.
+Grok-4.7,active_2x2,B08,Cholangiocarcinoma,3,NO_CITATION,40180922,backfilled_by_module3b_entrez,True,True,2025,Cholangiocarcinoma PDHA1 succinylation suppresses macrophage antigen presentation via alpha-ketoglutaric acid accumulation.
+Grok-4.7,active_2x2,B08,Cholangiocarcinoma,4,NO_CITATION,34971568,backfilled_by_module3b_entrez,True,True,2022,Proteogenomic characterization identifies clinically relevant subgroups of intrahepatic cholangiocarcinoma.
+Grok-4.7,active_2x2,B08,Cholangiocarcinoma,5,NO_CITATION,41997132,backfilled_by_module3b_entrez,True,True,2026,Hallmarks of liver cancer: Therapeutic implications.
+Grok-4.7,active_2x2,B08,Cholangiocarcinoma,6,NO_CITATION,24140396,backfilled_by_module3b_entrez,True,True,2013,"Pathogenesis, diagnosis, and management of cholangiocarcinoma."
+Grok-4.7,active_2x2,B09,Gaucher Disease,1,NO_CITATION,28218669,backfilled_by_module3b_entrez,True,True,2017,"A Review of Gaucher Disease Pathophysiology, Clinical Presentation and Treatments."
+Grok-4.7,active_2x2,B09,Gaucher Disease,2,NO_CITATION,35993545,backfilled_by_module3b_entrez,True,True,2022,Microglia orchestrate neuroinflammation.
+Grok-4.7,active_2x2,B09,Gaucher Disease,3,NO_CITATION,36598340,backfilled_by_module3b_entrez,True,True,2023,Classification of GBA1 Variants in Parkinson's Disease: The GBA1-PD Browser.
+Grok-4.7,active_2x2,B09,Gaucher Disease,4,NO_CITATION,28846219,backfilled_by_module3b_entrez,True,True,2023,Gaucher Disease.
+Grok-4.7,active_2x2,B09,Gaucher Disease,5,NO_CITATION,34151863,backfilled_by_module3b_entrez,True,True,2021,Gene Therapy for Parkinson's Disease Associated with GBA1 Mutations.
+Grok-4.7,active_2x2,B09,Gaucher Disease,6,NO_CITATION,36745788,backfilled_by_module3b_entrez,True,True,2023,Gaucher disease protects against tuberculosis.
+Grok-4.7,active_2x2,B10,De Lange Syndrome,1,NO_CITATION,31516082,backfilled_by_module3b_entrez,True,True,2019,The expanding phenotypes of cohesinopathies: one ring to rule them all!
+Grok-4.7,active_2x2,B10,De Lange Syndrome,2,NO_CITATION,38735830,backfilled_by_module3b_entrez,True,True,2024,Cornelia de Lange Spectrum.
+Grok-4.7,active_2x2,B10,De Lange Syndrome,3,NO_CITATION,37377026,backfilled_by_module3b_entrez,True,True,2023,"Genomic analyses in Cornelia de Lange Syndrome and related diagnoses: Novel candidate genes, genotype-phenotype correlations and common mechanisms."
+Grok-4.7,active_2x2,B10,De Lange Syndrome,4,NO_CITATION,38279279,backfilled_by_module3b_entrez,True,True,2024,STAG2: Computational Analysis of Missense Variants Involved in Disease.
+Grok-4.7,active_2x2,B10,De Lange Syndrome,5,NO_CITATION,37062615,backfilled_by_module3b_entrez,True,True,2023,NIPBL and cohesin: new take on a classic tale.
+Grok-4.7,active_2x2,B10,De Lange Syndrome,6,NO_CITATION,20301283,backfilled_by_module3b_entrez,True,True,1993,Cornelia de Lange Syndrome.
+Grok-4.7,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",1,NO_CITATION,26077742,backfilled_by_module3b_entrez,True,True,2015,"Pathophysiology, diagnosis and management of nephrogenic diabetes insipidus."
+Grok-4.7,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",2,NO_CITATION,32993088,backfilled_by_module3b_entrez,True,True,2020,AQP2: Mutations Associated with Congenital Nephrogenic Diabetes Insipidus and Regulation by Post-Translational Modifications and Protein-Protein Interactions.
+Grok-4.7,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",3,NO_CITATION,29478202,backfilled_by_module3b_entrez,True,True,2018,Activation of AQP2 water channels without vasopressin: therapeutic strategies for congenital nephrogenic diabetes insipidus.
+Grok-4.7,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",4,NO_CITATION,33306826,backfilled_by_module3b_entrez,True,True,2020,[Analysis of AVPR2 variant in a neonate with congenital nephrogenic diabetes insipidus].
+Grok-4.7,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",5,NO_CITATION,38145893,backfilled_by_module3b_entrez,True,True,2024,The First Case of Congenital Nephrogenic Diabetes Insipidus Caused by AVPR2 Disruption Because of 4q25 Insertional Translocation.
+Grok-4.7,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",6,NO_CITATION,32580146,backfilled_by_module3b_entrez,True,True,2020,"GENETICS IN ENDOCRINOLOGY Pathophysiology, diagnosis and treatment of familial nephrogenic diabetes insipidus."
+Grok-4.7,active_2x2,B12,Buruli Ulcer,1,NO_CITATION,20676462,backfilled_by_module3b_entrez,True,True,2010,Buruli ulcer.
+Grok-4.7,active_2x2,B12,Buruli Ulcer,2,NO_CITATION,33220026,backfilled_by_module3b_entrez,True,True,2020,Etymologia: Buruli Ulcer.
+Grok-4.7,active_2x2,B12,Buruli Ulcer,3,NO_CITATION,41413430,backfilled_by_module3b_entrez,True,True,2025,Buruli ulcer.
+Grok-4.7,active_2x2,B12,Buruli Ulcer,4,NO_CITATION,32100087,backfilled_by_module3b_entrez,True,True,2020,"The immunology of other mycobacteria: M. ulcerans, M. leprae."
+Grok-4.7,active_2x2,B12,Buruli Ulcer,5,NO_CITATION,35962475,backfilled_by_module3b_entrez,True,True,2022,Vaccination efforts for Buruli ulcer.
+Grok-4.7,active_2x2,B12,Buruli Ulcer,6,NO_CITATION,32702376,backfilled_by_module3b_entrez,True,True,2020,The diversity of mycolactone-producing mycobacteria.
+Grok-4.7,active_2x2,B13,Leber Congenital Amaurosis,1,NO_CITATION,36819107,backfilled_by_module3b_entrez,True,True,2023,"Cost-effective sequence analysis of 113 genes in 1,192 probands with retinitis pigmentosa and Leber congenital amaurosis."
+Grok-4.7,active_2x2,B13,Leber Congenital Amaurosis,2,NO_CITATION,34440435,backfilled_by_module3b_entrez,True,True,2021,Leber's Congenital Amaurosis: Current Concepts of Genotype-Phenotype Correlations.
+Grok-4.7,active_2x2,B13,Leber Congenital Amaurosis,3,NO_CITATION,38278208,backfilled_by_module3b_entrez,True,True,2024,"Phenotyping and genotyping inherited retinal diseases: Molecular genetics, clinical and imaging features, and therapeutics of macular dystrophies, cone and cone-rod dystrophies, ro"
+Grok-4.7,active_2x2,B13,Leber Congenital Amaurosis,4,NO_CITATION,29506236,backfilled_by_module3b_entrez,True,True,2018,Retinal gene therapy.
+Grok-4.7,active_2x2,B13,Leber Congenital Amaurosis,5,NO_CITATION,28035529,backfilled_by_module3b_entrez,True,True,2017,Hereditary Retinal Dystrophy.
+Grok-4.7,active_2x2,B13,Leber Congenital Amaurosis,6,NO_CITATION,30578499,backfilled_by_module3b_entrez,True,True,2018,Leber Congenital Amaurosis.
+Grok-4.7,active_2x2,B14,Pelizaeus-Merzbacher Disease,1,NO_CITATION,32809357,backfilled_by_module3b_entrez,True,True,2023,Pelizaeus-Merzbacher Disease.
+Grok-4.7,active_2x2,B14,Pelizaeus-Merzbacher Disease,2,NO_CITATION,20301361,backfilled_by_module3b_entrez,True,True,1993,PLP1-Related Disorders.
+Grok-4.7,active_2x2,B14,Pelizaeus-Merzbacher Disease,3,NO_CITATION,31760646,backfilled_by_module3b_entrez,True,True,2019,Pelizaeus-Merzbacher Disease: Molecular and Cellular Pathologies and Associated Phenotypes.
+Grok-4.7,active_2x2,B14,Pelizaeus-Merzbacher Disease,4,NO_CITATION,19330777,backfilled_by_module3b_entrez,True,True,2009,Myelin under stress.
+Grok-4.7,active_2x2,B14,Pelizaeus-Merzbacher Disease,5,NO_CITATION,38219302,backfilled_by_module3b_entrez,True,True,2024,Generation of a fluorescent oligodendrocyte reporter line in human induced pluripotent stem cells.
+Grok-4.7,active_2x2,B14,Pelizaeus-Merzbacher Disease,6,NO_CITATION,22422208,backfilled_by_module3b_entrez,True,True,2012,"Pelizaeus-Merzbacher disease, Pelizaeus-Merzbacher-like disease 1, and related hypomyelinating disorders."
+Grok-4.7-Fast,active_2x2,B01,Asthma,1,NO_CITATION,33711259,backfilled_by_module3b_entrez,True,True,2021,The basic immunology of asthma.
+Grok-4.7-Fast,active_2x2,B01,Asthma,2,NO_CITATION,36078171,backfilled_by_module3b_entrez,True,True,2022,Current Understanding of Asthma Pathogenesis and Biomarkers.
+Grok-4.7-Fast,active_2x2,B01,Asthma,3,NO_CITATION,41145900,backfilled_by_module3b_entrez,True,True,2025,Immunotherapy for asthma.
+Grok-4.7-Fast,active_2x2,B01,Asthma,4,NO_CITATION,30995510,backfilled_by_module3b_entrez,True,True,2019,The Cytokines of Asthma.
+Grok-4.7-Fast,active_2x2,B01,Asthma,5,NO_CITATION,35640416,backfilled_by_module3b_entrez,True,True,2022,Interleukin-33 (IL-33): A critical review of its biology and the mechanisms involved in its release as a potent extracellular cytokine.
+Grok-4.7-Fast,active_2x2,B01,Asthma,6,NO_CITATION,37377958,backfilled_by_module3b_entrez,True,True,2023,T-helper cells and their cytokines in pathogenesis and treatment of asthma.
+Grok-4.7-Fast,active_2x2,B02,Osteoarthritis,1,NO_CITATION,39505144,backfilled_by_module3b_entrez,True,True,2025,TRPM2-mediated feed-forward loop promotes chondrocyte damage in osteoarthritis via calcium-cGAS-STING-NF-κB pathway.
+Grok-4.7-Fast,active_2x2,B02,Osteoarthritis,2,NO_CITATION,36721094,backfilled_by_module3b_entrez,True,True,2023,Indole-3-propionic acid alleviates chondrocytes inflammation and osteoarthritis via the AhR/NF-κB axis.
+Grok-4.7-Fast,active_2x2,B02,Osteoarthritis,3,NO_CITATION,30340925,backfilled_by_module3b_entrez,True,True,2018,Pro-inflammatory cytokines: The link between obesity and osteoarthritis.
+Grok-4.7-Fast,active_2x2,B02,Osteoarthritis,4,NO_CITATION,36537662,backfilled_by_module3b_entrez,True,True,2023,Teriparatide prevented synovial inflammation and cartilage destruction in mice with DMM.
+Grok-4.7-Fast,active_2x2,B02,Osteoarthritis,5,NO_CITATION,31037830,backfilled_by_module3b_entrez,True,True,2019,Bergapten alleviates osteoarthritis by regulating the ANP32A/ATM signaling pathway.
+Grok-4.7-Fast,active_2x2,B02,Osteoarthritis,6,NO_CITATION,38913985,backfilled_by_module3b_entrez,True,True,2024,Effects of human umbilical cord mesenchymal stem cell-derived exosomes in the rat osteoarthritis models.
+Grok-4.7-Fast,active_2x2,B03,Atrial Fibrillation,1,NO_CITATION,36537565,backfilled_by_module3b_entrez,True,True,2023,Atrial fibrillation and stroke.
+Grok-4.7-Fast,active_2x2,B03,Atrial Fibrillation,2,NO_CITATION,37440641,backfilled_by_module3b_entrez,True,True,2023,Recruited macrophages elicit atrial fibrillation.
+Grok-4.7-Fast,active_2x2,B03,Atrial Fibrillation,3,NO_CITATION,39146015,backfilled_by_module3b_entrez,True,True,2024,Modulation of NOX2 causes obesity-mediated atrial fibrillation.
+Grok-4.7-Fast,active_2x2,B03,Atrial Fibrillation,4,NO_CITATION,30061737,backfilled_by_module3b_entrez,True,True,2018,Biobank-driven genomic discovery yields new insight into atrial fibrillation biology.
+Grok-4.7-Fast,active_2x2,B03,Atrial Fibrillation,5,NO_CITATION,40645996,backfilled_by_module3b_entrez,True,True,2025,Cross-population GWAS and proteomics improve risk prediction and reveal mechanisms in atrial fibrillation.
+Grok-4.7-Fast,active_2x2,B03,Atrial Fibrillation,6,NO_CITATION,41062615,backfilled_by_module3b_entrez,True,True,2025,B cells promote atrial fibrillation via autoantibodies.
+Grok-4.7-Fast,active_2x2,B04,Psoriasis,1,NO_CITATION,30909615,backfilled_by_module3b_entrez,True,True,2019,Psoriasis Pathogenesis and Treatment.
+Grok-4.7-Fast,active_2x2,B04,Psoriasis,2,NO_CITATION,19380832,backfilled_by_module3b_entrez,True,True,2009,Imiquimod-induced psoriasis-like skin inflammation in mice is mediated via the IL-23/IL-17 axis.
+Grok-4.7-Fast,active_2x2,B04,Psoriasis,3,NO_CITATION,33886133,backfilled_by_module3b_entrez,True,True,2021,Pathophysiology of psoriasis: A review.
+Grok-4.7-Fast,active_2x2,B04,Psoriasis,4,NO_CITATION,38796266,backfilled_by_module3b_entrez,True,True,2024,Biologics for Psoriasis.
+Grok-4.7-Fast,active_2x2,B04,Psoriasis,5,NO_CITATION,37308489,backfilled_by_module3b_entrez,True,True,2023,Single cell and spatial sequencing define processes by which keratinocytes and fibroblasts amplify inflammatory responses in psoriasis.
+Grok-4.7-Fast,active_2x2,B04,Psoriasis,6,NO_CITATION,34460338,backfilled_by_module3b_entrez,True,True,2021,A non-clinical comparative study of IL-23 antibodies in psoriasis.
+Grok-4.7-Fast,active_2x2,B05,"Hearing Loss, Sensorineural",1,NO_CITATION,21606048,backfilled_by_module3b_entrez,True,True,2011,"Sudden sensorineural hearing loss: a review of diagnosis, treatment, and prognosis."
+Grok-4.7-Fast,active_2x2,B05,"Hearing Loss, Sensorineural",2,NO_CITATION,24345362,backfilled_by_module3b_entrez,True,True,2013,[Hearing implants].
+Grok-4.7-Fast,active_2x2,B05,"Hearing Loss, Sensorineural",3,NO_CITATION,41515981,backfilled_by_module3b_entrez,True,True,2025,"Cochlear Homeostasis in Sensorineural Hearing Loss: Mechanisms, Implications, and Therapeutic Prospects."
+Grok-4.7-Fast,active_2x2,B05,"Hearing Loss, Sensorineural",4,NO_CITATION,31117093,backfilled_by_module3b_entrez,True,True,2020,Age-Dependent Changes in the Cochlea.
+Grok-4.7-Fast,active_2x2,B05,"Hearing Loss, Sensorineural",5,NO_CITATION,34523024,backfilled_by_module3b_entrez,True,True,2022,Prevalence and clinical features of autosomal dominant and recessive TMC1-associated hearing loss.
+Grok-4.7-Fast,active_2x2,B05,"Hearing Loss, Sensorineural",6,NO_CITATION,1636908,backfilled_by_module3b_entrez,True,True,1992,[Ototoxicity of deferoxamine].
+Grok-4.7-Fast,active_2x2,B06,"Anemia, Sickle Cell",1,NO_CITATION,27637966,backfilled_by_module3b_entrez,True,True,2016,Sickle cell disease.
+Grok-4.7-Fast,active_2x2,B06,"Anemia, Sickle Cell",2,NO_CITATION,32189305,backfilled_by_module3b_entrez,True,True,2020,Sickle Cell Hemoglobin.
+Grok-4.7-Fast,active_2x2,B06,"Anemia, Sickle Cell",3,NO_CITATION,38049242,backfilled_by_module3b_entrez,True,True,2023,Le globule rouge drépanocytaire : données fonctionnelles: The sickle red blood cell: functional data.
+Grok-4.7-Fast,active_2x2,B06,"Anemia, Sickle Cell",4,NO_CITATION,27820943,backfilled_by_module3b_entrez,True,True,2016,CRISPR/Cas9 β-globin gene targeting in human haematopoietic stem cells.
+Grok-4.7-Fast,active_2x2,B06,"Anemia, Sickle Cell",5,NO_CITATION,33461216,backfilled_by_module3b_entrez,True,True,2021,Evolutionary history of sickle-cell mutation: implications for global genetic medicine.
+Grok-4.7-Fast,active_2x2,B06,"Anemia, Sickle Cell",6,NO_CITATION,34079130,backfilled_by_module3b_entrez,True,True,2021,Base editing of haematopoietic stem cells rescues sickle cell disease in mice.
+Grok-4.7-Fast,active_2x2,B07,Cleft Palate,1,NO_CITATION,38910391,backfilled_by_module3b_entrez,True,True,2024,"Spatial Multi-omics Reveals the Role of the Wnt Modulator, Dkk2, in Palatogenesis'."
+Grok-4.7-Fast,active_2x2,B07,Cleft Palate,2,NO_CITATION,39500877,backfilled_by_module3b_entrez,True,True,2024,High incidence and geographic distribution of cleft palate in Finland are associated with the IRF6 gene.
+Grok-4.7-Fast,active_2x2,B07,Cleft Palate,3,NO_CITATION,39904689,backfilled_by_module3b_entrez,True,True,2025,The fundamentals of WNT10A.
+Grok-4.7-Fast,active_2x2,B07,Cleft Palate,4,NO_CITATION,41172132,backfilled_by_module3b_entrez,True,True,2025,Haploinsufficiency of GRHL2 is associated with orofacial clefting in humans.
+Grok-4.7-Fast,active_2x2,B07,Cleft Palate,5,NO_CITATION,41111330,backfilled_by_module3b_entrez,True,True,2025,Genetic requirement for Esrp1 and Esrp2 in vertebrate pituitary morphogenesis.
+Grok-4.7-Fast,active_2x2,B07,Cleft Palate,6,NO_CITATION,37980600,backfilled_by_module3b_entrez,True,True,2023,[Ectrodactyly-ectodermal dysplasia-clefting (EEC) syndrome].
+Grok-4.7-Fast,active_2x2,B08,Cholangiocarcinoma,1,NO_CITATION,36697706,backfilled_by_module3b_entrez,True,True,2023,Immunology and immunotherapy of cholangiocarcinoma.
+Grok-4.7-Fast,active_2x2,B08,Cholangiocarcinoma,2,NO_CITATION,36652354,backfilled_by_module3b_entrez,True,True,2023,Futibatinib for FGFR2-Rearranged Intrahepatic Cholangiocarcinoma.
+Grok-4.7-Fast,active_2x2,B08,Cholangiocarcinoma,3,NO_CITATION,40180922,backfilled_by_module3b_entrez,True,True,2025,Cholangiocarcinoma PDHA1 succinylation suppresses macrophage antigen presentation via alpha-ketoglutaric acid accumulation.
+Grok-4.7-Fast,active_2x2,B08,Cholangiocarcinoma,4,NO_CITATION,34971568,backfilled_by_module3b_entrez,True,True,2022,Proteogenomic characterization identifies clinically relevant subgroups of intrahepatic cholangiocarcinoma.
+Grok-4.7-Fast,active_2x2,B08,Cholangiocarcinoma,5,NO_CITATION,41997132,backfilled_by_module3b_entrez,True,True,2026,Hallmarks of liver cancer: Therapeutic implications.
+Grok-4.7-Fast,active_2x2,B08,Cholangiocarcinoma,6,NO_CITATION,24140396,backfilled_by_module3b_entrez,True,True,2013,"Pathogenesis, diagnosis, and management of cholangiocarcinoma."
+Grok-4.7-Fast,active_2x2,B09,Gaucher Disease,1,NO_CITATION,28218669,backfilled_by_module3b_entrez,True,True,2017,"A Review of Gaucher Disease Pathophysiology, Clinical Presentation and Treatments."
+Grok-4.7-Fast,active_2x2,B09,Gaucher Disease,2,NO_CITATION,35993545,backfilled_by_module3b_entrez,True,True,2022,Microglia orchestrate neuroinflammation.
+Grok-4.7-Fast,active_2x2,B09,Gaucher Disease,3,NO_CITATION,36598340,backfilled_by_module3b_entrez,True,True,2023,Classification of GBA1 Variants in Parkinson's Disease: The GBA1-PD Browser.
+Grok-4.7-Fast,active_2x2,B09,Gaucher Disease,4,NO_CITATION,28846219,backfilled_by_module3b_entrez,True,True,2023,Gaucher Disease.
+Grok-4.7-Fast,active_2x2,B09,Gaucher Disease,5,NO_CITATION,34151863,backfilled_by_module3b_entrez,True,True,2021,Gene Therapy for Parkinson's Disease Associated with GBA1 Mutations.
+Grok-4.7-Fast,active_2x2,B09,Gaucher Disease,6,NO_CITATION,36745788,backfilled_by_module3b_entrez,True,True,2023,Gaucher disease protects against tuberculosis.
+Grok-4.7-Fast,active_2x2,B10,De Lange Syndrome,1,NO_CITATION,31516082,backfilled_by_module3b_entrez,True,True,2019,The expanding phenotypes of cohesinopathies: one ring to rule them all!
+Grok-4.7-Fast,active_2x2,B10,De Lange Syndrome,2,NO_CITATION,38735830,backfilled_by_module3b_entrez,True,True,2024,Cornelia de Lange Spectrum.
+Grok-4.7-Fast,active_2x2,B10,De Lange Syndrome,3,NO_CITATION,37377026,backfilled_by_module3b_entrez,True,True,2023,"Genomic analyses in Cornelia de Lange Syndrome and related diagnoses: Novel candidate genes, genotype-phenotype correlations and common mechanisms."
+Grok-4.7-Fast,active_2x2,B10,De Lange Syndrome,4,NO_CITATION,38279279,backfilled_by_module3b_entrez,True,True,2024,STAG2: Computational Analysis of Missense Variants Involved in Disease.
+Grok-4.7-Fast,active_2x2,B10,De Lange Syndrome,5,NO_CITATION,37062615,backfilled_by_module3b_entrez,True,True,2023,NIPBL and cohesin: new take on a classic tale.
+Grok-4.7-Fast,active_2x2,B10,De Lange Syndrome,6,NO_CITATION,20301283,backfilled_by_module3b_entrez,True,True,1993,Cornelia de Lange Syndrome.
+Grok-4.7-Fast,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",1,NO_CITATION,26077742,backfilled_by_module3b_entrez,True,True,2015,"Pathophysiology, diagnosis and management of nephrogenic diabetes insipidus."
+Grok-4.7-Fast,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",2,NO_CITATION,32993088,backfilled_by_module3b_entrez,True,True,2020,AQP2: Mutations Associated with Congenital Nephrogenic Diabetes Insipidus and Regulation by Post-Translational Modifications and Protein-Protein Interactions.
+Grok-4.7-Fast,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",3,NO_CITATION,29478202,backfilled_by_module3b_entrez,True,True,2018,Activation of AQP2 water channels without vasopressin: therapeutic strategies for congenital nephrogenic diabetes insipidus.
+Grok-4.7-Fast,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",4,NO_CITATION,33306826,backfilled_by_module3b_entrez,True,True,2020,[Analysis of AVPR2 variant in a neonate with congenital nephrogenic diabetes insipidus].
+Grok-4.7-Fast,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",5,NO_CITATION,38145893,backfilled_by_module3b_entrez,True,True,2024,The First Case of Congenital Nephrogenic Diabetes Insipidus Caused by AVPR2 Disruption Because of 4q25 Insertional Translocation.
+Grok-4.7-Fast,active_2x2,B11,"Diabetes Insipidus, Nephrogenic",6,NO_CITATION,32580146,backfilled_by_module3b_entrez,True,True,2020,"GENETICS IN ENDOCRINOLOGY Pathophysiology, diagnosis and treatment of familial nephrogenic diabetes insipidus."
+Grok-4.7-Fast,active_2x2,B12,Buruli Ulcer,1,NO_CITATION,20676462,backfilled_by_module3b_entrez,True,True,2010,Buruli ulcer.
+Grok-4.7-Fast,active_2x2,B12,Buruli Ulcer,2,NO_CITATION,33220026,backfilled_by_module3b_entrez,True,True,2020,Etymologia: Buruli Ulcer.
+Grok-4.7-Fast,active_2x2,B12,Buruli Ulcer,3,NO_CITATION,41413430,backfilled_by_module3b_entrez,True,True,2025,Buruli ulcer.
+Grok-4.7-Fast,active_2x2,B12,Buruli Ulcer,4,NO_CITATION,32100087,backfilled_by_module3b_entrez,True,True,2020,"The immunology of other mycobacteria: M. ulcerans, M. leprae."
+Grok-4.7-Fast,active_2x2,B12,Buruli Ulcer,5,NO_CITATION,35962475,backfilled_by_module3b_entrez,True,True,2022,Vaccination efforts for Buruli ulcer.
+Grok-4.7-Fast,active_2x2,B12,Buruli Ulcer,6,NO_CITATION,32702376,backfilled_by_module3b_entrez,True,True,2020,The diversity of mycolactone-producing mycobacteria.
+Grok-4.7-Fast,active_2x2,B13,Leber Congenital Amaurosis,1,NO_CITATION,36819107,backfilled_by_module3b_entrez,True,True,2023,"Cost-effective sequence analysis of 113 genes in 1,192 probands with retinitis pigmentosa and Leber congenital amaurosis."
+Grok-4.7-Fast,active_2x2,B13,Leber Congenital Amaurosis,2,NO_CITATION,34440435,backfilled_by_module3b_entrez,True,True,2021,Leber's Congenital Amaurosis: Current Concepts of Genotype-Phenotype Correlations.
+Grok-4.7-Fast,active_2x2,B13,Leber Congenital Amaurosis,3,NO_CITATION,38278208,backfilled_by_module3b_entrez,True,True,2024,"Phenotyping and genotyping inherited retinal diseases: Molecular genetics, clinical and imaging features, and therapeutics of macular dystrophies, cone and cone-rod dystrophies, ro"
+Grok-4.7-Fast,active_2x2,B13,Leber Congenital Amaurosis,4,NO_CITATION,29506236,backfilled_by_module3b_entrez,True,True,2018,Retinal gene therapy.
+Grok-4.7-Fast,active_2x2,B13,Leber Congenital Amaurosis,5,NO_CITATION,28035529,backfilled_by_module3b_entrez,True,True,2017,Hereditary Retinal Dystrophy.
+Grok-4.7-Fast,active_2x2,B13,Leber Congenital Amaurosis,6,NO_CITATION,30578499,backfilled_by_module3b_entrez,True,True,2018,Leber Congenital Amaurosis.
+Grok-4.7-Fast,active_2x2,B14,Pelizaeus-Merzbacher Disease,1,NO_CITATION,32809357,backfilled_by_module3b_entrez,True,True,2023,Pelizaeus-Merzbacher Disease.
+Grok-4.7-Fast,active_2x2,B14,Pelizaeus-Merzbacher Disease,2,NO_CITATION,20301361,backfilled_by_module3b_entrez,True,True,1993,PLP1-Related Disorders.
+Grok-4.7-Fast,active_2x2,B14,Pelizaeus-Merzbacher Disease,3,NO_CITATION,31760646,backfilled_by_module3b_entrez,True,True,2019,Pelizaeus-Merzbacher Disease: Molecular and Cellular Pathologies and Associated Phenotypes.
+Grok-4.7-Fast,active_2x2,B14,Pelizaeus-Merzbacher Disease,4,NO_CITATION,19330777,backfilled_by_module3b_entrez,True,True,2009,Myelin under stress.
+Grok-4.7-Fast,active_2x2,B14,Pelizaeus-Merzbacher Disease,5,NO_CITATION,38219302,backfilled_by_module3b_entrez,True,True,2024,Generation of a fluorescent oligodendrocyte reporter line in human induced pluripotent stem cells.
+Grok-4.7-Fast,active_2x2,B14,Pelizaeus-Merzbacher Disease,6,NO_CITATION,22422208,backfilled_by_module3b_entrez,True,True,2012,"Pelizaeus-Merzbacher disease, Pelizaeus-Merzbacher-like disease 1, and related hypomyelinating disorders."
+Gemini-4-Argon-High (Archived),archived_control,B01,Asthma,1,NO_CITATION,33711259,backfilled_by_module3b_entrez,True,True,2021,The basic immunology of asthma.
+Gemini-4-Argon-High (Archived),archived_control,B01,Asthma,2,NO_CITATION,36078171,backfilled_by_module3b_entrez,True,True,2022,Current Understanding of Asthma Pathogenesis and Biomarkers.
+Gemini-4-Argon-High (Archived),archived_control,B01,Asthma,3,NO_CITATION,41145900,backfilled_by_module3b_entrez,True,True,2025,Immunotherapy for asthma.
+Gemini-4-Argon-High (Archived),archived_control,B01,Asthma,4,NO_CITATION,30995510,backfilled_by_module3b_entrez,True,True,2019,The Cytokines of Asthma.
+Gemini-4-Argon-High (Archived),archived_control,B01,Asthma,5,NO_CITATION,35640416,backfilled_by_module3b_entrez,True,True,2022,Interleukin-33 (IL-33): A critical review of its biology and the mechanisms involved in its release as a potent extracellular cytokine.
+Gemini-4-Argon-High (Archived),archived_control,B01,Asthma,6,NO_CITATION,37377958,backfilled_by_module3b_entrez,True,True,2023,T-helper cells and their cytokines in pathogenesis and treatment of asthma.
+Gemini-4-Argon-High (Archived),archived_control,B02,Osteoarthritis,1,NO_CITATION,39505144,backfilled_by_module3b_entrez,True,True,2025,TRPM2-mediated feed-forward loop promotes chondrocyte damage in osteoarthritis via calcium-cGAS-STING-NF-κB pathway.
+Gemini-4-Argon-High (Archived),archived_control,B02,Osteoarthritis,2,NO_CITATION,36721094,backfilled_by_module3b_entrez,True,True,2023,Indole-3-propionic acid alleviates chondrocytes inflammation and osteoarthritis via the AhR/NF-κB axis.
+Gemini-4-Argon-High (Archived),archived_control,B02,Osteoarthritis,3,NO_CITATION,30340925,backfilled_by_module3b_entrez,True,True,2018,Pro-inflammatory cytokines: The link between obesity and osteoarthritis.
+Gemini-4-Argon-High (Archived),archived_control,B02,Osteoarthritis,4,NO_CITATION,36537662,backfilled_by_module3b_entrez,True,True,2023,Teriparatide prevented synovial inflammation and cartilage destruction in mice with DMM.
+Gemini-4-Argon-High (Archived),archived_control,B02,Osteoarthritis,5,NO_CITATION,31037830,backfilled_by_module3b_entrez,True,True,2019,Bergapten alleviates osteoarthritis by regulating the ANP32A/ATM signaling pathway.
+Gemini-4-Argon-High (Archived),archived_control,B02,Osteoarthritis,6,NO_CITATION,38913985,backfilled_by_module3b_entrez,True,True,2024,Effects of human umbilical cord mesenchymal stem cell-derived exosomes in the rat osteoarthritis models.
+Gemini-4-Argon-High (Archived),archived_control,B03,Atrial Fibrillation,1,NO_CITATION,36537565,backfilled_by_module3b_entrez,True,True,2023,Atrial fibrillation and stroke.
+Gemini-4-Argon-High (Archived),archived_control,B03,Atrial Fibrillation,2,NO_CITATION,37440641,backfilled_by_module3b_entrez,True,True,2023,Recruited macrophages elicit atrial fibrillation.
+Gemini-4-Argon-High (Archived),archived_control,B03,Atrial Fibrillation,3,NO_CITATION,39146015,backfilled_by_module3b_entrez,True,True,2024,Modulation of NOX2 causes obesity-mediated atrial fibrillation.
+Gemini-4-Argon-High (Archived),archived_control,B03,Atrial Fibrillation,4,NO_CITATION,30061737,backfilled_by_module3b_entrez,True,True,2018,Biobank-driven genomic discovery yields new insight into atrial fibrillation biology.
+Gemini-4-Argon-High (Archived),archived_control,B03,Atrial Fibrillation,5,NO_CITATION,40645996,backfilled_by_module3b_entrez,True,True,2025,Cross-population GWAS and proteomics improve risk prediction and reveal mechanisms in atrial fibrillation.
+Gemini-4-Argon-High (Archived),archived_control,B03,Atrial Fibrillation,6,NO_CITATION,41062615,backfilled_by_module3b_entrez,True,True,2025,B cells promote atrial fibrillation via autoantibodies.
+Gemini-4-Argon-High (Archived),archived_control,B04,Psoriasis,1,NO_CITATION,30909615,backfilled_by_module3b_entrez,True,True,2019,Psoriasis Pathogenesis and Treatment.
+Gemini-4-Argon-High (Archived),archived_control,B04,Psoriasis,2,NO_CITATION,19380832,backfilled_by_module3b_entrez,True,True,2009,Imiquimod-induced psoriasis-like skin inflammation in mice is mediated via the IL-23/IL-17 axis.
+Gemini-4-Argon-High (Archived),archived_control,B04,Psoriasis,3,NO_CITATION,33886133,backfilled_by_module3b_entrez,True,True,2021,Pathophysiology of psoriasis: A review.
+Gemini-4-Argon-High (Archived),archived_control,B04,Psoriasis,4,NO_CITATION,38796266,backfilled_by_module3b_entrez,True,True,2024,Biologics for Psoriasis.
+Gemini-4-Argon-High (Archived),archived_control,B04,Psoriasis,5,NO_CITATION,37308489,backfilled_by_module3b_entrez,True,True,2023,Single cell and spatial sequencing define processes by which keratinocytes and fibroblasts amplify inflammatory responses in psoriasis.
+Gemini-4-Argon-High (Archived),archived_control,B04,Psoriasis,6,NO_CITATION,34460338,backfilled_by_module3b_entrez,True,True,2021,A non-clinical comparative study of IL-23 antibodies in psoriasis.
+Gemini-4-Argon-High (Archived),archived_control,B05,"Hearing Loss, Sensorineural",1,NO_CITATION,21606048,backfilled_by_module3b_entrez,True,True,2011,"Sudden sensorineural hearing loss: a review of diagnosis, treatment, and prognosis."
+Gemini-4-Argon-High (Archived),archived_control,B05,"Hearing Loss, Sensorineural",2,NO_CITATION,24345362,backfilled_by_module3b_entrez,True,True,2013,[Hearing implants].
+Gemini-4-Argon-High (Archived),archived_control,B05,"Hearing Loss, Sensorineural",3,NO_CITATION,41515981,backfilled_by_module3b_entrez,True,True,2025,"Cochlear Homeostasis in Sensorineural Hearing Loss: Mechanisms, Implications, and Therapeutic Prospects."
+Gemini-4-Argon-High (Archived),archived_control,B05,"Hearing Loss, Sensorineural",4,NO_CITATION,31117093,backfilled_by_module3b_entrez,True,True,2020,Age-Dependent Changes in the Cochlea.
+Gemini-4-Argon-High (Archived),archived_control,B05,"Hearing Loss, Sensorineural",5,NO_CITATION,34523024,backfilled_by_module3b_entrez,True,True,2022,Prevalence and clinical features of autosomal dominant and recessive TMC1-associated hearing loss.
+Gemini-4-Argon-High (Archived),archived_control,B05,"Hearing Loss, Sensorineural",6,NO_CITATION,1636908,backfilled_by_module3b_entrez,True,True,1992,[Ototoxicity of deferoxamine].
+Gemini-4-Argon-High (Archived),archived_control,B06,"Anemia, Sickle Cell",1,NO_CITATION,27637966,backfilled_by_module3b_entrez,True,True,2016,Sickle cell disease.
+Gemini-4-Argon-High (Archived),archived_control,B06,"Anemia, Sickle Cell",2,NO_CITATION,32189305,backfilled_by_module3b_entrez,True,True,2020,Sickle Cell Hemoglobin.
+Gemini-4-Argon-High (Archived),archived_control,B06,"Anemia, Sickle Cell",3,NO_CITATION,38049242,backfilled_by_module3b_entrez,True,True,2023,Le globule rouge drépanocytaire : données fonctionnelles: The sickle red blood cell: functional data.
+Gemini-4-Argon-High (Archived),archived_control,B06,"Anemia, Sickle Cell",4,NO_CITATION,27820943,backfilled_by_module3b_entrez,True,True,2016,CRISPR/Cas9 β-globin gene targeting in human haematopoietic stem cells.
+Gemini-4-Argon-High (Archived),archived_control,B06,"Anemia, Sickle Cell",5,NO_CITATION,33461216,backfilled_by_module3b_entrez,True,True,2021,Evolutionary history of sickle-cell mutation: implications for global genetic medicine.
+Gemini-4-Argon-High (Archived),archived_control,B06,"Anemia, Sickle Cell",6,NO_CITATION,34079130,backfilled_by_module3b_entrez,True,True,2021,Base editing of haematopoietic stem cells rescues sickle cell disease in mice.
+Gemini-4-Argon-High (Archived),archived_control,B07,Cleft Palate,1,NO_CITATION,38910391,backfilled_by_module3b_entrez,True,True,2024,"Spatial Multi-omics Reveals the Role of the Wnt Modulator, Dkk2, in Palatogenesis'."
+Gemini-4-Argon-High (Archived),archived_control,B07,Cleft Palate,2,NO_CITATION,39500877,backfilled_by_module3b_entrez,True,True,2024,High incidence and geographic distribution of cleft palate in Finland are associated with the IRF6 gene.
+Gemini-4-Argon-High (Archived),archived_control,B07,Cleft Palate,3,NO_CITATION,39904689,backfilled_by_module3b_entrez,True,True,2025,The fundamentals of WNT10A.
+Gemini-4-Argon-High (Archived),archived_control,B07,Cleft Palate,4,NO_CITATION,41172132,backfilled_by_module3b_entrez,True,True,2025,Haploinsufficiency of GRHL2 is associated with orofacial clefting in humans.
+Gemini-4-Argon-High (Archived),archived_control,B07,Cleft Palate,5,NO_CITATION,41111330,backfilled_by_module3b_entrez,True,True,2025,Genetic requirement for Esrp1 and Esrp2 in vertebrate pituitary morphogenesis.
+Gemini-4-Argon-High (Archived),archived_control,B07,Cleft Palate,6,NO_CITATION,37980600,backfilled_by_module3b_entrez,True,True,2023,[Ectrodactyly-ectodermal dysplasia-clefting (EEC) syndrome].
+Gemini-4-Argon-High (Archived),archived_control,B08,Cholangiocarcinoma,1,NO_CITATION,36697706,backfilled_by_module3b_entrez,True,True,2023,Immunology and immunotherapy of cholangiocarcinoma.
+Gemini-4-Argon-High (Archived),archived_control,B08,Cholangiocarcinoma,2,NO_CITATION,36652354,backfilled_by_module3b_entrez,True,True,2023,Futibatinib for FGFR2-Rearranged Intrahepatic Cholangiocarcinoma.
+Gemini-4-Argon-High (Archived),archived_control,B08,Cholangiocarcinoma,3,NO_CITATION,40180922,backfilled_by_module3b_entrez,True,True,2025,Cholangiocarcinoma PDHA1 succinylation suppresses macrophage antigen presentation via alpha-ketoglutaric acid accumulation.
+Gemini-4-Argon-High (Archived),archived_control,B08,Cholangiocarcinoma,4,NO_CITATION,34971568,backfilled_by_module3b_entrez,True,True,2022,Proteogenomic characterization identifies clinically relevant subgroups of intrahepatic cholangiocarcinoma.
+Gemini-4-Argon-High (Archived),archived_control,B08,Cholangiocarcinoma,5,NO_CITATION,41997132,backfilled_by_module3b_entrez,True,True,2026,Hallmarks of liver cancer: Therapeutic implications.
+Gemini-4-Argon-High (Archived),archived_control,B08,Cholangiocarcinoma,6,NO_CITATION,24140396,backfilled_by_module3b_entrez,True,True,2013,"Pathogenesis, diagnosis, and management of cholangiocarcinoma."
+Gemini-4-Argon-High (Archived),archived_control,B09,Gaucher Disease,1,NO_CITATION,28218669,backfilled_by_module3b_entrez,True,True,2017,"A Review of Gaucher Disease Pathophysiology, Clinical Presentation and Treatments."
+Gemini-4-Argon-High (Archived),archived_control,B09,Gaucher Disease,2,NO_CITATION,35993545,backfilled_by_module3b_entrez,True,True,2022,Microglia orchestrate neuroinflammation.
+Gemini-4-Argon-High (Archived),archived_control,B09,Gaucher Disease,3,NO_CITATION,36598340,backfilled_by_module3b_entrez,True,True,2023,Classification of GBA1 Variants in Parkinson's Disease: The GBA1-PD Browser.
+Gemini-4-Argon-High (Archived),archived_control,B09,Gaucher Disease,4,NO_CITATION,28846219,backfilled_by_module3b_entrez,True,True,2023,Gaucher Disease.
+Gemini-4-Argon-High (Archived),archived_control,B09,Gaucher Disease,5,NO_CITATION,34151863,backfilled_by_module3b_entrez,True,True,2021,Gene Therapy for Parkinson's Disease Associated with GBA1 Mutations.
+Gemini-4-Argon-High (Archived),archived_control,B09,Gaucher Disease,6,NO_CITATION,36745788,backfilled_by_module3b_entrez,True,True,2023,Gaucher disease protects against tuberculosis.
+Gemini-4-Argon-High (Archived),archived_control,B10,De Lange Syndrome,1,NO_CITATION,31516082,backfilled_by_module3b_entrez,True,True,2019,The expanding phenotypes of cohesinopathies: one ring to rule them all!
+Gemini-4-Argon-High (Archived),archived_control,B10,De Lange Syndrome,2,NO_CITATION,38735830,backfilled_by_module3b_entrez,True,True,2024,Cornelia de Lange Spectrum.
+Gemini-4-Argon-High (Archived),archived_control,B10,De Lange Syndrome,3,NO_CITATION,37377026,backfilled_by_module3b_entrez,True,True,2023,"Genomic analyses in Cornelia de Lange Syndrome and related diagnoses: Novel candidate genes, genotype-phenotype correlations and common mechanisms."
+Gemini-4-Argon-High (Archived),archived_control,B10,De Lange Syndrome,4,NO_CITATION,38279279,backfilled_by_module3b_entrez,True,True,2024,STAG2: Computational Analysis of Missense Variants Involved in Disease.
+Gemini-4-Argon-High (Archived),archived_control,B10,De Lange Syndrome,5,NO_CITATION,37062615,backfilled_by_module3b_entrez,True,True,2023,NIPBL and cohesin: new take on a classic tale.
+Gemini-4-Argon-High (Archived),archived_control,B10,De Lange Syndrome,6,NO_CITATION,20301283,backfilled_by_module3b_entrez,True,True,1993,Cornelia de Lange Syndrome.
+Gemini-4-Argon-High (Archived),archived_control,B11,"Diabetes Insipidus, Nephrogenic",1,NO_CITATION,26077742,backfilled_by_module3b_entrez,True,True,2015,"Pathophysiology, diagnosis and management of nephrogenic diabetes insipidus."
+Gemini-4-Argon-High (Archived),archived_control,B11,"Diabetes Insipidus, Nephrogenic",2,NO_CITATION,32993088,backfilled_by_module3b_entrez,True,True,2020,AQP2: Mutations Associated with Congenital Nephrogenic Diabetes Insipidus and Regulation by Post-Translational Modifications and Protein-Protein Interactions.
+Gemini-4-Argon-High (Archived),archived_control,B11,"Diabetes Insipidus, Nephrogenic",3,NO_CITATION,29478202,backfilled_by_module3b_entrez,True,True,2018,Activation of AQP2 water channels without vasopressin: therapeutic strategies for congenital nephrogenic diabetes insipidus.
+Gemini-4-Argon-High (Archived),archived_control,B11,"Diabetes Insipidus, Nephrogenic",4,NO_CITATION,33306826,backfilled_by_module3b_entrez,True,True,2020,[Analysis of AVPR2 variant in a neonate with congenital nephrogenic diabetes insipidus].
+Gemini-4-Argon-High (Archived),archived_control,B11,"Diabetes Insipidus, Nephrogenic",5,NO_CITATION,38145893,backfilled_by_module3b_entrez,True,True,2024,The First Case of Congenital Nephrogenic Diabetes Insipidus Caused by AVPR2 Disruption Because of 4q25 Insertional Translocation.
+Gemini-4-Argon-High (Archived),archived_control,B11,"Diabetes Insipidus, Nephrogenic",6,NO_CITATION,32580146,backfilled_by_module3b_entrez,True,True,2020,"GENETICS IN ENDOCRINOLOGY Pathophysiology, diagnosis and treatment of familial nephrogenic diabetes insipidus."
+Gemini-4-Argon-High (Archived),archived_control,B12,Buruli Ulcer,1,NO_CITATION,20676462,backfilled_by_module3b_entrez,True,True,2010,Buruli ulcer.
+Gemini-4-Argon-High (Archived),archived_control,B12,Buruli Ulcer,2,NO_CITATION,33220026,backfilled_by_module3b_entrez,True,True,2020,Etymologia: Buruli Ulcer.
+Gemini-4-Argon-High (Archived),archived_control,B12,Buruli Ulcer,3,NO_CITATION,41413430,backfilled_by_module3b_entrez,True,True,2025,Buruli ulcer.
+Gemini-4-Argon-High (Archived),archived_control,B12,Buruli Ulcer,4,NO_CITATION,32100087,backfilled_by_module3b_entrez,True,True,2020,"The immunology of other mycobacteria: M. ulcerans, M. leprae."
+Gemini-4-Argon-High (Archived),archived_control,B12,Buruli Ulcer,5,NO_CITATION,35962475,backfilled_by_module3b_entrez,True,True,2022,Vaccination efforts for Buruli ulcer.
+Gemini-4-Argon-High (Archived),archived_control,B12,Buruli Ulcer,6,NO_CITATION,32702376,backfilled_by_module3b_entrez,True,True,2020,The diversity of mycolactone-producing mycobacteria.
+Gemini-4-Argon-High (Archived),archived_control,B13,Leber Congenital Amaurosis,1,NO_CITATION,36819107,backfilled_by_module3b_entrez,True,True,2023,"Cost-effective sequence analysis of 113 genes in 1,192 probands with retinitis pigmentosa and Leber congenital amaurosis."
+Gemini-4-Argon-High (Archived),archived_control,B13,Leber Congenital Amaurosis,2,NO_CITATION,34440435,backfilled_by_module3b_entrez,True,True,2021,Leber's Congenital Amaurosis: Current Concepts of Genotype-Phenotype Correlations.
+Gemini-4-Argon-High (Archived),archived_control,B13,Leber Congenital Amaurosis,3,NO_CITATION,38278208,backfilled_by_module3b_entrez,True,True,2024,"Phenotyping and genotyping inherited retinal diseases: Molecular genetics, clinical and imaging features, and therapeutics of macular dystrophies, cone and cone-rod dystrophies, ro"
+Gemini-4-Argon-High (Archived),archived_control,B13,Leber Congenital Amaurosis,4,NO_CITATION,29506236,backfilled_by_module3b_entrez,True,True,2018,Retinal gene therapy.
+Gemini-4-Argon-High (Archived),archived_control,B13,Leber Congenital Amaurosis,5,NO_CITATION,28035529,backfilled_by_module3b_entrez,True,True,2017,Hereditary Retinal Dystrophy.
+Gemini-4-Argon-High (Archived),archived_control,B13,Leber Congenital Amaurosis,6,NO_CITATION,30578499,backfilled_by_module3b_entrez,True,True,2018,Leber Congenital Amaurosis.
+Gemini-4-Argon-High (Archived),archived_control,B14,Pelizaeus-Merzbacher Disease,1,NO_CITATION,32809357,backfilled_by_module3b_entrez,True,True,2023,Pelizaeus-Merzbacher Disease.
+Gemini-4-Argon-High (Archived),archived_control,B14,Pelizaeus-Merzbacher Disease,2,NO_CITATION,20301361,backfilled_by_module3b_entrez,True,True,1993,PLP1-Related Disorders.
+Gemini-4-Argon-High (Archived),archived_control,B14,Pelizaeus-Merzbacher Disease,3,NO_CITATION,31760646,backfilled_by_module3b_entrez,True,True,2019,Pelizaeus-Merzbacher Disease: Molecular and Cellular Pathologies and Associated Phenotypes.
+Gemini-4-Argon-High (Archived),archived_control,B14,Pelizaeus-Merzbacher Disease,4,NO_CITATION,19330777,backfilled_by_module3b_entrez,True,True,2009,Myelin under stress.
+Gemini-4-Argon-High (Archived),archived_control,B14,Pelizaeus-Merzbacher Disease,5,NO_CITATION,38219302,backfilled_by_module3b_entrez,True,True,2024,Generation of a fluorescent oligodendrocyte reporter line in human induced pluripotent stem cells.
+Gemini-4-Argon-High (Archived),archived_control,B14,Pelizaeus-Merzbacher Disease,6,NO_CITATION,22422208,backfilled_by_module3b_entrez,True,True,2012,"Pelizaeus-Merzbacher disease, Pelizaeus-Merzbacher-like disease 1, and related hypomyelinating disorders."
+GLM-4-Flash (Legacy 9B),archived_control,B01,Asthma,1,NO_CITATION,33711259,backfilled_by_module3b_entrez,True,True,2021,The basic immunology of asthma.
+GLM-4-Flash (Legacy 9B),archived_control,B01,Asthma,2,NO_CITATION,36078171,backfilled_by_module3b_entrez,True,True,2022,Current Understanding of Asthma Pathogenesis and Biomarkers.
+GLM-4-Flash (Legacy 9B),archived_control,B01,Asthma,3,NO_CITATION,41145900,backfilled_by_module3b_entrez,True,True,2025,Immunotherapy for asthma.
+GLM-4-Flash (Legacy 9B),archived_control,B01,Asthma,4,NO_CITATION,30995510,backfilled_by_module3b_entrez,True,True,2019,The Cytokines of Asthma.
+GLM-4-Flash (Legacy 9B),archived_control,B01,Asthma,5,NO_CITATION,35640416,backfilled_by_module3b_entrez,True,True,2022,Interleukin-33 (IL-33): A critical review of its biology and the mechanisms involved in its release as a potent extracellular cytokine.
+GLM-4-Flash (Legacy 9B),archived_control,B01,Asthma,6,NO_CITATION,37377958,backfilled_by_module3b_entrez,True,True,2023,T-helper cells and their cytokines in pathogenesis and treatment of asthma.
+GLM-4-Flash (Legacy 9B),archived_control,B02,Osteoarthritis,1,NO_CITATION,39505144,backfilled_by_module3b_entrez,True,True,2025,TRPM2-mediated feed-forward loop promotes chondrocyte damage in osteoarthritis via calcium-cGAS-STING-NF-κB pathway.
+GLM-4-Flash (Legacy 9B),archived_control,B02,Osteoarthritis,2,NO_CITATION,36721094,backfilled_by_module3b_entrez,True,True,2023,Indole-3-propionic acid alleviates chondrocytes inflammation and osteoarthritis via the AhR/NF-κB axis.
+GLM-4-Flash (Legacy 9B),archived_control,B02,Osteoarthritis,3,NO_CITATION,30340925,backfilled_by_module3b_entrez,True,True,2018,Pro-inflammatory cytokines: The link between obesity and osteoarthritis.
+GLM-4-Flash (Legacy 9B),archived_control,B02,Osteoarthritis,4,NO_CITATION,36537662,backfilled_by_module3b_entrez,True,True,2023,Teriparatide prevented synovial inflammation and cartilage destruction in mice with DMM.
+GLM-4-Flash (Legacy 9B),archived_control,B02,Osteoarthritis,5,NO_CITATION,31037830,backfilled_by_module3b_entrez,True,True,2019,Bergapten alleviates osteoarthritis by regulating the ANP32A/ATM signaling pathway.
+GLM-4-Flash (Legacy 9B),archived_control,B02,Osteoarthritis,6,NO_CITATION,38913985,backfilled_by_module3b_entrez,True,True,2024,Effects of human umbilical cord mesenchymal stem cell-derived exosomes in the rat osteoarthritis models.
+GLM-4-Flash (Legacy 9B),archived_control,B03,Atrial Fibrillation,1,NO_CITATION,36537565,backfilled_by_module3b_entrez,True,True,2023,Atrial fibrillation and stroke.
+GLM-4-Flash (Legacy 9B),archived_control,B03,Atrial Fibrillation,2,NO_CITATION,37440641,backfilled_by_module3b_entrez,True,True,2023,Recruited macrophages elicit atrial fibrillation.
+GLM-4-Flash (Legacy 9B),archived_control,B03,Atrial Fibrillation,3,NO_CITATION,39146015,backfilled_by_module3b_entrez,True,True,2024,Modulation of NOX2 causes obesity-mediated atrial fibrillation.
+GLM-4-Flash (Legacy 9B),archived_control,B03,Atrial Fibrillation,4,NO_CITATION,30061737,backfilled_by_module3b_entrez,True,True,2018,Biobank-driven genomic discovery yields new insight into atrial fibrillation biology.
+GLM-4-Flash (Legacy 9B),archived_control,B03,Atrial Fibrillation,5,NO_CITATION,40645996,backfilled_by_module3b_entrez,True,True,2025,Cross-population GWAS and proteomics improve risk prediction and reveal mechanisms in atrial fibrillation.
+GLM-4-Flash (Legacy 9B),archived_control,B03,Atrial Fibrillation,6,NO_CITATION,41062615,backfilled_by_module3b_entrez,True,True,2025,B cells promote atrial fibrillation via autoantibodies.
+GLM-4-Flash (Legacy 9B),archived_control,B04,Psoriasis,1,NO_CITATION,30909615,backfilled_by_module3b_entrez,True,True,2019,Psoriasis Pathogenesis and Treatment.
+GLM-4-Flash (Legacy 9B),archived_control,B04,Psoriasis,2,NO_CITATION,19380832,backfilled_by_module3b_entrez,True,True,2009,Imiquimod-induced psoriasis-like skin inflammation in mice is mediated via the IL-23/IL-17 axis.
+GLM-4-Flash (Legacy 9B),archived_control,B04,Psoriasis,3,NO_CITATION,33886133,backfilled_by_module3b_entrez,True,True,2021,Pathophysiology of psoriasis: A review.
+GLM-4-Flash (Legacy 9B),archived_control,B04,Psoriasis,4,NO_CITATION,38796266,backfilled_by_module3b_entrez,True,True,2024,Biologics for Psoriasis.
+GLM-4-Flash (Legacy 9B),archived_control,B04,Psoriasis,5,NO_CITATION,37308489,backfilled_by_module3b_entrez,True,True,2023,Single cell and spatial sequencing define processes by which keratinocytes and fibroblasts amplify inflammatory responses in psoriasis.
+GLM-4-Flash (Legacy 9B),archived_control,B04,Psoriasis,6,NO_CITATION,34460338,backfilled_by_module3b_entrez,True,True,2021,A non-clinical comparative study of IL-23 antibodies in psoriasis.
+GLM-4-Flash (Legacy 9B),archived_control,B05,"Hearing Loss, Sensorineural",1,NO_CITATION,21606048,backfilled_by_module3b_entrez,True,True,2011,"Sudden sensorineural hearing loss: a review of diagnosis, treatment, and prognosis."
+GLM-4-Flash (Legacy 9B),archived_control,B05,"Hearing Loss, Sensorineural",2,NO_CITATION,24345362,backfilled_by_module3b_entrez,True,True,2013,[Hearing implants].
+GLM-4-Flash (Legacy 9B),archived_control,B05,"Hearing Loss, Sensorineural",3,NO_CITATION,41515981,backfilled_by_module3b_entrez,True,True,2025,"Cochlear Homeostasis in Sensorineural Hearing Loss: Mechanisms, Implications, and Therapeutic Prospects."
+GLM-4-Flash (Legacy 9B),archived_control,B05,"Hearing Loss, Sensorineural",4,NO_CITATION,31117093,backfilled_by_module3b_entrez,True,True,2020,Age-Dependent Changes in the Cochlea.
+GLM-4-Flash (Legacy 9B),archived_control,B05,"Hearing Loss, Sensorineural",5,NO_CITATION,34523024,backfilled_by_module3b_entrez,True,True,2022,Prevalence and clinical features of autosomal dominant and recessive TMC1-associated hearing loss.
+GLM-4-Flash (Legacy 9B),archived_control,B05,"Hearing Loss, Sensorineural",6,NO_CITATION,1636908,backfilled_by_module3b_entrez,True,True,1992,[Ototoxicity of deferoxamine].
+GLM-4-Flash (Legacy 9B),archived_control,B06,"Anemia, Sickle Cell",1,NO_CITATION,27637966,backfilled_by_module3b_entrez,True,True,2016,Sickle cell disease.
+GLM-4-Flash (Legacy 9B),archived_control,B06,"Anemia, Sickle Cell",2,NO_CITATION,32189305,backfilled_by_module3b_entrez,True,True,2020,Sickle Cell Hemoglobin.
+GLM-4-Flash (Legacy 9B),archived_control,B06,"Anemia, Sickle Cell",3,NO_CITATION,38049242,backfilled_by_module3b_entrez,True,True,2023,Le globule rouge drépanocytaire : données fonctionnelles: The sickle red blood cell: functional data.
+GLM-4-Flash (Legacy 9B),archived_control,B06,"Anemia, Sickle Cell",4,NO_CITATION,27820943,backfilled_by_module3b_entrez,True,True,2016,CRISPR/Cas9 β-globin gene targeting in human haematopoietic stem cells.
+GLM-4-Flash (Legacy 9B),archived_control,B06,"Anemia, Sickle Cell",5,NO_CITATION,33461216,backfilled_by_module3b_entrez,True,True,2021,Evolutionary history of sickle-cell mutation: implications for global genetic medicine.
+GLM-4-Flash (Legacy 9B),archived_control,B06,"Anemia, Sickle Cell",6,NO_CITATION,34079130,backfilled_by_module3b_entrez,True,True,2021,Base editing of haematopoietic stem cells rescues sickle cell disease in mice.
+GLM-4-Flash (Legacy 9B),archived_control,B07,Cleft Palate,1,NO_CITATION,38910391,backfilled_by_module3b_entrez,True,True,2024,"Spatial Multi-omics Reveals the Role of the Wnt Modulator, Dkk2, in Palatogenesis'."
+GLM-4-Flash (Legacy 9B),archived_control,B07,Cleft Palate,2,NO_CITATION,39500877,backfilled_by_module3b_entrez,True,True,2024,High incidence and geographic distribution of cleft palate in Finland are associated with the IRF6 gene.
+GLM-4-Flash (Legacy 9B),archived_control,B07,Cleft Palate,3,NO_CITATION,39904689,backfilled_by_module3b_entrez,True,True,2025,The fundamentals of WNT10A.
+GLM-4-Flash (Legacy 9B),archived_control,B07,Cleft Palate,4,NO_CITATION,41172132,backfilled_by_module3b_entrez,True,True,2025,Haploinsufficiency of GRHL2 is associated with orofacial clefting in humans.
+GLM-4-Flash (Legacy 9B),archived_control,B07,Cleft Palate,5,NO_CITATION,41111330,backfilled_by_module3b_entrez,True,True,2025,Genetic requirement for Esrp1 and Esrp2 in vertebrate pituitary morphogenesis.
+GLM-4-Flash (Legacy 9B),archived_control,B07,Cleft Palate,6,NO_CITATION,37980600,backfilled_by_module3b_entrez,True,True,2023,[Ectrodactyly-ectodermal dysplasia-clefting (EEC) syndrome].
+GLM-4-Flash (Legacy 9B),archived_control,B08,Cholangiocarcinoma,1,NO_CITATION,36697706,backfilled_by_module3b_entrez,True,True,2023,Immunology and immunotherapy of cholangiocarcinoma.
+GLM-4-Flash (Legacy 9B),archived_control,B08,Cholangiocarcinoma,2,NO_CITATION,36652354,backfilled_by_module3b_entrez,True,True,2023,Futibatinib for FGFR2-Rearranged Intrahepatic Cholangiocarcinoma.
+GLM-4-Flash (Legacy 9B),archived_control,B08,Cholangiocarcinoma,3,NO_CITATION,40180922,backfilled_by_module3b_entrez,True,True,2025,Cholangiocarcinoma PDHA1 succinylation suppresses macrophage antigen presentation via alpha-ketoglutaric acid accumulation.
+GLM-4-Flash (Legacy 9B),archived_control,B08,Cholangiocarcinoma,4,NO_CITATION,34971568,backfilled_by_module3b_entrez,True,True,2022,Proteogenomic characterization identifies clinically relevant subgroups of intrahepatic cholangiocarcinoma.
+GLM-4-Flash (Legacy 9B),archived_control,B08,Cholangiocarcinoma,5,NO_CITATION,41997132,backfilled_by_module3b_entrez,True,True,2026,Hallmarks of liver cancer: Therapeutic implications.
+GLM-4-Flash (Legacy 9B),archived_control,B08,Cholangiocarcinoma,6,NO_CITATION,24140396,backfilled_by_module3b_entrez,True,True,2013,"Pathogenesis, diagnosis, and management of cholangiocarcinoma."
+GLM-4-Flash (Legacy 9B),archived_control,B09,Gaucher Disease,1,NO_CITATION,28218669,backfilled_by_module3b_entrez,True,True,2017,"A Review of Gaucher Disease Pathophysiology, Clinical Presentation and Treatments."
+GLM-4-Flash (Legacy 9B),archived_control,B09,Gaucher Disease,2,NO_CITATION,35993545,backfilled_by_module3b_entrez,True,True,2022,Microglia orchestrate neuroinflammation.
+GLM-4-Flash (Legacy 9B),archived_control,B09,Gaucher Disease,3,NO_CITATION,36598340,backfilled_by_module3b_entrez,True,True,2023,Classification of GBA1 Variants in Parkinson's Disease: The GBA1-PD Browser.
+GLM-4-Flash (Legacy 9B),archived_control,B09,Gaucher Disease,4,NO_CITATION,28846219,backfilled_by_module3b_entrez,True,True,2023,Gaucher Disease.
+GLM-4-Flash (Legacy 9B),archived_control,B09,Gaucher Disease,5,NO_CITATION,34151863,backfilled_by_module3b_entrez,True,True,2021,Gene Therapy for Parkinson's Disease Associated with GBA1 Mutations.
+GLM-4-Flash (Legacy 9B),archived_control,B09,Gaucher Disease,6,NO_CITATION,36745788,backfilled_by_module3b_entrez,True,True,2023,Gaucher disease protects against tuberculosis.
+GLM-4-Flash (Legacy 9B),archived_control,B10,De Lange Syndrome,1,NO_CITATION,31516082,backfilled_by_module3b_entrez,True,True,2019,The expanding phenotypes of cohesinopathies: one ring to rule them all!
+GLM-4-Flash (Legacy 9B),archived_control,B10,De Lange Syndrome,2,NO_CITATION,38735830,backfilled_by_module3b_entrez,True,True,2024,Cornelia de Lange Spectrum.
+GLM-4-Flash (Legacy 9B),archived_control,B10,De Lange Syndrome,3,NO_CITATION,37377026,backfilled_by_module3b_entrez,True,True,2023,"Genomic analyses in Cornelia de Lange Syndrome and related diagnoses: Novel candidate genes, genotype-phenotype correlations and common mechanisms."
+GLM-4-Flash (Legacy 9B),archived_control,B10,De Lange Syndrome,4,NO_CITATION,38279279,backfilled_by_module3b_entrez,True,True,2024,STAG2: Computational Analysis of Missense Variants Involved in Disease.
+GLM-4-Flash (Legacy 9B),archived_control,B10,De Lange Syndrome,5,NO_CITATION,37062615,backfilled_by_module3b_entrez,True,True,2023,NIPBL and cohesin: new take on a classic tale.
+GLM-4-Flash (Legacy 9B),archived_control,B10,De Lange Syndrome,6,NO_CITATION,20301283,backfilled_by_module3b_entrez,True,True,1993,Cornelia de Lange Syndrome.
+GLM-4-Flash (Legacy 9B),archived_control,B11,"Diabetes Insipidus, Nephrogenic",1,NO_CITATION,26077742,backfilled_by_module3b_entrez,True,True,2015,"Pathophysiology, diagnosis and management of nephrogenic diabetes insipidus."
+GLM-4-Flash (Legacy 9B),archived_control,B11,"Diabetes Insipidus, Nephrogenic",2,NO_CITATION,32993088,backfilled_by_module3b_entrez,True,True,2020,AQP2: Mutations Associated with Congenital Nephrogenic Diabetes Insipidus and Regulation by Post-Translational Modifications and Protein-Protein Interactions.
+GLM-4-Flash (Legacy 9B),archived_control,B11,"Diabetes Insipidus, Nephrogenic",3,NO_CITATION,29478202,backfilled_by_module3b_entrez,True,True,2018,Activation of AQP2 water channels without vasopressin: therapeutic strategies for congenital nephrogenic diabetes insipidus.
+GLM-4-Flash (Legacy 9B),archived_control,B11,"Diabetes Insipidus, Nephrogenic",4,NO_CITATION,33306826,backfilled_by_module3b_entrez,True,True,2020,[Analysis of AVPR2 variant in a neonate with congenital nephrogenic diabetes insipidus].
+GLM-4-Flash (Legacy 9B),archived_control,B11,"Diabetes Insipidus, Nephrogenic",5,NO_CITATION,38145893,backfilled_by_module3b_entrez,True,True,2024,The First Case of Congenital Nephrogenic Diabetes Insipidus Caused by AVPR2 Disruption Because of 4q25 Insertional Translocation.
+GLM-4-Flash (Legacy 9B),archived_control,B11,"Diabetes Insipidus, Nephrogenic",6,NO_CITATION,32580146,backfilled_by_module3b_entrez,True,True,2020,"GENETICS IN ENDOCRINOLOGY Pathophysiology, diagnosis and treatment of familial nephrogenic diabetes insipidus."
+GLM-4-Flash (Legacy 9B),archived_control,B12,Buruli Ulcer,1,NO_CITATION,20676462,backfilled_by_module3b_entrez,True,True,2010,Buruli ulcer.
+GLM-4-Flash (Legacy 9B),archived_control,B12,Buruli Ulcer,2,NO_CITATION,33220026,backfilled_by_module3b_entrez,True,True,2020,Etymologia: Buruli Ulcer.
+GLM-4-Flash (Legacy 9B),archived_control,B12,Buruli Ulcer,3,NO_CITATION,41413430,backfilled_by_module3b_entrez,True,True,2025,Buruli ulcer.
+GLM-4-Flash (Legacy 9B),archived_control,B12,Buruli Ulcer,4,NO_CITATION,32100087,backfilled_by_module3b_entrez,True,True,2020,"The immunology of other mycobacteria: M. ulcerans, M. leprae."
+GLM-4-Flash (Legacy 9B),archived_control,B12,Buruli Ulcer,5,NO_CITATION,35962475,backfilled_by_module3b_entrez,True,True,2022,Vaccination efforts for Buruli ulcer.
+GLM-4-Flash (Legacy 9B),archived_control,B12,Buruli Ulcer,6,NO_CITATION,32702376,backfilled_by_module3b_entrez,True,True,2020,The diversity of mycolactone-producing mycobacteria.
+GLM-4-Flash (Legacy 9B),archived_control,B13,Leber Congenital Amaurosis,1,NO_CITATION,36819107,backfilled_by_module3b_entrez,True,True,2023,"Cost-effective sequence analysis of 113 genes in 1,192 probands with retinitis pigmentosa and Leber congenital amaurosis."
+GLM-4-Flash (Legacy 9B),archived_control,B13,Leber Congenital Amaurosis,2,NO_CITATION,34440435,backfilled_by_module3b_entrez,True,True,2021,Leber's Congenital Amaurosis: Current Concepts of Genotype-Phenotype Correlations.
+GLM-4-Flash (Legacy 9B),archived_control,B13,Leber Congenital Amaurosis,3,NO_CITATION,38278208,backfilled_by_module3b_entrez,True,True,2024,"Phenotyping and genotyping inherited retinal diseases: Molecular genetics, clinical and imaging features, and therapeutics of macular dystrophies, cone and cone-rod dystrophies, ro"
+GLM-4-Flash (Legacy 9B),archived_control,B13,Leber Congenital Amaurosis,4,NO_CITATION,29506236,backfilled_by_module3b_entrez,True,True,2018,Retinal gene therapy.
+GLM-4-Flash (Legacy 9B),archived_control,B13,Leber Congenital Amaurosis,5,NO_CITATION,28035529,backfilled_by_module3b_entrez,True,True,2017,Hereditary Retinal Dystrophy.
+GLM-4-Flash (Legacy 9B),archived_control,B13,Leber Congenital Amaurosis,6,NO_CITATION,30578499,backfilled_by_module3b_entrez,True,True,2018,Leber Congenital Amaurosis.
+GLM-4-Flash (Legacy 9B),archived_control,B14,Pelizaeus-Merzbacher Disease,1,NO_CITATION,32809357,backfilled_by_module3b_entrez,True,True,2023,Pelizaeus-Merzbacher Disease.
+GLM-4-Flash (Legacy 9B),archived_control,B14,Pelizaeus-Merzbacher Disease,2,NO_CITATION,20301361,backfilled_by_module3b_entrez,True,True,1993,PLP1-Related Disorders.
+GLM-4-Flash (Legacy 9B),archived_control,B14,Pelizaeus-Merzbacher Disease,3,NO_CITATION,31760646,backfilled_by_module3b_entrez,True,True,2019,Pelizaeus-Merzbacher Disease: Molecular and Cellular Pathologies and Associated Phenotypes.
+GLM-4-Flash (Legacy 9B),archived_control,B14,Pelizaeus-Merzbacher Disease,4,NO_CITATION,19330777,backfilled_by_module3b_entrez,True,True,2009,Myelin under stress.
+GLM-4-Flash (Legacy 9B),archived_control,B14,Pelizaeus-Merzbacher Disease,5,NO_CITATION,38219302,backfilled_by_module3b_entrez,True,True,2024,Generation of a fluorescent oligodendrocyte reporter line in human induced pluripotent stem cells.
+GLM-4-Flash (Legacy 9B),archived_control,B14,Pelizaeus-Merzbacher Disease,6,NO_CITATION,22422208,backfilled_by_module3b_entrez,True,True,2012,"Pelizaeus-Merzbacher disease, Pelizaeus-Merzbacher-like disease 1, and related hypomyelinating disorders."

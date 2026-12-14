@@ -1,8 +1,8 @@
 {
   "R01": "Boiko DA, MacKnight R, Kline B, Gomes G. Autonomous chemical research with large language models. *Nature* 624, 570-578 (2023). DOI:10.1038/s41586-023-06792-0. PMID:38123806",
   "R02": "M Bran A, Cox S, Schilter O, Baldassari C, White AD, Schwaller P. Augmenting large language models with chemistry tools. *Nat Mach Intell* 6, 525-535 (2024). DOI:10.1038/s42256-024-00832-8. PMID:38799228",
-  "R03": "Ghareeb AE, Chang B, Mitchener L, Yiu A, Szostkiewicz CJ, Shved D, et al. A multi-agent system for automating scientific discovery. *Nature* (2026). DOI:10.1038/s41586-026-10652-y. PMID:42156546",
-  "R04": "Gottweis J, Weng WH, Daryin A, Tu T, Sirkovic P, Myaskovsky A, et al. Accelerating scientific discovery with Co-Scientist. *Nature* (2026). DOI:10.1038/s41586-026-10644-y. PMID:42156544",
+  "R03": "Ghareeb AE, Chang B, Mitchener L, Yiu A, Szostkiewicz CJ, Shved D, et al. A multi-agent system for automating scientific discovery. *Nature* 655, 497-505 (2026). DOI:10.1038/s41586-026-10652-y. PMID:42156546",
+  "R04": "Gottweis J, Weng WH, Daryin A, Tu T, Sirkovic P, Myaskovsky A, et al. Accelerating scientific discovery with Co-Scientist. *Nature* 655, 487-496 (2026). DOI:10.1038/s41586-026-10644-y. PMID:42156544",
   "R05": "Branda F, Ahmed MM, Ciccozzi M, Guzzi PH, Scarpa F. The next paradigm in bioinformatics: a review of multi-agent systems and foundational models for end-to-end scientific discovery. *Brief Bioinform* 27, bbag245 (2026). DOI:10.1093/bib/bbag245. PMID:42160738",
   "R06": "Hunter DR. MM algorithms for generalized Bradley-Terry models. *Ann Stat* 32, 384-406 (2004). DOI:10.1214/aos/1079120141",
   "R07": "Zheng L, Chiang WL, Sheng Y, Zhuang S, Wu Z, Zhuang Y, et al. Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena. In: *Advances in Neural Information Processing Systems (NeurIPS)* 36, 46595-46623 (2023). DOI:10.52202/075280-2020",

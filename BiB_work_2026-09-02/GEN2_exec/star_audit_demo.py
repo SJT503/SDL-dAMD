@@ -73,7 +73,7 @@ def fit_order_adjusted_btl_demo(a_arr, b_arr, y_arr, n_items=30, l2_reg=0.01):
     return gamma_hat, theta_hat, ranking
 
 
-def compute_ece(probs, y_true, n_bins=5):
+def compute_ece(probs, y_true, n_bins=10):
     probs = np.clip(np.asarray(probs, dtype=float), 1e-6, 1.0 - 1e-6)
     y_true = np.asarray(y_true, dtype=float)
     bins = np.linspace(0.0, 1.0, n_bins + 1)
@@ -85,7 +85,7 @@ def compute_ece(probs, y_true, n_bins=5):
     return float(ece)
 
 
-def selective_loro_platt_demo(probs_raw, y_true, cluster_ids, tau_ece=0.12, n_bins=5):
+def selective_loro_platt_demo(probs_raw, y_true, cluster_ids, tau_ece=0.12, n_bins=10):
     """Module 2: Apply regularized LORO Platt scaling iff training-fold ECE > tau_ece."""
     p_raw = np.clip(np.asarray(probs_raw, dtype=float), 0.01, 0.99)
     logits = np.log(p_raw / (1.0 - p_raw))
@@ -161,7 +161,7 @@ def _run_standalone_embedded_demo(t0: float):
 def main():
     t0 = time.perf_counter()
     print("=" * 78)
-    print("  STAR-Audit v2.0 -- Offline Reproducible Verification Demo (Zero API Calls)")
+    print("  STAR-Audit v1.0.1 -- Offline Reproducible Verification Demo (Zero API Calls)")
     print("=" * 78)
     if EXEC_ROOT is None:
         _run_standalone_embedded_demo(t0)
@@ -209,7 +209,7 @@ def main():
             for x in arr
         ]
         cs = [x["pair_id"] for x in arr]
-        e_raw, e_sel, trig = selective_loro_platt_demo(ps, ys, cs, tau_ece=0.12, n_bins=5)
+        e_raw, e_sel, trig = selective_loro_platt_demo(ps, ys, cs, tau_ece=0.12, n_bins=10)
         print(f"  {lbl}: Raw ECE = {e_raw:.4f} -> Selective-Gate ECE = {e_sel:.4f} (triggered {trig} folds)")
 
     # --------------------------------------------------------------------------
@@ -225,14 +225,15 @@ def main():
     # --------------------------------------------------------------------------
     # Demo 4: Module 4 (Non-Destructive CoT Stream Harvest + Attractor Ban)
     # --------------------------------------------------------------------------
-    a3 = json.load(open(os.path.join(ANALYSIS_DIR, "nc_upgrade_A3_A7_results.json"), encoding="utf-8"))
-    m0 = a3["A3_cot_srad_5way_ablation"]["M0_baseline"]["pooled"]
-    m1 = a3["A3_cot_srad_5way_ablation"]["M1_4a_ceiling_harvest_only"]["pooled"]
-    m4 = a3["A3_cot_srad_5way_ablation"]["M4_full_cot_srad_external_hgnc"]["pooled"]
+    v33 = json.load(open(os.path.join(ANALYSIS_DIR, "patterns_v33_codex_verified_results.json"), encoding="utf-8"))
+    ab5 = v33["expc_v33"]["ablation_5way_tau18_call_lodo"]
+    m0 = ab5["M0_baseline"]["pooled"]
+    m1 = ab5["M1_4a_ceiling_harvest_only"]["pooled"]
+    m4 = ab5["M4_full_cot_srad_external_hgnc"]["pooled"]
     print("\n[Module 4 | CoT-SRAD] Mendelian Gene Prioritization (630 calls across 120 OMIM diseases):")
-    print(f"  Baseline Emitted Top-10      : Hit@10 = {m0['variant_hit10_pct']:5.2f}% ({m0['variant_hits']}/630)")
-    print(f"  Module 4a Stream Harvest+Ban : Hit@10 = {m1['variant_hit10_pct']:5.2f}% ({m1['variant_hits']}/630, +{m1['net_gain_hits']} net rescues, 0 lost, p={m1['mcnemar_exact_p']:.2e})")
-    print(f"  Full CoT-SRAD (4a + 4b)      : Hit@10 = {m4['variant_hit10_pct']:5.2f}% ({m4['variant_hits']}/630, +{m4['net_gain_hits']} net rescues, p={m4['mcnemar_exact_p']:.2e})")
+    print(f"  Baseline Emitted Top-10      : Hit@10 = {m0['hit10_pct']:5.2f}% ({m0['after_hits']}/630)")
+    print(f"  Module 4a Stream Harvest+Ban : Hit@10 = {m1['hit10_pct']:5.2f}% ({m1['after_hits']}/630, +{m1['net_gain_hits']} net rescues, 0 lost, p={m1['mcnemar_exact_p']:.2e})")
+    print(f"  Full CoT-SRAD (4a + 4b)      : Hit@10 = {m4['hit10_pct']:5.2f}% ({m4['after_hits']}/630, +{m4['net_gain_hits']} net rescues, p={m4['mcnemar_exact_p']:.2e})")
 
     print("\n" + "=" * 78)
     print(f"  DEMO COMPLETED SUCCESSFULLY IN {time.perf_counter() - t0:.2f}s (All 4 Modules Verified)")
